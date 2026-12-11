@@ -1,0 +1,3164 @@
+{
+  "format_version": 1,
+  "date": "2026-12-11",
+  "policy": "phrase_guided",
+  "policy_version": "phrase_guided_v2",
+  "weights_retrained": false,
+  "historical_training_and_generation_results_policy": "model_only",
+  "previous_phrase_policy": "phrase_guided_v1",
+  "source_reports": [
+    {
+      "path": "artifacts/drum_style_validation/runtime.json",
+      "sha256": "fe5719a591e7671800e1eedc9feb5b05472116a11b1eee74e51ccfa7e929deea"
+    },
+    {
+      "path": "artifacts/drum_style_validation/test_summary.json",
+      "sha256": "b7a39b53a5498161bf0c5e2bb6899d6d927fec58dcb2c94aa6d85329fbe2f310"
+    },
+    {
+      "path": "artifacts/drum_style_validation/legacy_v1_comparison.json",
+      "sha256": "2db661d60883c50bae9f436bac6efabdfc4e3e5101bfd2d451118dd47227e924"
+    },
+    {
+      "path": "artifacts/music_style_previews_20261211/report.json",
+      "sha256": "b207931a905f10cb3332db1b3c9356ee0d85c2770369cbf3d5ac25539228d564"
+    }
+  ],
+  "tests": {
+    "python_tests_passed": 194,
+    "subtests_passed": 178,
+    "skipped": 1,
+    "skip_reason": "Windows account cannot create a symlink for the symlink-confinement test",
+    "seconds": 30.08,
+    "localhost_enabled": true,
+    "runtime_passed": true,
+    "total_generated_bars": 432,
+    "total_chart_notes": 3368,
+    "maximum_eight_bar_generation_seconds": 0.7915304999332875,
+    "legacy_v1_events_exact": true,
+    "legacy_v1_audio_exact": true
+  },
+  "javascript_tests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "legacy_v1": {
+    "passed": true,
+    "bars": 64,
+    "music_events": 933,
+    "reference_session_sha256": "b32bf2234f88124fe74539ec72690b6b36fc45e60c35a3b1876f80316422ec51",
+    "reference_music_sha256": "2d17b39e5afa2bd41e9270abce94bb33d4bd787f343e91771779d93a8a059f33",
+    "reproduced_music_sha256": "2d17b39e5afa2bd41e9270abce94bb33d4bd787f343e91771779d93a8a059f33",
+    "checkpoint_sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+    "arrangement_policy": "phrase_guided_v1",
+    "legacy_audio_sha256": "7983e15a5dffedabf1e66b0c19b5c8c4b16b7431431e558692981d390c8b0e35",
+    "reproduced_audio_sha256": "7983e15a5dffedabf1e66b0c19b5c8c4b16b7431431e558692981d390c8b0e35",
+    "legacy_audio_exact": true,
+    "audio_report": {
+      "sample_rate": 24000,
+      "seconds": 103.4,
+      "events": 933,
+      "pre_limiter_peak": 0.850287139415741,
+      "output_peak": 0.6912194490432739,
+      "clipped_pcm_samples": 0,
+      "truncated_voice_samples": 0,
+      "latest_voice_end_seconds": 102.48,
+      "maximum_scheduling_rounding_error_ms": 0.0,
+      "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+      "renderer": "procedural additive and noise synthesizer"
+    }
+  },
+  "runtime": {
+    "passed": true,
+    "policy_version": "phrase_guided_v2",
+    "conditions": 11,
+    "total_bars": 432,
+    "total_chart_notes": 3368,
+    "total_background_events": 4214,
+    "source_sha256": {
+      "core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
+      "music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+      "drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+      "arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+      "learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+      "drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70",
+      "export.py": "6621760ea62301f21d5d78631be6876bdb220cb127eef720ae01c81786bee902"
+    },
+    "sources_unchanged": true,
+    "checkpoint_sha256": {
+      "chart": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "music": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    },
+    "checkpoints_unchanged": true,
+    "scope": "Fixed-checkpoint runtime, symbolic timing, drum structure, MIDI and isolated synthesis checks. These measurements do not establish listening preference.",
+    "reports": [
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "edm"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7322695001494139,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 44,
+            "chorus": 75,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.5,
+            "chorus": 9.375,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.432,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 81,
+          "selected_styles": [
+            "edm"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 518,
+          "background_events": 257,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 235,
+          "percussion_encoded_events": 235,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 235,
+          "percussion_drum_styles": [
+            "edm"
+          ],
+          "percussion_velocity_adjustments": 193,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "lofi"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7447711997665465,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 44,
+            "chorus": 75,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.5,
+            "chorus": 9.375,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.432,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 87,
+          "selected_styles": [
+            "lofi"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 524,
+          "background_events": 263,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 6,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 241,
+          "percussion_encoded_events": 241,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 241,
+          "percussion_drum_styles": [
+            "lofi"
+          ],
+          "percussion_velocity_adjustments": 199,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "metal"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7590764001943171,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 49,
+            "chorus": 129,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 6.125,
+            "chorus": 16.125,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.432,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 81,
+          "selected_styles": [
+            "metal"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 577,
+          "background_events": 316,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 294,
+          "percussion_encoded_events": 294,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 294,
+          "percussion_drum_styles": [
+            "metal"
+          ],
+          "percussion_velocity_adjustments": 230,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "house"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.749250799883157,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 8,
+            "buildup": 46,
+            "chorus": 89,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.0,
+            "buildup": 5.75,
+            "chorus": 11.125,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 81,
+          "selected_styles": [
+            "house"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 532,
+          "background_events": 271,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 6,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 249,
+          "percussion_encoded_events": 249,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 249,
+          "percussion_drum_styles": [
+            "house"
+          ],
+          "percussion_velocity_adjustments": 194,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "techno"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7355965999886394,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 47,
+            "chorus": 99,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.875,
+            "chorus": 12.375,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 80,
+          "selected_styles": [
+            "techno"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 544,
+          "background_events": 283,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 6,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 261,
+          "percussion_encoded_events": 261,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 261,
+          "percussion_drum_styles": [
+            "techno"
+          ],
+          "percussion_velocity_adjustments": 210,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "drum_bass"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7501362999901175,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 8,
+            "buildup": 44,
+            "chorus": 109,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.0,
+            "buildup": 5.5,
+            "chorus": 13.625,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 91,
+          "selected_styles": [
+            "drum_bass"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 562,
+          "background_events": 301,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 279,
+          "percussion_encoded_events": 279,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 279,
+          "percussion_drum_styles": [
+            "drum_bass"
+          ],
+          "percussion_velocity_adjustments": 235,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "trap"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.743506700033322,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 45,
+            "chorus": 119,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.625,
+            "chorus": 14.875,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 103,
+          "selected_styles": [
+            "trap"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 586,
+          "background_events": 325,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 303,
+          "percussion_encoded_events": 303,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 303,
+          "percussion_drum_styles": [
+            "trap"
+          ],
+          "percussion_velocity_adjustments": 264,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "acoustic_rock"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.738362800097093,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 10,
+            "buildup": 44,
+            "chorus": 107,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.5,
+            "chorus": 13.375,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 81,
+          "selected_styles": [
+            "acoustic_rock"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 550,
+          "background_events": 289,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 267,
+          "percussion_encoded_events": 267,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 267,
+          "percussion_drum_styles": [
+            "acoustic_rock"
+          ],
+          "percussion_velocity_adjustments": 225,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "jazz_brushes"
+        },
+        "bars": 32,
+        "duration_seconds": 51.2,
+        "maximum_eight_bar_seconds": 0.7291232999414206,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 8,
+            "buildup": 42,
+            "chorus": 73,
+            "outro": 25
+          },
+          "bars_per_section": {
+            "intro": 8,
+            "buildup": 8,
+            "chorus": 8,
+            "outro": 8
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.0,
+            "buildup": 5.25,
+            "chorus": 9.125,
+            "outro": 3.125
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.72,
+              0.72
+            ],
+            "buildup": [
+              0.5074,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ],
+            "outro": [
+              0.4586,
+              0.85
+            ]
+          },
+          "audible_supporting_chart_hits": 85,
+          "selected_styles": [
+            "jazz_brushes"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 516,
+          "background_events": 255,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 283,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 233,
+          "percussion_encoded_events": 233,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 233,
+          "percussion_drum_styles": [
+            "jazz_brushes"
+          ],
+          "percussion_velocity_adjustments": 193,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 5,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 15,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 3,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 280,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 16,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 10,
+          "hold_mode": "ln_hybrid",
+          "game_mode": "stamina",
+          "music_style": "auto"
+        },
+        "bars": 72,
+        "duration_seconds": 61.71428571428571,
+        "maximum_eight_bar_seconds": 0.7682139999233186,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 20,
+            "buildup": 90,
+            "chorus": 423
+          },
+          "bars_per_section": {
+            "intro": 16,
+            "buildup": 16,
+            "chorus": 40
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.625,
+            "chorus": 10.575
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.432,
+              0.72
+            ],
+            "buildup": [
+              0.496,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ]
+          },
+          "audible_supporting_chart_hits": 58,
+          "selected_styles": [
+            "lofi",
+            "metal"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 1437,
+          "background_events": 864,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 8,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 573,
+          "backbone_events": 573
+        },
+        "midi": {
+          "melodic_source_events": 844,
+          "melodic_backbone_events": 418,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 593,
+          "percussion_encoded_events": 593,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 593,
+          "percussion_drum_styles": [
+            "lofi",
+            "metal"
+          ],
+          "percussion_velocity_adjustments": 365,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "accent": {
+              "count": 1,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "bass": {
+              "count": 14,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "kick": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 11,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 2,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      },
+      {
+        "config": {
+          "seed": 114514,
+          "bpm": 80,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 16,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 1,
+          "hold_mode": "rice",
+          "game_mode": "stamina",
+          "music_style": "auto"
+        },
+        "bars": 72,
+        "duration_seconds": 216.0,
+        "maximum_eight_bar_seconds": 0.7915304999332875,
+        "combined_faster_than_playback": true,
+        "passed": true,
+        "drums": {
+          "prominent_hits": {
+            "intro": 20,
+            "buildup": 90,
+            "chorus": 423
+          },
+          "bars_per_section": {
+            "intro": 16,
+            "buildup": 16,
+            "chorus": 40
+          },
+          "prominent_hits_per_bar": {
+            "intro": 1.25,
+            "buildup": 5.625,
+            "chorus": 10.575
+          },
+          "prominent_gain_range": {
+            "intro": [
+              0.432,
+              0.72
+            ],
+            "buildup": [
+              0.496,
+              0.96
+            ],
+            "chorus": [
+              0.6,
+              1.0
+            ]
+          },
+          "audible_supporting_chart_hits": 101,
+          "selected_styles": [
+            "lofi",
+            "metal"
+          ]
+        },
+        "chart_status": "passed",
+        "music": {
+          "passed": true,
+          "music_events": 1236,
+          "background_events": 790,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 446,
+          "backbone_events": 446
+        },
+        "midi": {
+          "melodic_source_events": 598,
+          "melodic_backbone_events": 84,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 638,
+          "percussion_encoded_events": 638,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 638,
+          "percussion_drum_styles": [
+            "lofi",
+            "metal"
+          ],
+          "percussion_velocity_adjustments": 410,
+          "percussion_velocity_clamps": 0
+        },
+        "isolated_attack": {
+          "measured_voices": 32,
+          "silent_voices": 0,
+          "passed_finite": true,
+          "sample_rate": 24000,
+          "method": "First 1 ms RMS bin reaching 20% of maximum RMS in the first 50 ms of an isolated voice",
+          "role_statistics": {
+            "bass": {
+              "count": 3,
+              "mean_ms": 1.0,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "hat": {
+              "count": 4,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "kick": {
+              "count": 13,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            },
+            "lead": {
+              "count": 5,
+              "mean_ms": 0.8,
+              "p95_ms": 1.0,
+              "max_ms": 1.0
+            },
+            "snare": {
+              "count": 7,
+              "mean_ms": 0.0,
+              "p95_ms": 0.0,
+              "max_ms": 0.0
+            }
+          },
+          "scope": "Offline isolated synthesis. No full-mix, browser, device or perceptual calibration."
+        }
+      }
+    ]
+  },
+  "style_previews": {
+    "format_version": 1,
+    "config": {
+      "seed": 20261211,
+      "bpm": 150,
+      "ticks_per_beat": 480,
+      "beats_per_bar": 4,
+      "bars_per_section": 8,
+      "max_chord": 2,
+      "subdivisions_per_beat": 4,
+      "min_lane_interval_ms": 120,
+      "max_jack_run": 2,
+      "history_beats": 16,
+      "max_hold_beats": 2,
+      "difficulty": 5,
+      "hold_mode": "rice_hybrid",
+      "game_mode": "normal",
+      "music_style": "auto"
+    },
+    "bars": 32,
+    "duration_seconds": 51.2,
+    "preview_section_length_note": "These previews use eight-bar sections by default. The player retains sixteen-bar sections.",
+    "shared_source_chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+    "shared_chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+    "chart_audit": {
+      "status": "passed",
+      "errors": [],
+      "bars": 32,
+      "notes": 261,
+      "duration_seconds": 51.2,
+      "loops_represented": 1,
+      "lane_counts": [
+        59,
+        67,
+        69,
+        66
+      ],
+      "left_onset_share": 0.4827586206896552,
+      "hold_fraction": 0.11877394636015326,
+      "chord_onset_fraction": 0.17040358744394618,
+      "maximum_jack_run": 2,
+      "section_note_rate_hz": {
+        "intro": 3.125,
+        "buildup": 4.921875,
+        "chorus": 7.265625,
+        "outro": 5.078125
+      },
+      "rejected_note_proposals": 0,
+      "scope": "Integer grid and explicit structural constraints, without human quality validation"
+    },
+    "checkpoint_sha256": {
+      "chart": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "music": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    },
+    "checkpoint_hashes_unchanged": true,
+    "profile_sha256": "43d1bbb170f68cabb8a49db758fc81833127596e2c712ffaa9c2f963ee1768b8",
+    "profile_unchanged": true,
+    "training_or_transcription_caches_read": false,
+    "training_or_transcription_caches_modified": false,
+    "source_sha256": {
+      "preview_music_styles.py": "4d39c83ab2bcd50292be3353f36f20e93d54e3adce5e9f0d959426c474cd8ede",
+      "music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+      "drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+      "drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70",
+      "arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+      "learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+      "core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
+      "learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
+      "export.py": "6621760ea62301f21d5d78631be6876bdb220cb127eef720ae01c81786bee902"
+    },
+    "web_drum_synthesis_sha256": "6ef2a0be2f1e6a811c917050d9a027cadfd111c47bdc5d47f8c5f7a67faf13f5",
+    "identical_exported_charts": true,
+    "comparison_design": "The chart is sampled once. Each arranger receives an identical copy, seed and frozen weights. Style plans and decoding can consume random samples differently.",
+    "audio_scope": "Original procedural kit synthesis with fixed renderer gain and soft limiter. Full mixes and drum-only files are not independently loudness-normalized. Kit samples agree between Python and JavaScript, while pitched synthesizers differ.",
+    "interpretation": "These examples demonstrate the implemented style and section controls. Alignment and structural diagnostics do not establish musical enjoyment.",
+    "passed": true,
+    "previews": [
+      {
+        "id": "baseline",
+        "name": "Previous phrase-guided version",
+        "arrangement_policy": "phrase_guided_v1",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "auto"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.5895684000570327,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 469,
+          "pre_limiter_peak": 1.0030131340026855,
+          "output_peak": 0.7628567218780518,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 182,
+          "pre_limiter_peak": 0.4888403117656708,
+          "output_peak": 0.45329549908638,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.2,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 36,
+            "role_counts": {
+              "snare": 14,
+              "kick": 14,
+              "hat": 8
+            },
+            "prominent_events": null,
+            "prominent_events_per_bar": null,
+            "support_events": null,
+            "mean_effective_velocity": 70.16666666666667
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 49,
+            "role_counts": {
+              "kick": 14,
+              "snare": 15,
+              "hat": 18,
+              "accent": 2
+            },
+            "prominent_events": null,
+            "prominent_events_per_bar": null,
+            "support_events": null,
+            "mean_effective_velocity": 77.0
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 56,
+            "role_counts": {
+              "kick": 13,
+              "accent": 9,
+              "snare": 15,
+              "hat": 19
+            },
+            "prominent_events": null,
+            "prominent_events_per_bar": null,
+            "support_events": null,
+            "mean_effective_velocity": 89.28571428571429
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 41,
+            "role_counts": {
+              "hat": 13,
+              "snare": 11,
+              "kick": 12,
+              "accent": 5
+            },
+            "prominent_events": null,
+            "prominent_events_per_bar": null,
+            "support_events": null,
+            "mean_effective_velocity": 84.6829268292683
+          }
+        },
+        "file_sha256": {
+          "full_mix": "a8274e99ab34d6853eb3c8208a6d5cd10daf8961a107c2be0325c3ab34d38856",
+          "drums_only": "b486aca5234be4ac585e146c5bfd061891c137e76b55b72c36999c20a1e68e53",
+          "midi": "a0c90fb9ecfb212384376f3a4fbf596a84555cd8ec0bfca413ade5f239f5cefa",
+          "session": "d1914564c26bc393286a8bba86b78e0dee0f28f356d3582b264845593d5a31d3",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 469,
+          "background_events": 208,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 6,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 182,
+          "percussion_encoded_events": 182,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 0,
+          "percussion_drum_styles": [],
+          "percussion_velocity_adjustments": 0,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "edm",
+        "name": "EDM",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "edm"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.5668808999471366,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 546,
+          "pre_limiter_peak": 1.0018624067306519,
+          "output_peak": 0.7623752355575562,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 259,
+          "pre_limiter_peak": 0.6640877723693848,
+          "output_peak": 0.5810773968696594,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.431416666666664,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 38,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 8
+            },
+            "prominent_events": 8,
+            "prominent_events_per_bar": 1.0,
+            "support_events": 30,
+            "mean_effective_velocity": 17.14736842105263
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 70,
+            "role_counts": {
+              "kick": 21,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 44,
+            "prominent_events_per_bar": 5.5,
+            "support_events": 26,
+            "mean_effective_velocity": 42.803784285714286
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 101,
+            "role_counts": {
+              "kick": 24,
+              "hat": 49,
+              "crash": 1,
+              "accent": 9,
+              "snare": 18
+            },
+            "prominent_events": 87,
+            "prominent_events_per_bar": 10.875,
+            "support_events": 14,
+            "mean_effective_velocity": 61.87485148514855
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "a33a9b8a4ca1f6180a267ddebaf8398946dee4a52046350bb34fc855ba87db93",
+          "drums_only": "3af20453802fed83849aca6774716eb3a961f1bbcbc5507c87ad22dc2dc12274",
+          "midi": "a357785aa4973dfc22248aaf357f7a9382b8d97d321cbd62202c6be2662e019d",
+          "session": "127f183032b5d0a12fd0194af5960fe5bd1987fef8cd2cf9284b9017103ad601",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 546,
+          "background_events": 285,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 259,
+          "percussion_encoded_events": 259,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 259,
+          "percussion_drum_styles": [
+            "edm"
+          ],
+          "percussion_velocity_adjustments": 217,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "lofi",
+        "name": "LoFi",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "lofi"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.573252399917692,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 540,
+          "pre_limiter_peak": 0.9261086583137512,
+          "output_peak": 0.7287744283676147,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 253,
+          "pre_limiter_peak": 0.5247453451156616,
+          "output_peak": 0.4813542068004608,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.568375,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 10
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 17.585999999999995
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 71,
+            "role_counts": {
+              "kick": 22,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 44,
+            "prominent_events_per_bar": 5.5,
+            "support_events": 27,
+            "mean_effective_velocity": 42.19383802816901
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 92,
+            "role_counts": {
+              "kick": 25,
+              "crash": 1,
+              "accent": 9,
+              "hat": 39,
+              "snare": 18
+            },
+            "prominent_events": 75,
+            "prominent_events_per_bar": 9.375,
+            "support_events": 17,
+            "mean_effective_velocity": 62.48652173913046
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "67b78b510a3857d25ac7ab61b6e951dfb8578abbe3600956f6c7c05ae4faad3f",
+          "drums_only": "4fb9d583528d656a35934fa2dd8a17477ba4e1b84e1f84f6d058ac002c4919f5",
+          "midi": "27c598c82614ec04702bc8852c1f570b837639e1290ac574751f9fa4a7be220e",
+          "session": "67d1186c591bf36b2abf686b7c484b96f029a9ba48ef9e0b7f06d5bcb8d93487",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 540,
+          "background_events": 279,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 253,
+          "percussion_encoded_events": 253,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 253,
+          "percussion_drum_styles": [
+            "lofi"
+          ],
+          "percussion_velocity_adjustments": 211,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "metal",
+        "name": "Metal",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "metal"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.5694687999784946,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 607,
+          "pre_limiter_peak": 1.1338276863098145,
+          "output_peak": 0.8123252391815186,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 320,
+          "pre_limiter_peak": 0.7910203337669373,
+          "output_peak": 0.6589866876602173,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.64083333333333,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 10
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 17.585999999999995
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 76,
+            "role_counts": {
+              "kick": 27,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 50,
+            "prominent_events_per_bar": 6.25,
+            "support_events": 26,
+            "mean_effective_velocity": 45.435275
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 154,
+            "role_counts": {
+              "kick": 48,
+              "hat": 78,
+              "crash": 1,
+              "accent": 9,
+              "snare": 18
+            },
+            "prominent_events": 131,
+            "prominent_events_per_bar": 16.375,
+            "support_events": 23,
+            "mean_effective_velocity": 59.87766233766241
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "8a58d9a7289fdaca77a381f786309c2426a102fe201c6fde1232a36042eaa24f",
+          "drums_only": "698bcf4e865807be0415f9ef1bd043a985c785bae9683e2b5adc1b45b770d119",
+          "midi": "40da9dd7779933e6e16737df4193f6c961865f3ecb640b4d58da9455c51d54c1",
+          "session": "4800e599baacdd20da3a4083a5d11005426852d7884223ff9a2e3aa241bf18fe",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 607,
+          "background_events": 346,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 8,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 320,
+          "percussion_encoded_events": 320,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 320,
+          "percussion_drum_styles": [
+            "metal"
+          ],
+          "percussion_velocity_adjustments": 254,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "house",
+        "name": "House",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "house"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.6327949999831617,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 550,
+          "pre_limiter_peak": 1.092855453491211,
+          "output_peak": 0.7979179620742798,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 263,
+          "pre_limiter_peak": 0.6486155390739441,
+          "output_peak": 0.5707372426986694,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.495916666666666,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 38,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 8
+            },
+            "prominent_events": 8,
+            "prominent_events_per_bar": 1.0,
+            "support_events": 30,
+            "mean_effective_velocity": 17.14736842105263
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 72,
+            "role_counts": {
+              "kick": 23,
+              "snare": 22,
+              "hat": 25,
+              "accent": 2
+            },
+            "prominent_events": 46,
+            "prominent_events_per_bar": 5.75,
+            "support_events": 26,
+            "mean_effective_velocity": 43.20167916666665
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 103,
+            "role_counts": {
+              "kick": 38,
+              "crash": 1,
+              "accent": 9,
+              "hat": 38,
+              "snare": 17
+            },
+            "prominent_events": 89,
+            "prominent_events_per_bar": 11.125,
+            "support_events": 14,
+            "mean_effective_velocity": 66.59961165048547
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "65bb02ca729f4e79087692961376c2221e2c6a0e03d3edebab81e58d9f79592c",
+          "drums_only": "e0f668196f497f3bf60bf5872e7a62e75b94fceaae121b038ad74e83c828a573",
+          "midi": "efcaa77bd24cd14d44e2ebc5a440a16a3245bf670fcea245b22f272e5abbe661",
+          "session": "9e272bde9a14a08b8d34ded55ff3bcdb5eb4a00a56e6ff7a08b9b83d715ec9a9",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 550,
+          "background_events": 289,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 263,
+          "percussion_encoded_events": 263,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 263,
+          "percussion_drum_styles": [
+            "house"
+          ],
+          "percussion_velocity_adjustments": 208,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "techno",
+        "name": "Techno",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "techno"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.6276714000850916,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 563,
+          "pre_limiter_peak": 1.117779016494751,
+          "output_peak": 0.8067950010299683,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 276,
+          "pre_limiter_peak": 0.8755961060523987,
+          "output_peak": 0.7042061686515808,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.666583333333335,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 10
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 17.585999999999995
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 73,
+            "role_counts": {
+              "kick": 24,
+              "snare": 22,
+              "hat": 25,
+              "accent": 2
+            },
+            "prominent_events": 47,
+            "prominent_events_per_bar": 5.875,
+            "support_events": 26,
+            "mean_effective_velocity": 43.630587671232874
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 113,
+            "role_counts": {
+              "kick": 34,
+              "crash": 1,
+              "accent": 9,
+              "hat": 52,
+              "snare": 17
+            },
+            "prominent_events": 99,
+            "prominent_events_per_bar": 12.375,
+            "support_events": 14,
+            "mean_effective_velocity": 63.04566371681421
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "ea16d7d5b299d72e92c015fede0844468c838322550a9fbe60af1284aa4fe7bb",
+          "drums_only": "23682f1c1f939d65bb541a83db9f3cc5f5ea71bde336d8de725ce8bf935b72d2",
+          "midi": "735e2933e72f592e9b608bcda3e8f6121c69c139b210efd56e3abeb330b0c651",
+          "session": "5a048d7e19f9d4693e4c6430e041c28f9aec02aead4b809857ebd778eda5005f",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 563,
+          "background_events": 302,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 276,
+          "percussion_encoded_events": 276,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 276,
+          "percussion_drum_styles": [
+            "techno"
+          ],
+          "percussion_velocity_adjustments": 225,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "drum_bass",
+        "name": "Drum & Bass",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "drum_bass"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.6755200000479817,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 587,
+          "pre_limiter_peak": 0.8273505568504333,
+          "output_peak": 0.679050862789154,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 300,
+          "pre_limiter_peak": 0.6644479632377625,
+          "output_peak": 0.5813158750534058,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.32929166666667,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 18,
+              "snare": 14,
+              "hat": 8
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 18.881999999999994
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 73,
+            "role_counts": {
+              "kick": 24,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 45,
+            "prominent_events_per_bar": 5.625,
+            "support_events": 28,
+            "mean_effective_velocity": 42.003075342465756
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 137,
+            "role_counts": {
+              "kick": 36,
+              "hat": 73,
+              "crash": 1,
+              "accent": 9,
+              "snare": 18
+            },
+            "prominent_events": 113,
+            "prominent_events_per_bar": 14.125,
+            "support_events": 24,
+            "mean_effective_velocity": 56.080000000000055
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "4c0a7e7bb173610d089ae904e2e5390814b5ab5424d0b1fca52cc1a39011b00d",
+          "drums_only": "e0ad93dfc7fe22ce1b72ea7857b434c5bbf0cd9061708bb74780b096cf72a1ae",
+          "midi": "97888c50fb44949e6f141e1d5eff8a194bb8bd9047cc8336224c01cf73660af7",
+          "session": "0ca3b1a42e791e9ff9738189d8e951b2e733cff1af47e3f9b1e1c827ea51428e",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 587,
+          "background_events": 326,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 5,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 300,
+          "percussion_encoded_events": 300,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 300,
+          "percussion_drum_styles": [
+            "drum_bass"
+          ],
+          "percussion_velocity_adjustments": 252,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "trap",
+        "name": "Trap",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "trap"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.6210741999093443,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 609,
+          "pre_limiter_peak": 1.0279254913330078,
+          "output_peak": 0.7730749845504761,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 322,
+          "pre_limiter_peak": 0.7338000535964966,
+          "output_peak": 0.6253846883773804,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.834583333333335,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 18,
+              "snare": 14,
+              "hat": 8
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 18.881999999999994
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 72,
+            "role_counts": {
+              "kick": 23,
+              "snare": 22,
+              "hat": 25,
+              "accent": 2
+            },
+            "prominent_events": 44,
+            "prominent_events_per_bar": 5.5,
+            "support_events": 28,
+            "mean_effective_velocity": 41.0235625
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 160,
+            "role_counts": {
+              "kick": 36,
+              "hat": 92,
+              "crash": 1,
+              "accent": 9,
+              "snare": 22
+            },
+            "prominent_events": 119,
+            "prominent_events_per_bar": 14.875,
+            "support_events": 41,
+            "mean_effective_velocity": 47.937250000000056
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "83dc8bac2712a0812cb1a77a7b2f48409176222f3221074bcf5c04f33b1d6e0f",
+          "drums_only": "6c85ef0b9515cb23237f856c0aa75ef213dcf2757790ebb8e92917432252f977",
+          "midi": "4997d21728f1cf71c531bde65218b73929feeea7b863d7d407e2e20ecc57a891",
+          "session": "844be575888ff041a213e4447ff54236ca9382bd34b4912c0bd47aae3c8926f4",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 609,
+          "background_events": 348,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 8,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 322,
+          "percussion_encoded_events": 322,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 322,
+          "percussion_drum_styles": [
+            "trap"
+          ],
+          "percussion_velocity_adjustments": 283,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "acoustic_rock",
+        "name": "Acoustic rock",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "acoustic_rock"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.6201155001763254,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 568,
+          "pre_limiter_peak": 1.0950322151184082,
+          "output_peak": 0.7987074851989746,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 281,
+          "pre_limiter_peak": 0.7553225755691528,
+          "output_peak": 0.6383136510848999,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.85816666666667,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 40,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 10
+            },
+            "prominent_events": 10,
+            "prominent_events_per_bar": 1.25,
+            "support_events": 30,
+            "mean_effective_velocity": 17.585999999999995
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 70,
+            "role_counts": {
+              "kick": 21,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 44,
+            "prominent_events_per_bar": 5.5,
+            "support_events": 26,
+            "mean_effective_velocity": 42.803784285714286
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 121,
+            "role_counts": {
+              "kick": 24,
+              "hat": 69,
+              "crash": 1,
+              "accent": 9,
+              "snare": 18
+            },
+            "prominent_events": 107,
+            "prominent_events_per_bar": 13.375,
+            "support_events": 14,
+            "mean_effective_velocity": 58.68892561983478
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "00a5ad550b58919f07afb790fb2182589b8256908431874d4287ea765f1e3a04",
+          "drums_only": "a171754fd427567e5ca42f84286e3ec97d9d3711df9a2990404ae201dbe32d14",
+          "midi": "a9b726dfd96d7288034d53de96b7feea3fcb4f33254e3d0827bac4b22bb7dac7",
+          "session": "d2d3bb052243d8db899d993f91f0829a10efe2dc7e5e3e783e30441cf521be9b",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 568,
+          "background_events": 307,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 281,
+          "percussion_encoded_events": 281,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 281,
+          "percussion_drum_styles": [
+            "acoustic_rock"
+          ],
+          "percussion_velocity_adjustments": 239,
+          "percussion_velocity_clamps": 0
+        }
+      },
+      {
+        "id": "jazz_brushes",
+        "name": "Jazz / Brushes",
+        "arrangement_policy": "phrase_guided",
+        "config": {
+          "seed": 20261211,
+          "bpm": 150,
+          "ticks_per_beat": 480,
+          "beats_per_bar": 4,
+          "bars_per_section": 8,
+          "max_chord": 2,
+          "subdivisions_per_beat": 4,
+          "min_lane_interval_ms": 120,
+          "max_jack_run": 2,
+          "history_beats": 16,
+          "max_hold_beats": 2,
+          "difficulty": 5,
+          "hold_mode": "rice_hybrid",
+          "game_mode": "normal",
+          "music_style": "jazz_brushes"
+        },
+        "chart_unchanged": true,
+        "chart_sha256": "5e426db740e598aabd26852a77c4fc89487723a158101909acabb70207fc677e",
+        "chart_events_sha256": "ac5da8cead491e6ad9c83aa67142705f3a1aed72d089e63c2b3e9d38252dde91",
+        "generation_seconds": 1.592219099868089,
+        "full_mix_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 530,
+          "pre_limiter_peak": 0.9014427661895752,
+          "output_peak": 0.7169996500015259,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 51.28,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "drums_only_audio": {
+          "sample_rate": 24000,
+          "seconds": 52.2,
+          "events": 243,
+          "pre_limiter_peak": 0.42575469613075256,
+          "output_peak": 0.401767373085022,
+          "clipped_pcm_samples": 0,
+          "truncated_voice_samples": 0,
+          "latest_voice_end_seconds": 50.930625,
+          "maximum_scheduling_rounding_error_ms": 0.0,
+          "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+          "renderer": "procedural additive and noise synthesizer"
+        },
+        "section_drums": {
+          "intro": {
+            "bars": 8,
+            "percussion_events": 38,
+            "role_counts": {
+              "kick": 16,
+              "snare": 14,
+              "hat": 8
+            },
+            "prominent_events": 8,
+            "prominent_events_per_bar": 1.0,
+            "support_events": 30,
+            "mean_effective_velocity": 17.14736842105263
+          },
+          "buildup": {
+            "bars": 8,
+            "percussion_events": 68,
+            "role_counts": {
+              "kick": 19,
+              "snare": 23,
+              "hat": 24,
+              "accent": 2
+            },
+            "prominent_events": 42,
+            "prominent_events_per_bar": 5.25,
+            "support_events": 26,
+            "mean_effective_velocity": 41.823425
+          },
+          "chorus": {
+            "bars": 8,
+            "percussion_events": 87,
+            "role_counts": {
+              "kick": 16,
+              "crash": 1,
+              "accent": 9,
+              "hat": 37,
+              "snare": 24
+            },
+            "prominent_events": 73,
+            "prominent_events_per_bar": 9.125,
+            "support_events": 14,
+            "mean_effective_velocity": 64.04781609195405
+          },
+          "outro": {
+            "bars": 8,
+            "percussion_events": 50,
+            "role_counts": {
+              "kick": 14,
+              "hat": 16,
+              "snare": 15,
+              "accent": 5
+            },
+            "prominent_events": 25,
+            "prominent_events_per_bar": 3.125,
+            "support_events": 25,
+            "mean_effective_velocity": 33.39144199999999
+          }
+        },
+        "file_sha256": {
+          "full_mix": "98356e17dad5d13eaab044f0b69a23ffc94d905fe27e9db729c34f7bfc607b8b",
+          "drums_only": "34ccd267461afc6f6d7f86748eecc5ea53a82a057aa89a04488f6a80bc88a5ad",
+          "midi": "0607309987f1880d6682344774c514bcc89ad8ba63a25ae8470ac27cd19f1831",
+          "session": "de51777559cd349dab82283cbfd7e48de57f08c1421cccc8b3280344997e5b01",
+          "chart": "28cbaec04806ce7fe475424da340dc32ae41aad9de497a29b4f4f7ac7a34f904"
+        },
+        "passed": true,
+        "music_audit": {
+          "passed": true,
+          "music_events": 530,
+          "background_events": 269,
+          "duplicate_background_events": 0,
+          "peak_symbolic_voices": 7,
+          "peak_background_voices": 6,
+          "chart_events_unchanged": true,
+          "maximum_anchor_onset_error_ms": 0.0,
+          "hold_end_alignment_exact": true,
+          "chart_notes": 261,
+          "backbone_events": 261
+        },
+        "midi": {
+          "melodic_source_events": 287,
+          "melodic_backbone_events": 92,
+          "melodic_events_preserved": true,
+          "percussion_source_events": 243,
+          "percussion_encoded_events": 243,
+          "percussion_simultaneous_events_merged": 0,
+          "percussion_note_durations_shortened": 0,
+          "percussion_kit_events": 243,
+          "percussion_drum_styles": [
+            "jazz_brushes"
+          ],
+          "percussion_velocity_adjustments": 203,
+          "percussion_velocity_clamps": 0
+        }
+      }
+    ]
+  },
+  "media_packaged": false,
+  "media_reproduction": "Run infinite_chart.preview_music_styles using the command in docs/music_styles.md. Generated preview media remain local."
+}

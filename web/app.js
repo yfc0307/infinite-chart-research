@@ -20,6 +20,7 @@
   let noteShape = "rectangle";
   const holdDescriptions = {rice: "0% holds", rice_hybrid: "Current hold mix", ln_hybrid: "About 60% holds"};
   const modeDescriptions = {normal: "Four-section loops", stamina: "Intro and buildup once, then continuous chorus"};
+  const musicStyleNames = {auto: "Auto", edm: "EDM", lofi: "LoFi", metal: "Metal", house: "House", techno: "Techno", drum_bass: "Drum & Bass", trap: "Trap", acoustic_rock: "Acoustic rock", jazz_brushes: "Jazz"};
   // One rounded shape drives both the canvas head and the scalable preview.
   const arrowOutline = "M38 0H62Q68 0 68 6V46Q68 52 74 52H94Q100 52 100 58Q100 60 98 62L56 98Q50 102 44 98L2 62Q0 60 0 58Q0 52 6 52H26Q32 52 32 46V6Q32 0 38 0Z";
   const arrowPath = new Path2D(arrowOutline);
@@ -29,6 +30,12 @@
   function updateHoldHelp() {
     const suffix = $("hold-mode").disabled ? "Stop to change hold frequency" : "Applies to a new session";
     $("hold-mode-help").textContent = `${holdDescriptions[$("hold-mode").value]} · ${suffix}`;
+  }
+  function updateMusicStyleHelp() {
+    const selected = $("music-style").value;
+    const description = selected === "auto" ? "Style selected for each loop" : `${musicStyleNames[selected]} arrangement`;
+    const suffix = $("music-style").disabled ? "Stop to change music style" : "Applies to a new session";
+    $("music-style-help").textContent = `${description} · ${suffix}`;
   }
   function updateModeDisplay() {
     const mode = $("game-mode").value;
@@ -158,7 +165,17 @@
     source.start(when);
     source.stop(when + duration);
   }
-  function percussion(role, when, velocity) {
+  function percussion(role, when, velocity, event = null) {
+    if (event?.drum_style) {
+      const source = audio.createBufferSource();
+      source.buffer = DrumSynth.createBuffer(audio, event);
+      const amp = audio.createGain();
+      const drumGain = Number.isFinite(event.drum_gain) ? Math.max(0, Math.min(2, event.drum_gain)) : 1;
+      amp.gain.setValueAtTime(velocity * drumGain, when);
+      source.connect(amp); amp.connect(master);
+      sourceLife(source, [amp], when, source.buffer.duration);
+      return;
+    }
     const amp = audio.createGain();
     amp.connect(master);
     if (role === "kick") {
@@ -229,7 +246,7 @@
       }
       const safeWhen = Math.max(when, audio.currentTime + 0.001);
       const velocity = Math.max(0.05, Math.min(1, (event.velocity ?? 90) / 127));
-      if (["kick", "snare", "hat", "crash", "accent"].includes(event.role)) percussion(event.role, safeWhen, velocity);
+      if (["kick", "snare", "hat", "crash", "accent"].includes(event.role)) percussion(event.role, safeWhen, velocity, event);
       else pitched(event, safeWhen, velocity);
       nextMusic++;
     }
@@ -313,6 +330,7 @@
     $("difficulty").disabled = false;
     $("hold-mode").disabled = false; updateHoldHelp();
     $("game-mode").disabled = false; updateModeDisplay();
+    $("music-style").disabled = false; updateMusicStyleHelp();
     $("difficulty-help").textContent = "Applies to a new session";
     $("pause").textContent = "Pause";
     resize();
@@ -340,6 +358,11 @@
       error("Choose Normal or Stamina mode.");
       return;
     }
+    const musicStyle = $("music-style").value;
+    if (!Object.hasOwn(musicStyleNames, musicStyle)) {
+      error("Choose a music style from the list.");
+      return;
+    }
     if (!["immersive", "debug"].includes($("play-view").value)) {
       error("Choose Play or Debug view.");
       return;
@@ -351,6 +374,7 @@
     $("difficulty").disabled = true;
     $("hold-mode").disabled = true; updateHoldHelp();
     $("game-mode").disabled = true; updateModeDisplay();
+    $("music-style").disabled = true; updateMusicStyleHelp();
     $("difficulty-help").textContent = "Preparing this difficulty";
     error(""); status("GENERATING"); overlay("Building the session", "Preparing the chart and its musical arrangement…");
     const token = generation;
@@ -363,7 +387,7 @@
       limiter.threshold.value = -8; limiter.knee.value = 12; limiter.ratio.value = 8;
       master.connect(limiter); limiter.connect(audio.destination);
       noise = makeNoise(audio);
-      const result = await post("/api/session", {seed, bpm, difficulty, hold_mode: holdMode, game_mode: gameMode});
+      const result = await post("/api/session", {seed, bpm, difficulty, hold_mode: holdMode, game_mode: gameMode, music_style: musicStyle});
       if (token !== generation) return;
       if (!result.config || !result.session_id || !Array.isArray(result.bars)) throw new Error("Unexpected session response.");
       session = result;
@@ -469,10 +493,10 @@
   function rounded(x, y, w, h, radius) {
     ctx.beginPath(); ctx.roundRect(x, y, w, h, radius);
   }
-  function drawNoteHead(centerX, centerY, laneNoteWidth, laneWidth, lane) {
-    const size = laneWidth * noteSizePercent / 100;
+  function drawNoteHead(centerX, centerY, headWidth, headHeight, lane) {
+    const size = headWidth;
     if (noteShape === "rectangle") {
-      rounded(centerX - laneNoteWidth / 2, centerY - noteThickness / 2, laneNoteWidth, noteThickness, Math.min(4, noteThickness / 2));
+      rounded(centerX - headWidth / 2, centerY - headHeight / 2, headWidth, headHeight, Math.min(4, headHeight / 2));
     } else if (noteShape === "circle") {
       ctx.beginPath(); ctx.arc(centerX, centerY, size / 2, 0, Math.PI * 2);
     } else if (noteShape === "arrow") {
@@ -528,17 +552,18 @@
         const y = yAt(onset), tailY = yAt(end), x = left + note.lane * laneWidth + 7, w = laneWidth - 14;
         const color = note.status === "missed" ? "#a65b6a" : colors[note.lane];
         const headY = note.status === "holding" ? hitY : y;
-        const headSize = noteShape === "rectangle" ? noteThickness : laneWidth * noteSizePercent / 100;
-        if (headY + headSize / 2 < 0 || Math.min(headY - headSize / 2, tailY - 3) > height) continue;
+        const headWidth = noteShape === "rectangle" ? w : laneWidth * noteSizePercent / 100;
+        const headHeight = noteShape === "rectangle" ? noteThickness : headWidth;
+        if (headY + headHeight / 2 < 0 || Math.min(headY - headHeight / 2, tailY - 3) > height) continue;
         ctx.globalAlpha = note.status === "missed" ? 0.35 : 1;
         if (end > onset) {
-          const bodyWidth = noteShape === "rectangle" ? w - 16 : Math.max(3, headSize * .5);
+          const bodyWidth = headWidth;
           const bodyX = x + (w - bodyWidth) / 2;
           ctx.fillStyle = color + "45";
           rounded(bodyX, Math.max(-10, tailY), bodyWidth, Math.max(0, headY - Math.max(-10, tailY)), Math.min(5, bodyWidth / 2)); ctx.fill();
           ctx.fillStyle = color; rounded(bodyX, tailY - 3, bodyWidth, 5, Math.min(2, bodyWidth / 2)); ctx.fill();
         }
-        ctx.fillStyle = color; drawNoteHead(x + w / 2, headY, w, laneWidth, note.lane);
+        ctx.fillStyle = color; drawNoteHead(x + w / 2, headY, headWidth, headHeight, note.lane);
         if (noteShape === "rectangle" && noteThickness >= 12 && w > 50 && y > 5 && note.status !== "holding") { ctx.fillStyle = "#1d2633"; ctx.textAlign = "center"; ctx.font = "8px Segoe UI"; ctx.fillText(note.role.toUpperCase(), x + w / 2, headY + 3); }
         ctx.globalAlpha = 1;
       }
@@ -562,7 +587,9 @@
     $("best").textContent = best;
     $("completed").textContent = completed;
     $("missed").textContent = missed;
-    $("accuracy").textContent = completed ? `${(100 * weightSum / completed).toFixed(1)}%` : "—";
+    const accuracy = completed ? `${(100 * weightSum / completed).toFixed(1)}%` : "—";
+    $("accuracy").textContent = accuracy;
+    $("play-accuracy-value").textContent = accuracy;
     $("score-mode").textContent = $("autoplay").checked ? "Autoplay demonstration" : "Manual play";
     $("buffer").textContent = session ? `${bufferSeconds().toFixed(1)} s` : "—";
     $("audio-buffer").textContent = session ? `${Math.max(0, audioScheduledUntil - elapsedAudio()).toFixed(1)} s` : "—";
@@ -586,7 +613,9 @@
       currentStyle = `${bar.loop}:${bar.style.name}`;
       $("style-name").textContent = bar.style.name;
       const names = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"];
-      $("style-key").textContent = `${names[((bar.style.key_midi ?? 60) % 12 + 12) % 12]} · ${stamina ? "Palette" : "Loop"} ${bar.loop + 1}`;
+      const musicStyle = bar.music_plan?.name;
+      const styleLabel = musicStyle ? ` · ${musicStyle}` : "";
+      $("style-key").textContent = `${names[((bar.style.key_midi ?? 60) % 12 + 12) % 12]} · ${stamina ? "Palette" : "Loop"} ${bar.loop + 1}${styleLabel}`;
     }
   }
   function frame(timestamp) {
@@ -652,6 +681,7 @@
   $("difficulty").addEventListener("input", () => { $("difficulty-value").value = `${Number($("difficulty").value).toFixed(1)} / 10`; });
   $("hold-mode").addEventListener("change", updateHoldHelp);
   $("game-mode").addEventListener("change", updateModeDisplay);
+  $("music-style").addEventListener("change", updateMusicStyleHelp);
   $("scroll-speed").addEventListener("input", () => {
     scrollSpeed = Math.max(0.5, Math.min(5, Number($("scroll-speed").value) || 1));
     $("scroll-speed-value").value = `${scrollSpeed.toFixed(1)}×`;

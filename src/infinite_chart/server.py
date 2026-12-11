@@ -44,7 +44,8 @@ def resolve_generator_factory(checkpoint: Path | None = None, heuristic: bool = 
     return build_generator_factory(checkpoint)
 
 
-def resolve_arranger_factory(checkpoint: Path | None = None, procedural: bool = False):
+def resolve_arranger_factory(checkpoint: Path | None = None, procedural: bool = False,
+                             arrangement_policy: str = "model_only"):
     """Verify an independently activated music checkpoint before loading it."""
     if procedural:
         if checkpoint is not None:
@@ -59,7 +60,7 @@ def resolve_arranger_factory(checkpoint: Path | None = None, procedural: bool = 
     if checkpoint is None:
         return ProceduralArranger
     from .learned_music import build_arranger_factory
-    return build_arranger_factory(checkpoint)
+    return build_arranger_factory(checkpoint, arrangement_policy=arrangement_policy)
 
 
 @dataclass
@@ -83,11 +84,12 @@ class Sessions:
         self.lock = threading.Lock()
 
     def create(self, seed: int, bpm: float, difficulty: float = 5.0,
-               hold_mode: str = "rice_hybrid", game_mode: str = "normal") -> dict:
+               hold_mode: str = "rice_hybrid", game_mode: str = "normal", music_style: str = "auto") -> dict:
         if (isinstance(bpm, bool) or not isinstance(bpm, (int, float))
                 or not 80 <= bpm <= 280 or bpm != int(bpm)):
             raise ValueError("Player tempo must be a whole number from 80 to 280 BPM")
-        config = Config(seed=seed, bpm=bpm, difficulty=difficulty, hold_mode=hold_mode, game_mode=game_mode)
+        config = Config(seed=seed, bpm=bpm, difficulty=difficulty, hold_mode=hold_mode,
+                        game_mode=game_mode, music_style=music_style)
         with self.lock:
             now = time.monotonic()
             self.items = {k: v for k, v in self.items.items() if now - v.touched < 3600}
@@ -162,7 +164,8 @@ def make_server(port: int = 8765, profile: dict | None = None, generator_factory
             files = {"/": ("index.html", "text/html"), "/index.html": ("index.html", "text/html"),
                      "/app.js": ("app.js", "text/javascript"), "/style.css": ("style.css", "text/css"),
                      "/judgement.js": ("judgement.js", "text/javascript"),
-                     "/play-feedback.js": ("play-feedback.js", "text/javascript")}
+                     "/play-feedback.js": ("play-feedback.js", "text/javascript"),
+                     "/drum-synth.js": ("drum-synth.js", "text/javascript")}
             if route not in files:
                 self._json(404, {"error": "Not found"})
                 return
@@ -194,13 +197,14 @@ def make_server(port: int = 8765, profile: dict | None = None, generator_factory
                     difficulty = body.get("difficulty", 5.0)
                     hold_mode = body.get("hold_mode", "rice_hybrid")
                     game_mode = body.get("game_mode", "normal")
+                    music_style = body.get("music_style", "auto")
                     if isinstance(seed, bool) or not isinstance(seed, int):
                         raise ValueError("seed must be an integer")
                     if isinstance(bpm, bool) or not isinstance(bpm, (int, float)):
                         raise ValueError("bpm must be numeric")
                     if isinstance(difficulty, bool) or not isinstance(difficulty, (int, float)):
                         raise ValueError("difficulty must be numeric")
-                    self._json(200, sessions.create(seed, bpm, difficulty, hold_mode, game_mode))
+                    self._json(200, sessions.create(seed, bpm, difficulty, hold_mode, game_mode, music_style))
                 elif route == "/api/next":
                     self._json(200, sessions.next(str(body.get("session_id", "")), body.get("count", 8),
                                                  body.get("start_bar")))
@@ -215,9 +219,10 @@ def make_server(port: int = 8765, profile: dict | None = None, generator_factory
 
 
 def serve(port: int = 8765, checkpoint: Path | None = None, heuristic: bool = False,
-          music_checkpoint: Path | None = None, procedural_music: bool = False):
+          music_checkpoint: Path | None = None, procedural_music: bool = False,
+          arrangement_policy: str = "phrase_guided"):
     server = make_server(port, generator_factory=resolve_generator_factory(checkpoint, heuristic),
-                         arranger_factory=resolve_arranger_factory(music_checkpoint, procedural_music))
+                         arranger_factory=resolve_arranger_factory(music_checkpoint, procedural_music, arrangement_policy))
     print(f"Infinite-Chart is ready at http://127.0.0.1:{server.server_port}", flush=True)
     print("D F J K play the four lanes. Start enables audio. Ctrl+C stops the server.", flush=True)
     try:

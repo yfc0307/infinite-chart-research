@@ -3,7 +3,10 @@ message: "Please cite the repository and the accompanying research draft when us
 title: "Chart-Conditioned Music Generation with Fixed Timing Anchors for Rhythm Games"
 type: software
 authors:
-  - name: "yfc0307"
+  - given-names: "Yufan"
+    family-names: "Chen"
+    affiliation: "University of Glasgow"
+    email: "3225531c@student.gla.ac.uk"
 version: "0.1.0"
 date-released: "2026-12-11"
 license: MIT

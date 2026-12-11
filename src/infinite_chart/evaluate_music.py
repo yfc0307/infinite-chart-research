@@ -41,9 +41,10 @@ def check_music_stream(chart_factory, music_factory, config: Config, count: int,
 
 
 def evaluate(checkpoint: Path, output: Path, chart_checkpoint: Path | None = None,
-              long_bars: int = 384, bars_per_section: int = 16) -> dict:
+              long_bars: int = 384, bars_per_section: int = 16,
+              arrangement_policy: str = "model_only") -> dict:
     from .learned_music import build_arranger_factory
-    music_factory = build_arranger_factory(checkpoint)
+    music_factory = build_arranger_factory(checkpoint, arrangement_policy=arrangement_policy)
     if not music_factory.policy.is_trained:
         raise ValueError("Music deployment requires a trained checkpoint")
     chart_factory = resolve_generator_factory(chart_checkpoint)
@@ -78,7 +79,7 @@ def evaluate(checkpoint: Path, output: Path, chart_checkpoint: Path | None = Non
     write_osu(preview / "chart.osu", preview_bars, config)
     (preview / "session.json").write_text(json.dumps({"config": asdict(config), "bars": preview_bars}, indent=2) + "\n", encoding="utf-8")
     result = {"checkpoint": str(checkpoint.resolve()), "checkpoint_sha256": hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
-              "chart_generator": chart_factory.policy.provenance, "music_generator": music_factory.policy.provenance,
+              "chart_generator": chart_factory.policy.provenance, "music_generator": music_factory.provenance,
               "total_generated_bars": sum(r["bars"] for r in reports),
               "total_chart_notes": sum(r["chart"]["notes"] for r in reports),
               "total_background_events": sum(r["music"]["background_events"] for r in reports),
@@ -98,11 +99,12 @@ def main():
     parser.add_argument("--long-bars", type=int, default=384)
     parser.add_argument("--bars-per-section", type=int, default=16,
                         help="Use 8 to reproduce the original 32-bar-loop evaluation.")
+    parser.add_argument("--arrangement-policy", choices=("model_only", "phrase_guided_v1", "phrase_guided"), default="model_only")
     args = parser.parse_args()
     if not 32 <= args.long_bars <= 4096:
         parser.error("long-bars must be between 32 and 4096")
     if not evaluate(args.checkpoint, args.output, args.chart_checkpoint, args.long_bars,
-                    args.bars_per_section)["deployment_gate_passed"]:
+                    args.bars_per_section, args.arrangement_policy)["deployment_gate_passed"]:
         raise SystemExit(1)
 
 

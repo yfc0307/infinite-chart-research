@@ -73,14 +73,28 @@ def write_midi(path: Path, bars: list[dict], config) -> dict:
 
     percussion = [e for e in events if e["role"] in DRUM_PITCHES]
     merged = {}
+    kit_events = velocity_adjustments = velocity_clamps = 0
+    rendered_kits = set()
     for event in percussion:
         if event["tick"] < 0 or event["end_tick"] <= event["tick"]:
             raise ValueError("MIDI events require a nonnegative onset and a positive duration")
+        encoded_event = event
+        if event.get("drum_style"):
+            drum_gain = float(event.get("drum_gain", 1))
+            if not math.isfinite(drum_gain) or not 0 < drum_gain <= 2:
+                raise ValueError("Drum gain must be positive and no greater than two")
+            scaled_velocity = round(event["velocity"] * drum_gain)
+            encoded_velocity = max(1, min(127, scaled_velocity))
+            kit_events += 1
+            velocity_adjustments += int(encoded_velocity != event["velocity"])
+            velocity_clamps += int(scaled_velocity != encoded_velocity)
+            rendered_kits.add(event["drum_style"])
+            encoded_event = {**event, "velocity": encoded_velocity}
         key = (event["tick"], event["pitch"])
         if key not in merged:
-            merged[key] = dict(event)
+            merged[key] = dict(encoded_event)
         else:
-            merged[key]["velocity"] = max(merged[key]["velocity"], event["velocity"])
+            merged[key]["velocity"] = max(merged[key]["velocity"], encoded_event["velocity"])
             merged[key]["end_tick"] = max(merged[key]["end_tick"], event["end_tick"])
     percussion_shortened = 0
     next_onset = {}
@@ -116,6 +130,12 @@ def write_midi(path: Path, bars: list[dict], config) -> dict:
             "percussion_source_events": len(percussion), "percussion_encoded_events": len(merged),
             "percussion_simultaneous_events_merged": len(percussion) - len(merged),
             "percussion_note_durations_shortened": percussion_shortened,
+            "percussion_kit_events": kit_events, "percussion_drum_styles": sorted(rendered_kits),
+            "percussion_velocity_adjustments": velocity_adjustments,
+            "percussion_velocity_clamps": velocity_clamps,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. "
+                                     "Custom procedural kit timbres are available in WAV and browser playback. "
+                                     "Standard MIDI uses the playback device's General MIDI percussion sounds.",
             "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping "
                                  "equal-pitch drum note at its next trigger. Distinct percussion onset times "
                                  "are preserved. JSON and WAV retain every source event."}
@@ -165,6 +185,9 @@ SliderTickRate:1
 
 def _voice_duration(event: dict, config) -> tuple[float, float]:
     role = event["role"]
+    if role in DRUM_PITCHES and event.get("drum_style"):
+        from .drum_synthesis import drum_duration
+        return drum_duration(event), 0
     duration = config.tick_to_seconds(event["end_tick"] - event["tick"])
     pitched_duration = duration if event.get("chart_hold") and event.get("backbone") else max(.06, duration)
     duration = {"kick": .30, "snare": .20, "hat": .075, "crash": .60, "accent": .32}.get(role, pitched_duration)
@@ -175,6 +198,9 @@ def _voice_duration(event: dict, config) -> tuple[float, float]:
 def synth_voice(event: dict, config, sample_rate: int) -> np.ndarray:
     """Render one simple procedural voice. This is a prototype synthesizer."""
     role = event["role"]
+    if role in DRUM_PITCHES and event.get("drum_style"):
+        from .drum_synthesis import render_drum
+        return render_drum(event, sample_rate)
     duration, release = _voice_duration(event, config)
     size = max(1, round((duration + release) * sample_rate))
     t = np.arange(size, dtype=np.float64) / sample_rate

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from collections import deque
+from copy import deepcopy
 from dataclasses import asdict, is_dataclass
 import hashlib
 import math
@@ -13,6 +14,8 @@ from torch import nn
 from .core import Config, _seed_for
 from .music import DRUM_PITCHES, ProceduralArranger
 from .music_schema import ROLE_INDEX
+from .arrangement_policy import PhraseGuidedPolicy, arrangement_provenance
+from .music_styles import resolve_music_style
 
 
 class LearnedMusicPolicy:
@@ -73,13 +76,18 @@ class LearnedMusicPolicy:
 class LearnedArranger:
     """Sample constrained music without modifying chart timing or lane patterns."""
 
-    def __init__(self, config: Config, policy: LearnedMusicPolicy, temperature: float = .9):
+    def __init__(self, config: Config, policy: LearnedMusicPolicy, temperature: float = .9,
+                 arrangement_policy: str = "model_only"):
         if config.beats_per_bar != 4 or config.subdivisions_per_beat != 4:
             raise ValueError("Learned music requires 16 steps per bar")
         if not math.isfinite(temperature) or temperature <= 0:
             raise ValueError("Music temperature must be positive and finite")
         self.config, self.policy, self.temperature = config, policy, temperature
-        self.is_trained, self.provenance = policy.is_trained, policy.provenance
+        self.is_trained = policy.is_trained
+        self.provenance = {**deepcopy(policy.provenance), **arrangement_provenance(arrangement_policy)}
+        self.arrangement_policy = arrangement_policy
+        self._guide = (PhraseGuidedPolicy(config, section_drums=arrangement_policy == "phrase_guided")
+                       if arrangement_policy != "model_only" else None)
         self._rng = torch.Generator(device="cpu").manual_seed(_seed_for(config.seed, "learned-music-sampling") % 2**63)
         self._records = deque(maxlen=policy.context_steps - 1)
         self._previous_anchors = [[0, 0, 0] for _ in range(4)]
@@ -87,6 +95,7 @@ class LearnedArranger:
         self._previous_background = [[0, 0, 0] for _ in range(12)]
         self._previous_background_count = 0
         self._active_background: list[dict] = []
+        self._active_anchors: list[dict] = []
         self.next_bar_index = 0
 
     def _sample(self, logits: torch.Tensor, allowed: list[int] | None = None) -> int:
@@ -121,7 +130,15 @@ class LearnedArranger:
     def arrange_bar(self, bar: dict) -> dict:
         if bar["index"] != self.next_bar_index:
             raise ValueError(f"Music arranger expected bar {self.next_bar_index}")
+        source_bar = bar
+        music_plan = None
+        if self.arrangement_policy == "phrase_guided":
+            music_plan = resolve_music_style(self.config, bar)
+            programs = {name: music_plan[name] for name in ("bass_program", "lead_program", "pad_program")}
+            bar = {**bar, "style": {**bar["style"], **programs}}
         cfg, style = self.config, bar["style"]
+        if self._guide:
+            self._guide.begin_bar(bar, music_plan)
         loop_end = (bar["loop"] + 1) * cfg.bars_per_loop * cfg.ticks_per_bar
         by_step = {}
         for note in bar["notes"]:
@@ -131,6 +148,9 @@ class LearnedArranger:
             by_step.setdefault(step, []).append(note)
         music, counts = [], {"proposed_background": 0, "accepted_background": 0,
                              "capacity_background_rejections": 0, "duplicate_background_rejections": 0}
+        if self._guide:
+            counts.update(planned_background_events=0, policy_added_background=0,
+                          policy_suppressed_background=0, sounding_background_rejections=0)
         for phase in range(16):
             tick = bar["start_tick"] + phase * cfg.ticks_per_step
             notes = sorted(by_step.get(phase, []), key=lambda note: note["lane"])
@@ -146,48 +166,96 @@ class LearnedArranger:
                       "previous_background": self._previous_background,
                       "previous_background_count": self._previous_background_count}
             self._active_background = [event for event in self._active_background if event["end_tick"] > tick]
+            if self._guide:
+                self._active_anchors = [event for event in self._active_anchors if event["end_tick"] > tick]
             count_logits, hidden = self.policy.predict([*self._records, record])
             capacity = max(0, 6 - len(self._active_background))
             proposed_count = self._sample(count_logits)
-            count = min(proposed_count, capacity)
+            requested_count = proposed_count
+            planned_roles = []
+            if self._guide:
+                planned_roles, minimum = self._guide.background_plan(bar, phase, notes)
+                requested_count = max(minimum, min(proposed_count, len(planned_roles)))
+                counts["planned_background_events"] += minimum
+                counts["policy_added_background"] += max(0, requested_count - proposed_count)
+                counts["policy_suppressed_background"] += max(0, proposed_count - requested_count)
+            count = min(requested_count, capacity)
             counts["proposed_background"] += proposed_count
-            counts["capacity_background_rejections"] += proposed_count - count
+            counts["capacity_background_rejections"] += requested_count - count
             outputs = self.policy.decode(hidden, count)
             anchors = [[0, 0, 0] for _ in range(4)]
             anchor_valid = [False] * 4
             events = []
             for note in notes:
                 lane, role = note["lane"], note["role"]
-                pitch = DRUM_PITCHES[role] if role in DRUM_PITCHES else self._sample(outputs["anchor_pitch"][lane], self._pitches(style, role))
+                if role in DRUM_PITCHES:
+                    pitch = DRUM_PITCHES[role]
+                elif self._guide:
+                    pitch = self._guide.choose_pitch(outputs["anchor_pitch"][lane], role, bar, phase, self._sample)
+                    if pitch is None:
+                        raise ValueError("Arrangement policy has no valid backbone pitch")
+                    self._guide.accept_pitch(pitch, role, bar, phase)
+                else:
+                    pitch = self._sample(outputs["anchor_pitch"][lane], self._pitches(style, role))
                 hold = note["end_tick"] > tick
                 end_tick = note["end_tick"] if hold else tick + cfg.ticks_per_step
                 program = self._program(style, role)
                 event = {"tick": tick, "end_tick": end_tick, "role": role, "pitch": pitch,
                          "velocity": note["velocity"], "program": program, "backbone": True,
                          "chart_note_id": note["id"], "chart_hold": hold}
+                if self._guide and role in DRUM_PITCHES:
+                    event.update(self._guide.percussion_metadata(role, bar, phase, backbone=True))
                 events.append(event)
+                if self._guide:
+                    self._active_anchors.append(event)
                 anchors[lane] = [pitch, min(16, (end_tick - tick) // cfg.ticks_per_step), 16 if role in DRUM_PITCHES else program // 8]
                 anchor_valid[lane] = True
             background = []
             occupied = {(event["pitch"], event["program"], event["role"] in DRUM_PITCHES) for event in events}
+            sounding = ({(event["pitch"], event["program"], event["role"] in DRUM_PITCHES)
+                         for event in [*self._active_background, *self._active_anchors]}
+                        if self._guide else set())
             for slot in range(count):
-                family = self._sample(outputs["background_family"][slot])
-                raw_pitch = self._sample(outputs["background_pitch"][slot])
-                role = self._background_role(family, raw_pitch)
-                pitch = DRUM_PITCHES[role] if role in DRUM_PITCHES else self._sample(outputs["background_pitch"][slot], self._pitches(style, role))
-                duration = self._sample(outputs["background_duration"][slot]) + 1
+                if self._guide:
+                    role = planned_roles[slot]
+                    program = self._program(style, role)
+                    excluded = {pitch for pitch, active_program, drum in occupied | sounding
+                                if active_program == program and drum == (role in DRUM_PITCHES)}
+                    pitch = (DRUM_PITCHES[role] if role in DRUM_PITCHES else
+                             self._guide.choose_pitch(outputs["background_pitch"][slot], role,
+                                                      bar, phase, self._sample, slot=slot, excluded=excluded))
+                    if pitch is None:
+                        counts["sounding_background_rejections"] += 1
+                        continue
+                    duration = self._guide.choose_duration(outputs["background_duration"][slot], role,
+                                                           bar, phase, self._sample)
+                else:
+                    family = self._sample(outputs["background_family"][slot])
+                    raw_pitch = self._sample(outputs["background_pitch"][slot])
+                    role = self._background_role(family, raw_pitch)
+                    pitch = DRUM_PITCHES[role] if role in DRUM_PITCHES else self._sample(outputs["background_pitch"][slot], self._pitches(style, role))
+                    duration = self._sample(outputs["background_duration"][slot]) + 1
                 end_tick = min(tick + duration * cfg.ticks_per_step, loop_end)
                 program = self._program(style, role)
                 identity = (pitch, program, role in DRUM_PITCHES)
                 if identity in occupied:
                     counts["duplicate_background_rejections"] += 1
                     continue
+                if identity in sounding:
+                    counts["sounding_background_rejections"] += 1
+                    continue
                 occupied.add(identity)
                 event = {"tick": tick, "end_tick": end_tick, "role": role, "pitch": pitch,
-                         "velocity": round(25 + 15 * bar["target_intensity"]), "program": program,
+                         "velocity": (self._guide.background_velocity(role, bar) if self._guide
+                                      else round(25 + 15 * bar["target_intensity"])), "program": program,
                          "backbone": False}
+                if self._guide and role in DRUM_PITCHES:
+                    event.update(self._guide.percussion_metadata(role, bar, phase, backbone=False))
                 events.append(event)
                 self._active_background.append(event)
+                if self._guide:
+                    sounding.add(identity)
+                    self._guide.accept_pitch(pitch, role, bar, phase)
                 background.append([pitch, (end_tick - tick) // cfg.ticks_per_step, 16 if role in DRUM_PITCHES else program // 8])
             counts["accepted_background"] += len(background)
             self._previous_anchors, self._previous_anchor_valid = anchors, anchor_valid
@@ -196,20 +264,28 @@ class LearnedArranger:
             self._records.append(record)
             music.extend(events)
         self.next_bar_index += 1
-        counts["suppressed_background"] = counts["proposed_background"] - counts["accepted_background"]
-        return {**bar, "music": sorted(music, key=lambda event: (event["tick"], not event["backbone"], event["pitch"])),
+        counts["suppressed_background"] = (counts["proposed_background"]
+                                           + counts.get("policy_added_background", 0)
+                                           - counts["accepted_background"])
+        return {**source_bar, **({"music_plan": music_plan} if music_plan else {}),
+                "music": sorted(music, key=lambda event: (event["tick"], not event["backbone"], event["pitch"])),
                 "music_diagnostics": {**counts, "backend": "learned", "history_steps": len(self._records),
                                       "active_background": len(self._active_background), "maximum_background_voices": 6,
+                                      "arrangement_policy": self.arrangement_policy,
+                                      "arrangement_policy_version": self.provenance["arrangement_policy_version"],
+                                      **(self._guide.diagnostics(bar) if self._guide else {}),
                                       "checkpoint_sha256": self.provenance["checkpoint_sha256"]}}
 
 
-def build_arranger_factory(checkpoint: str | Path, temperature: float = .9, cpu_threads: int = 2):
+def build_arranger_factory(checkpoint: str | Path, temperature: float = .9, cpu_threads: int = 2,
+                           arrangement_policy: str = "model_only"):
+    metadata = arrangement_provenance(arrangement_policy)
     torch.set_num_threads(cpu_threads)
     policy = LearnedMusicPolicy(checkpoint)
 
     def factory(config: Config) -> LearnedArranger:
-        return LearnedArranger(config, policy, temperature)
+        return LearnedArranger(config, policy, temperature, arrangement_policy=arrangement_policy)
 
     factory.policy = policy
-    factory.provenance = policy.provenance
+    factory.provenance = {**deepcopy(policy.provenance), **metadata}
     return factory

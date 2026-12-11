@@ -28,6 +28,8 @@
           <p id="game-mode-help" class="microcopy control-help">Four-section loops · Applies to a new session</p>
           <label class="select-label hold-label">Hold frequency<select id="hold-mode" aria-describedby="hold-mode-help"><option value="rice">Rice</option><option value="rice_hybrid" selected>Rice Hybrid</option><option value="ln_hybrid">LN Hybrid</option></select></label>
           <p id="hold-mode-help" class="microcopy control-help">Current hold mix · Applies to a new session</p>
+          <label class="select-label music-style-label">Music style<select id="music-style" aria-describedby="music-style-help"><option value="auto" selected>Auto</option><option value="edm">EDM</option><option value="lofi">LoFi</option><option value="metal">Metal</option><option value="house">House</option><option value="techno">Techno</option><option value="drum_bass">Drum &amp; Bass</option><option value="trap">Trap</option><option value="acoustic_rock">Acoustic rock</option><option value="jazz_brushes">Jazz</option></select></label>
+          <p id="music-style-help" class="microcopy control-help">Style selected for each loop · Applies to a new session</p>
           <label class="select-label view-label">Play view<select id="play-view" aria-label="Play view" aria-describedby="play-view-help"><option value="immersive" selected>Play</option><option value="debug">Debug</option></select></label>
           <p id="play-view-help" class="microcopy control-help">Play hides settings after Start. Debug keeps all panels.</p>
           <p id="generator-info" class="microcopy">Chart generator ready</p>
@@ -66,7 +68,7 @@
         <div class="player-top"><span id="play-state"><span class="status-dot"></span> READY</span><span id="elapsed">00:00</span><div class="focus-actions"><button id="focus-pause" aria-keyshortcuts="Space">Pause</button><button id="focus-settings" aria-label="Back to settings" aria-keyshortcuts="Escape">Settings</button></div></div>
         <div class="playfield" id="playfield">
           <canvas id="chart" aria-label="Four-lane scrolling chart. Use D, F, J and K to play." tabindex="0"></canvas>
-          <div id="play-combo" aria-label="Current combo" aria-live="off" hidden><strong id="play-combo-value">0</strong><span class="combo-caption">COMBO</span></div>
+          <div id="play-combo" aria-label="Current combo and accuracy" aria-live="off" hidden><strong id="play-combo-value">0</strong><span class="combo-caption">COMBO</span><span class="play-accuracy"><strong id="play-accuracy-value">—</strong><span>ACCURACY</span></span></div>
           <div id="overlay" class="overlay"><div><span class="overlay-kicker">PLAN → CHART → MUSIC</span><h2 id="overlay-title">Find the flow.</h2><p id="overlay-copy">Start a session, then press<br><kbd>D</kbd> <kbd>F</kbd> <kbd>J</kbd> <kbd>K</kbd> as notes reach the line.</p></div></div>
           <div id="judgement" aria-live="off"></div>
           <div class="lane-keys"><span data-lane="0">D</span><span data-lane="1">F</span><span data-lane="2">J</span><span data-lane="3">K</span></div>
@@ -84,6 +86,7 @@
   </main>
   <script src="/judgement.js"></script>
   <script src="/play-feedback.js"></script>
+  <script src="/drum-synth.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>

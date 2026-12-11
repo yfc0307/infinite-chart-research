@@ -13,6 +13,8 @@ import math
 import random
 from typing import Any
 
+from .music_styles import MUSIC_STYLES
+
 
 SECTIONS = ("intro", "buildup", "chorus", "outro")
 HOLD_MODES = ("rice", "rice_hybrid", "ln_hybrid")
@@ -46,6 +48,7 @@ class Config:
     difficulty: float = 5.0
     hold_mode: str = "rice_hybrid"
     game_mode: str = "normal"
+    music_style: str = "auto"
 
     def __post_init__(self):
         for name in ("ticks_per_beat", "beats_per_bar", "bars_per_section",
@@ -71,6 +74,8 @@ class Config:
             raise ValueError("hold_mode must be rice, rice_hybrid or ln_hybrid")
         if not isinstance(self.game_mode, str) or self.game_mode not in GAME_MODES:
             raise ValueError("game_mode must be normal or stamina")
+        if not isinstance(self.music_style, str) or self.music_style not in MUSIC_STYLES:
+            raise ValueError("music_style must be auto or a supported loop style")
 
     @property
     def ticks_per_bar(self) -> int:

@@ -4,6 +4,8 @@ The framework generates charts before music. A causal chart Transformer predicts
 
 The browser synthesizes the resulting symbolic score. Musical-role tags used during generation, velocities and the sound palette remain procedural. During training, musical roles and attribute targets are estimated from MuScriptor transcriptions through one-to-one onset association within 75 ms.
 
+The interactive player applies [phrase-guided arrangement](arrangement_policy.md) around the frozen model. The current `phrase_guided_v2` policy adds [loop music styles and section-based drums](music_styles.md). The training and generation results below describe the original `model_only` decoding. The earlier `phrase_guided_v1` policy remains available. Each policy update has separate previews and validation records.
+
 ## Models
 
 Both Transformers have three layers, width 128, four attention heads, feedforward width 384, dropout 0.1 and context length 128 sixteenth-note steps. The chart model has 563,892 parameters. The music model has 647,247 parameters.

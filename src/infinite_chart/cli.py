@@ -10,6 +10,7 @@ from pathlib import Path
 import time
 
 from .core import Config, Generator, HOLD_MODES, GAME_MODES, audit_bars
+from .music_styles import MUSIC_STYLES
 from .music import backbone_audit, ProceduralArranger
 from .server import ROOT, load_profile, resolve_generator_factory, resolve_arranger_factory, serve
 
@@ -51,6 +52,8 @@ def main():
     server.add_argument("--heuristic", action="store_true")
     server.add_argument("--music-checkpoint", type=Path)
     server.add_argument("--procedural-music", action="store_true")
+    server.add_argument("--arrangement-policy", choices=("model_only", "phrase_guided_v1", "phrase_guided"), default="phrase_guided",
+                        help="Phrase-guided music is the player default. Model-only retains the original decoding.")
     for name in ("demo", "validate"):
         command = sub.add_parser(name)
         command.add_argument("--seed", type=int, default=20261211)
@@ -60,6 +63,7 @@ def main():
                              help="Rice has no holds, Rice Hybrid preserves current behavior, LN Hybrid targets 60%% holds.")
         command.add_argument("--game-mode", choices=GAME_MODES, default="normal",
                              help="Stamina plays intro and buildup once, then stays at chorus intensity.")
+        command.add_argument("--music-style", choices=MUSIC_STYLES, default="auto")
         command.add_argument("--bars-per-section", type=int, default=16,
                              help="Bars per section. Normal repeats four sections. Use 8 for the original 32-bar cycles.")
         command.add_argument("--profile", type=Path)
@@ -67,6 +71,8 @@ def main():
         command.add_argument("--heuristic", action="store_true")
         command.add_argument("--music-checkpoint", type=Path)
         command.add_argument("--procedural-music", action="store_true")
+        command.add_argument("--arrangement-policy", choices=("model_only", "phrase_guided_v1", "phrase_guided"), default="model_only",
+                             help="Music decoding policy. Export and validation retain the original model-only default.")
         command.add_argument("--output", type=Path, default=Path("artifacts") / name)
         if name == "demo":
             command.add_argument("--loops", type=int, default=2)
@@ -75,10 +81,12 @@ def main():
             command.add_argument("--minutes", type=float, default=10)
     args = parser.parse_args()
     if args.command == "serve":
-        serve(args.port, args.checkpoint, args.heuristic, args.music_checkpoint, args.procedural_music)
+        serve(args.port, args.checkpoint, args.heuristic, args.music_checkpoint, args.procedural_music,
+              args.arrangement_policy)
         return
     config = Config(seed=args.seed, bpm=args.bpm, difficulty=args.difficulty,
-                    bars_per_section=args.bars_per_section, hold_mode=args.hold_mode, game_mode=args.game_mode)
+                    bars_per_section=args.bars_per_section, hold_mode=args.hold_mode, game_mode=args.game_mode,
+                    music_style=args.music_style)
     if args.command == "demo":
         if not 1 <= args.loops <= 32:
             parser.error("loops must be between 1 and 32")
@@ -89,7 +97,7 @@ def main():
         count = math.ceil(args.minutes * 60 / config.seconds_per_bar)
     profile = load_profile(args.profile)
     bars, report = generated_bars(config, count, profile, resolve_generator_factory(args.checkpoint, args.heuristic),
-                                  resolve_arranger_factory(args.music_checkpoint, args.procedural_music))
+                                  resolve_arranger_factory(args.music_checkpoint, args.procedural_music, args.arrangement_policy))
     profile_path = args.profile or ROOT / "data/tsfm_profile.json"
     report["profile_path"] = str(profile_path.resolve()) if profile_path.is_file() else None
     report["profile_sha256"] = hashlib.sha256(profile_path.read_bytes()).hexdigest() if profile_path.is_file() else None
