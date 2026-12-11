@@ -1,0 +1,142 @@
+[
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/config.json",
+    "source_sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f",
+    "packaged": "experiments/reference/chart/config.json",
+    "packaged_sha256": "2d1349f31ad3c34366fc76c9b11751c8c3d2eb02ed7bc274a41bf339f0896c0f",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/history.jsonl",
+    "source_sha256": "a573af6e366996d3c18685d5303893718fcc07a610fb5639b4e003b368016e6f",
+    "packaged": "experiments/reference/chart/history.jsonl",
+    "packaged_sha256": "a573af6e366996d3c18685d5303893718fcc07a610fb5639b4e003b368016e6f",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/summary.json",
+    "source_sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd",
+    "packaged": "experiments/reference/chart/summary.json",
+    "packaged_sha256": "b7f6bef75c17826167db6a9667697f55944cdf5482458d31a57a6dcb9779d717",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/status.json",
+    "source_sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd",
+    "packaged": "experiments/reference/chart/status.json",
+    "packaged_sha256": "b7f6bef75c17826167db6a9667697f55944cdf5482458d31a57a6dcb9779d717",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/test.json",
+    "source_sha256": "0e30eda49550cc6ccc858acf90a88a4c5d7e1aa636e8d4ee32848fd62f0c06e9",
+    "packaged": "experiments/reference/chart/test.json",
+    "packaged_sha256": "20083085c31cf628da75a16e2e7331b65caa859e743fd460b6faf8f040f98ff0",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/untrained_validation.json",
+    "source_sha256": "07f15e58a43943b0c6c5a2705d84263600174b15bf906365e28b40329ca7fba8",
+    "packaged": "experiments/reference/chart/untrained_validation.json",
+    "packaged_sha256": "07f15e58a43943b0c6c5a2705d84263600174b15bf906365e28b40329ca7fba8",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/dataset_manifest.json",
+    "source_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+    "packaged": "experiments/reference/chart/dataset_manifest.json",
+    "packaged_sha256": "45ed6af591ab317e0a7fecae08faab5097a75af77409bc0a2490e4564a8f48d8",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/chart_training/run_seed20261211_v2/free_generation.json",
+    "source_sha256": "6f1e6e4f8fa063e2dd1331889e41c4452d20736a5ce5fa7c415a0de85ae0a511",
+    "packaged": "experiments/reference/chart/free_generation.json",
+    "packaged_sha256": "c77bb14f2ceb2bcf244809e97b8d317ec68246e0200d0ac5e7c35644d23eee50",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/config.json",
+    "source_sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211",
+    "packaged": "experiments/reference/music/config.json",
+    "packaged_sha256": "684a658b0d72bd1dd5daf37c8db7cf1b6bf9e3fd7d6dad17f77a43460f7955cb",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/history.jsonl",
+    "source_sha256": "c5b86a0d39105a23cf95e7da753ccdeda524aaaa593461adea31578c33a3d763",
+    "packaged": "experiments/reference/music/history.jsonl",
+    "packaged_sha256": "c5b86a0d39105a23cf95e7da753ccdeda524aaaa593461adea31578c33a3d763",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/summary.json",
+    "source_sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745",
+    "packaged": "experiments/reference/music/summary.json",
+    "packaged_sha256": "9d0e49fab8a54808814df1a0f099ec47c91e95ae149577ef32cbacf8dd0fd5ea",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/status.json",
+    "source_sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745",
+    "packaged": "experiments/reference/music/status.json",
+    "packaged_sha256": "9d0e49fab8a54808814df1a0f099ec47c91e95ae149577ef32cbacf8dd0fd5ea",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/test.json",
+    "source_sha256": "f174e3f08ba002484727367bccfd27300631825686f00f70fe7f4615051b7230",
+    "packaged": "experiments/reference/music/test.json",
+    "packaged_sha256": "0f8e07b6cd6dc1b427a9b755c7f139609c18a38f4c1419951ce5e3c91d27f3f3",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/untrained_validation.json",
+    "source_sha256": "1d89e3e31b0a170c777f47855e3751792f577f67a176d5e80b87986ccd04375e",
+    "packaged": "experiments/reference/music/untrained_validation.json",
+    "packaged_sha256": "1d89e3e31b0a170c777f47855e3751792f577f67a176d5e80b87986ccd04375e",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/dataset_manifest.json",
+    "source_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+    "packaged": "experiments/reference/music/dataset_manifest.json",
+    "packaged_sha256": "9c4c6f1b6fd0dfe62e9bb1371bacfb74716e9c1cb5d527225fe7cbfb2de3961c",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/conditioning_ablation.json",
+    "source_sha256": "8805bb6a9ce924245b8f83878ffbe9db78532d2dc4386c16684984c774c36fba",
+    "packaged": "experiments/reference/music/conditioning_ablation.json",
+    "packaged_sha256": "3a1766473539975cd0538689b2264f825c5992a907ed5da48fa9afe9e1af324c",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "artifacts/music_training/run_seed20261211/generation.json",
+    "source_sha256": "1263c06cce77ddeca10ce0c9321469afdf608c84f01f2ed34cf87972d14d4af9",
+    "packaged": "experiments/reference/music/generation.json",
+    "packaged_sha256": "80e32598151445c6a5ba228095f3d5a338ca0e7524e84b1fb2147c366ae2568a",
+    "changes": "Machine-specific paths normalized. Numerical values preserved."
+  },
+  {
+    "source": "data/tsfm_profile.json",
+    "source_sha256": "899abd2e8f285fb5d195f0bb3c97520c7f33c82e69342ebd42079aab40613135",
+    "packaged": "data/tsfm_profile.json",
+    "packaged_sha256": "17306b4ecca384753ef215df58472138aabab52b402a0937ab42c14f6b604f6e",
+    "changes": "Descriptive source, usage and timing metadata updated. Training statistics unchanged."
+  },
+  {
+    "source": "artifacts/chart_training/active_model.json",
+    "source_sha256": "181851b558d33a1bc3ea22241322dc0d445eb36f63c07c9593fa97d6b0725d30",
+    "packaged": "artifacts/chart_training/active_model.json",
+    "packaged_sha256": "38140baefc79889c9c134e48c41559321c3c9077eb8574c75602d11727ca60ee",
+    "changes": "Run and validation-report paths point to packaged reference records. Checkpoint identity unchanged."
+  },
+  {
+    "source": "artifacts/music_training/active_model.json",
+    "source_sha256": "abc782fd5ff10ce4521734a285f03ff46365ff5d890248df3008fb5a43a45a6d",
+    "packaged": "artifacts/music_training/active_model.json",
+    "packaged_sha256": "3da7bc424ce68ec53c07481ffbd2b301a3f414e313864606509e51eec9230347",
+    "changes": "Run and validation-report paths point to packaged reference records. Checkpoint identity unchanged."
+  }
+]

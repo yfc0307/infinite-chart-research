@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "python": {
+    "passed": 120,
+    "subtests_passed": 164,
+    "seconds": 21.97
+  },
+  "javascript": {
+    "passed": 21,
+    "failed": 0,
+    "milliseconds": 86.5027
+  },
+  "frozen_chart_audit": {
+    "passed": true,
+    "learned_bars": 1088,
+    "matched_procedural_comparators": true,
+    "difficulty_note_rates_match_reference": true
+  },
+  "frozen_music_audit": {
+    "passed": true,
+    "conditions": 12,
+    "bars": 1088,
+    "chart_notes": 11227,
+    "accompaniment_events": 9258,
+    "reference_totals_match": true
+  },
+  "source_preflight": {
+    "charts": 1067,
+    "recordings": 794,
+    "songs": 780,
+    "score_caches": 794,
+    "source_data_modified": false,
+    "muscriptor_source_config_weights_checked": true
+  },
+  "training_rerun": false,
+  "full_transcription_rerun": false,
+  "fresh_dependency_install_tested": false
+}

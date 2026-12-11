@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "project": "Infinite-Chart",
+  "source": "Ranked osu!mania training partition",
+  "profile_fit_split": "train",
+  "train": {
+    "charts": 855,
+    "songs": 624,
+    "audio_files": 634,
+    "note_rate_hz": {
+      "p10": 8.12251164541773,
+      "p50": 9.820849344865696,
+      "p90": 11.769848108613203
+    },
+    "hold_ratio": 0.1930379031744499,
+    "lane_probabilities": [
+      0.246379878100137,
+      0.25379165271480897,
+      0.25399091605672225,
+      0.24583755312833175
+    ],
+    "mean_chord_onset_fraction": 0.451465708607966,
+    "mean_sixteenth_grid_error_beats_p95": 0.022272938515021802,
+    "aggregation": "Rate percentiles and chord statistics weight training charts equally. Hold and lane proportions pool training notes.",
+    "note_rate_definition": "Note onsets divided by associated full audio duration in seconds",
+    "n_notes": 973586
+  },
+  "usage": "Training-only density and lane statistics used by the chart generator and procedural comparator.",
+  "difficulty_semantics": "Source star ratings describe ranked charts. Generated intensity is not a calibrated osu!mania star rating.",
+  "role_labels": "No chart-note musical-role labels exist. Transcription pitch/program/drum estimates are unaligned pseudo-labels.",
+  "timing_policy": "Original source timestamps are preserved. Training conversion uses audited sixteenth-note quantization.",
+  "source_counts": {
+    "train": {
+      "charts": 855,
+      "audio_files": 634,
+      "songs": 624
+    },
+    "val": {
+      "charts": 100,
+      "audio_files": 79,
+      "songs": 78
+    },
+    "test": {
+      "charts": 112,
+      "audio_files": 81,
+      "songs": 78
+    }
+  }
+}

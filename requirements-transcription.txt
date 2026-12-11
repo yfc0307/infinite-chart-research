@@ -1,0 +1,7 @@
+# Optional source-audio transcription dependencies.
+# Install the project with [ml] first.
+mido>=1.3
+einops>=0.4
+packaging>=20
+safetensors>=0.4
+huggingface-hub>=0.24,<1

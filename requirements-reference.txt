@@ -1,0 +1,6 @@
+# Versions recorded in the original experiment environment.
+numpy==1.26.4
+torch==2.11.0
+pytest==9.2.0
+# Original GPU build: torch 2.11.0+cu128, Python 3.10.20.
+# Install a suitable CUDA build separately when reproducing GPU training.

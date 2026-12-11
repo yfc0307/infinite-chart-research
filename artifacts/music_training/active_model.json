@@ -1,0 +1,11 @@
+{
+  "checkpoint": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+  "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+  "run": "experiments/reference/music",
+  "validation_report": "experiments/reference/music/generation.json",
+  "activated_date": "2026-12-11",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "epoch": 20,
+  "training_performed": true,
+  "deployment_gate_passed": true
+}

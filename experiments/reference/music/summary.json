@@ -1,0 +1,164 @@
+{
+  "state": "complete",
+  "updated_utc": "2026-12-11T05:58:53.213127+00:00",
+  "smoke": false,
+  "epochs_completed": 20,
+  "best_epoch": 20,
+  "global_step": 5100,
+  "elapsed_seconds": 301.5177313000895,
+  "parameter_count": 647247,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "precision": "bfloat16",
+  "untrained_validation": {
+    "loss": 16.110475823080673,
+    "components_nll": {
+      "count": 2.8442719259618428,
+      "anchor_pitch": 4.914850255089763,
+      "anchor_duration": 2.7727234441930984,
+      "anchor_family": 2.9691579781729796,
+      "background_pitch": 4.933011135770174,
+      "background_duration": 2.8582533871764033,
+      "background_family": 2.7943402113204985
+    },
+    "song_macro_loss": 16.1069457847438,
+    "background_count_accuracy": 0.0358692210259658,
+    "background_count_mae": 5.425815389487017,
+    "background_presence": {
+      "precision": 0.44418340764891084,
+      "recall": 0.9866519933259966,
+      "f1": 0.6125854088604804,
+      "true_positive": 55586,
+      "false_positive": 69556,
+      "false_negative": 752
+    },
+    "background_pitch_onset": {
+      "precision": 0.008559727481223883,
+      "recall": 0.032677872826310767,
+      "f1": 0.013565953594453171,
+      "true_positive": 6983,
+      "false_positive": 808814,
+      "false_negative": 206709
+    },
+    "steps": 126320,
+    "songs": 77,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 815797,
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.0038119073976031186,
+        "duration": 0.03300765269288155,
+        "family": 0.02122539346392646
+      },
+      "background": {
+        "pitch": 0.00897085524961159,
+        "duration": 0.03896729872901185,
+        "family": 0.11031765344514535
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 3.632545603311354,
+      "background": 8.024521273608745
+    },
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "seconds": 1.0320365999359637,
+    "limited_batches": null,
+    "chart_conditions": "observed source chart",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous anchor and background music events",
+    "attribute_conditioning": "Reference background count and reference active anchor slots",
+    "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+    "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+  },
+  "best_validation": {
+    "loss": 4.36106393309493,
+    "components_nll": {
+      "count": 0.8816789381861914,
+      "anchor_pitch": 1.016077141340184,
+      "anchor_duration": 0.22911742570661067,
+      "anchor_family": 0.11614662629782181,
+      "background_pitch": 2.0762177596179607,
+      "background_duration": 0.595581125521779,
+      "background_family": 0.3494551356424346
+    },
+    "song_macro_loss": 4.403241401363492,
+    "background_count_accuracy": 0.68863204559848,
+    "background_count_mae": 0.6522878404053198,
+    "background_presence": {
+      "precision": 0.9069366298410613,
+      "recall": 0.783946891973446,
+      "f1": 0.8409688106934765,
+      "true_positive": 44166,
+      "false_positive": 4532,
+      "false_negative": 12172
+    },
+    "background_pitch_onset": {
+      "precision": 0.4998925108931034,
+      "recall": 0.44614679070812197,
+      "f1": 0.4714929687519318,
+      "true_positive": 95338,
+      "false_positive": 95379,
+      "false_negative": 118354
+    },
+    "steps": 126320,
+    "songs": 77,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 190717,
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.7263801318765943,
+        "duration": 0.9285941184964143,
+        "family": 0.9574048226404197
+      },
+      "background": {
+        "pitch": 0.4475553600509144,
+        "duration": 0.806211744005391,
+        "family": 0.8785588604159257
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 0.1526110603070703,
+      "background": 0.5550465155457387
+    },
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "seconds": 0.6872218998614699,
+    "limited_batches": null,
+    "chart_conditions": "observed source chart",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous anchor and background music events",
+    "attribute_conditioning": "Reference background count and reference active anchor slots",
+    "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+    "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+  },
+  "test_evaluated": false,
+  "checkpoint_sha256": {
+    "best.pt": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+    "latest.pt": "aa85a89c8620e5dd9f86a33e8c7f2cb89fd3c0ed356e14a8e06efb7527e8c2ec"
+  },
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "best_checkpoint_reload_verified": true,
+  "starting_manifest_snapshot": "artifacts\\music_training\\run_seed20261211\\dataset_manifest.json",
+  "final_manifest_hash_verified": true,
+  "peak_cuda_memory_bytes": 493818880
+}

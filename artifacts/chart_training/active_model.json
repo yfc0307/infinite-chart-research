@@ -1,0 +1,11 @@
+{
+  "checkpoint": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+  "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+  "run": "experiments/reference/chart",
+  "validation_report": "experiments/reference/chart/free_generation.json",
+  "activated_date": "2026-12-11",
+  "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+  "epoch": 12,
+  "training_performed": true,
+  "deployment_gate_passed": true
+}
