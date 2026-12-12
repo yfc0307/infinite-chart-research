@@ -1,0 +1,142 @@
+{
+  "protocol_version": "matched_rules_only_music_v1",
+  "written_before_generation_utc": "2026-12-11T21:35:59.487263+00:00",
+  "conditions": [
+    {
+      "id": "seed67",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 67,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      }
+    },
+    {
+      "id": "seed114514",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      }
+    },
+    {
+      "id": "seed1919810",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 1919810,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      }
+    },
+    {
+      "id": "stamina_boundary",
+      "primary_comparison": false,
+      "bars": 64,
+      "config": {
+        "seed": 114514,
+        "bpm": 280,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "ln_hybrid",
+        "game_mode": "stamina",
+        "music_style": "auto"
+      }
+    }
+  ],
+  "arrangement_policy": "phrase_guided",
+  "arrangement_policy_version": "phrase_guided_v2",
+  "temperature": 0.9,
+  "rules_only_version": "uniform_scores_fixed_optional_counts_v1",
+  "arms": {
+    "learned": "Frozen music model scores passed through phrase_guided_v2",
+    "rules_only": "Zero attribute logits and fixed count proposals passed through the identical phrase_guided_v2 implementation"
+  },
+  "rules_only_count": "One proposed event at chorus phases 3 and 11, zero at every other phase. Mandatory groove, harmony and melody events are supplied identically by the shared arranger.",
+  "shared_controls": [
+    "One generated source chart per condition",
+    "Seed",
+    "Chart roles and velocities",
+    "Style plan",
+    "Harmony and motif rules",
+    "Drum patterns and timbres",
+    "Voice and duplicate constraints",
+    "Renderer and gain"
+  ],
+  "metrics": [
+    "backbone lead interval distribution",
+    "two-bar pitch-class recurrence at shared lead positions",
+    "background onset density and duration",
+    "melodic pitch diversity and pitch-class entropy",
+    "exact melodic bar-signature diversity"
+  ],
+  "aggregation": "Primary three-seed condition means and sample standard deviations, plus paired learned-minus-rules differences. Boundary conditions are excluded. No inferential significance test or quality ranking is performed.",
+  "checkpoint_sha256": {
+    "chart": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+    "music": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981"
+  },
+  "source_sha256": {
+    "compare_rules_only.py": "7d006a00a962b7d801bef2d53c9dc892012bd71858782c1bb51877fc8fa03376",
+    "compare_arrangements.py": "13bffa4b09077cc7351d327f0bca33eac064479234e0de2c1fb3ea9b192b14d5",
+    "learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+    "arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+    "music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+    "drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+    "drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70",
+    "core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
+    "learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
+    "export.py": "6621760ea62301f21d5d78631be6876bdb220cb127eef720ae01c81786bee902"
+  },
+  "profile_sha256": "43d1bbb170f68cabb8a49db758fc81833127596e2c712ffaa9c2f963ee1768b8",
+  "sample_rate": 24000,
+  "cpu_threads": 2,
+  "human_evaluation_performed": false,
+  "interpretation": "Complete music-decoding pipeline comparison with a shared frozen chart generator. It does not isolate pitch alone, because model-derived duration and optional-count scores are also removed."
+}

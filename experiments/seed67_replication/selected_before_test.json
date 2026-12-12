@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-11T21:41:09.837451+00:00",
+  "seeds": [
+    67,
+    114514,
+    1919810
+  ],
+  "models": {
+    "chart": {
+      "runs": [
+        {
+          "seed": 67,
+          "checkpoint": "experiments/seed67_replication/chart_seed67/best.pt",
+          "checkpoint_sha256": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+          "config_path": "experiments/seed67_replication/chart_seed67/config.json",
+          "config_sha256": "26766e25cbbe73aecc45ceb415f129d88ccddb9599ab7a31164109163d58a341",
+          "summary_path": "experiments/seed67_replication/chart_seed67/summary.json",
+          "summary_sha256": "308a567c019e4ff02d945d8ea3b29394d3a784e43227b56af1f65febdb79513c",
+          "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+          "best_epoch": 12,
+          "global_step": 3156
+        },
+        {
+          "seed": 114514,
+          "checkpoint": "experiments/generator_seed_replications/chart_seed114514/best.pt",
+          "checkpoint_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+          "config_path": "experiments/generator_seed_replications/chart_seed114514/config.json",
+          "config_sha256": "ccfd44f66f20edab3c0a54ad4305259fcb3dc93e8dc5ba8a43a523287c0799d4",
+          "summary_path": "experiments/generator_seed_replications/chart_seed114514/summary.json",
+          "summary_sha256": "36fcc7bb6292535c9a8b06dcbb9c4916e1efc54fa6b1a59474a9ce1e478f594b",
+          "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+          "best_epoch": 12,
+          "global_step": 3156
+        },
+        {
+          "seed": 1919810,
+          "checkpoint": "experiments/generator_seed_replications/chart_seed1919810/best.pt",
+          "checkpoint_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+          "config_path": "experiments/generator_seed_replications/chart_seed1919810/config.json",
+          "config_sha256": "e55541e18b108d62e75ce0c0a2eeac0c78c6ff3e1d6e924910aa2eace4def23a",
+          "summary_path": "experiments/generator_seed_replications/chart_seed1919810/summary.json",
+          "summary_sha256": "983896c7cc781bc0d72fd35ca0cae8fdc2a6d4738ba09df65e143c960a316bb7",
+          "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+          "best_epoch": 12,
+          "global_step": 3156
+        }
+      ]
+    },
+    "music": {
+      "runs": [
+        {
+          "seed": 67,
+          "checkpoint": "experiments/seed67_replication/music_seed67/best.pt",
+          "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+          "config_path": "experiments/seed67_replication/music_seed67/config.json",
+          "config_sha256": "336d36ce16652becbb212441ea94b9b3b7177d97a0b5c51280f98d71774a7a73",
+          "summary_path": "experiments/seed67_replication/music_seed67/summary.json",
+          "summary_sha256": "1298fbce9cbc825a5fa2b9d236ba4990dfbd159009c63e5c35641d724fa3e9c1",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 114514,
+          "checkpoint": "experiments/generator_seed_replications/music_seed114514/best.pt",
+          "checkpoint_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+          "config_path": "experiments/generator_seed_replications/music_seed114514/config.json",
+          "config_sha256": "62909a7036f1089f827fc056a199efb0c6580c1394b643fc1dcf005faf728be7",
+          "summary_path": "experiments/generator_seed_replications/music_seed114514/summary.json",
+          "summary_sha256": "3a4a168a7cab77d0664cd0215916c7465c818fa561fc8720fc8f96054806cca0",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 1919810,
+          "checkpoint": "experiments/generator_seed_replications/music_seed1919810/best.pt",
+          "checkpoint_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+          "config_path": "experiments/generator_seed_replications/music_seed1919810/config.json",
+          "config_sha256": "9382516e3598bdeb9016cdac554a37bb680d7f4c7f337ddba7e5ace88ab9ec22",
+          "summary_path": "experiments/generator_seed_replications/music_seed1919810/summary.json",
+          "summary_sha256": "34bfb50109a227d5cbb00f3ec62f3ef96cd32a4291601c6408ac3bb80f0842ec",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        }
+      ]
+    },
+    "music_history": {
+      "runs": [
+        {
+          "seed": 67,
+          "checkpoint": "experiments/seed67_replication/music_history_seed67/best.pt",
+          "checkpoint_sha256": "6ed698983f7df45c74119ab14dbab370d2c658ea2849883085cc8de948b7b06a",
+          "config_path": "experiments/seed67_replication/music_history_seed67/config.json",
+          "config_sha256": "2aa100ad4bbed41d9d4070822053955c62c7f97ffbef6254f3c6396176cefeff",
+          "summary_path": "experiments/seed67_replication/music_history_seed67/summary.json",
+          "summary_sha256": "c13c099dc39c0c2ca86c63cb0d1d487840d08f9fa0c9824022cafde431a87aa2",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 114514,
+          "checkpoint": "experiments/music_comparisons/music_history_seed114514/best.pt",
+          "checkpoint_sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+          "config_path": "experiments/music_comparisons/music_history_seed114514/config.json",
+          "config_sha256": "dd0fc54bb8390bc6d3e2c938860195c2d053d3eecff8a6c1e61bc31915bac2f0",
+          "summary_path": "experiments/music_comparisons/music_history_seed114514/summary.json",
+          "summary_sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 1919810,
+          "checkpoint": "experiments/music_comparisons/music_history_seed1919810/best.pt",
+          "checkpoint_sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+          "config_path": "experiments/music_comparisons/music_history_seed1919810/config.json",
+          "config_sha256": "9a14c8111062fd27233743cf53b9f20787779513bacfe8694998de679b47d02d",
+          "summary_path": "experiments/music_comparisons/music_history_seed1919810/summary.json",
+          "summary_sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        }
+      ]
+    },
+    "chart_structure": {
+      "runs": [
+        {
+          "seed": 67,
+          "checkpoint": "experiments/seed67_replication/chart_structure_seed67/best.pt",
+          "checkpoint_sha256": "458d3b3c3bb2c394b26155ccb08d3fb04cf0937636c2dfbe8497ee132b17e698",
+          "config_path": "experiments/seed67_replication/chart_structure_seed67/config.json",
+          "config_sha256": "4696911bebd56f00b439ea82d5b64ce5eb6583ee6e6fef7f7bf8c845a120a2f4",
+          "summary_path": "experiments/seed67_replication/chart_structure_seed67/summary.json",
+          "summary_sha256": "182f350506925f6a62edf05dfed411804e814d7dd2378b0ca84d04cb77003219",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 114514,
+          "checkpoint": "experiments/music_comparisons/chart_structure_seed114514/best.pt",
+          "checkpoint_sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+          "config_path": "experiments/music_comparisons/chart_structure_seed114514/config.json",
+          "config_sha256": "879ecc609d24efa2c7f35fd5795030ece1b38339eea559b534bc0a08b6855f52",
+          "summary_path": "experiments/music_comparisons/chart_structure_seed114514/summary.json",
+          "summary_sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 1919810,
+          "checkpoint": "experiments/music_comparisons/chart_structure_seed1919810/best.pt",
+          "checkpoint_sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+          "config_path": "experiments/music_comparisons/chart_structure_seed1919810/config.json",
+          "config_sha256": "c7e5082cf7a1d96ac31f5ea5fda346bb690d3efc139b2b57f88eb6e91416181a",
+          "summary_path": "experiments/music_comparisons/chart_structure_seed1919810/summary.json",
+          "summary_sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        }
+      ]
+    },
+    "lstm": {
+      "runs": [
+        {
+          "seed": 67,
+          "checkpoint": "experiments/seed67_replication/lstm_seed67/best.pt",
+          "checkpoint_sha256": "c733432cf2149f28d8ad51717dd5abccd1452970e9a930ec5e702a54eece5149",
+          "config_path": "experiments/seed67_replication/lstm_seed67/config.json",
+          "config_sha256": "93aa52dd37872186f6738f93e1182b68ab7b4cad3137bceb4063276781534ff1",
+          "summary_path": "experiments/seed67_replication/lstm_seed67/summary.json",
+          "summary_sha256": "598be9183e20b4777f58cdabffa2163963d5c8517477d216f66f72fcf18dd1a9",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 114514,
+          "checkpoint": "experiments/lstm_comparisons/lstm_seed114514/best.pt",
+          "checkpoint_sha256": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+          "config_path": "experiments/lstm_comparisons/lstm_seed114514/config.json",
+          "config_sha256": "30d710596b1ec2638a407c4c49cefe47e9734ce2d7f7e4f8f6e159e048a3b46a",
+          "summary_path": "experiments/lstm_comparisons/lstm_seed114514/summary.json",
+          "summary_sha256": "06a9e703bddf4218caa7adafcc5b932cdc08dabf8901175939c1917a8de16a80",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        },
+        {
+          "seed": 1919810,
+          "checkpoint": "experiments/lstm_comparisons/lstm_seed1919810/best.pt",
+          "checkpoint_sha256": "008294b46682bac3ec7f09e1301bbfb0aed5463743f0b58886f27abbce60b09c",
+          "config_path": "experiments/lstm_comparisons/lstm_seed1919810/config.json",
+          "config_sha256": "df5fbfeee9abd6b1ddf277e277aad5f011b01b1d46c27e2c76e2b1127516e016",
+          "summary_path": "experiments/lstm_comparisons/lstm_seed1919810/summary.json",
+          "summary_sha256": "e9768e6e5f99b78c27cce4dc661df2f922a7ca9925c16402563740290156d026",
+          "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+          "best_epoch": 20,
+          "global_step": 5100
+        }
+      ]
+    }
+  },
+  "protocol_sha256": "b008dbf0f305f5421f75bf5f9398a89a819eba7ca64ce14cafe779be9e7fa3e9",
+  "analysis_protocol_sha256": "09a0ef75be9936a2294e417b6fcd64582448fc57d16c9863f7bda5665ba367c2",
+  "equal_seed_weight": true,
+  "prior_test_observed": true,
+  "new_test_evaluated": false
+}

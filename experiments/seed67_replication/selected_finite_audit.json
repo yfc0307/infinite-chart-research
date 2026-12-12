@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "condition": "chart",
+      "seed": 67,
+      "checkpoint_sha256": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+      "model": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "condition": "chart",
+      "seed": 114514,
+      "checkpoint_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+      "model": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "condition": "chart",
+      "seed": 1919810,
+      "checkpoint_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+      "model": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "condition": "music",
+      "seed": 67,
+      "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "music",
+      "seed": 114514,
+      "checkpoint_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "music",
+      "seed": 1919810,
+      "checkpoint_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "music_history",
+      "seed": 67,
+      "checkpoint_sha256": "6ed698983f7df45c74119ab14dbab370d2c658ea2849883085cc8de948b7b06a",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "music_history",
+      "seed": 114514,
+      "checkpoint_sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "music_history",
+      "seed": 1919810,
+      "checkpoint_sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "chart_structure",
+      "seed": 67,
+      "checkpoint_sha256": "458d3b3c3bb2c394b26155ccb08d3fb04cf0937636c2dfbe8497ee132b17e698",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "chart_structure",
+      "seed": 114514,
+      "checkpoint_sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "chart_structure",
+      "seed": 1919810,
+      "checkpoint_sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "condition": "lstm",
+      "seed": 67,
+      "checkpoint_sha256": "c733432cf2149f28d8ad51717dd5abccd1452970e9a930ec5e702a54eece5149",
+      "model": {
+        "tensors": 57,
+        "elements": 648815
+      },
+      "optimizer": {
+        "tensors": 171,
+        "elements": 1297687
+      }
+    },
+    {
+      "condition": "lstm",
+      "seed": 114514,
+      "checkpoint_sha256": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+      "model": {
+        "tensors": 57,
+        "elements": 648815
+      },
+      "optimizer": {
+        "tensors": 171,
+        "elements": 1297687
+      }
+    },
+    {
+      "condition": "lstm",
+      "seed": 1919810,
+      "checkpoint_sha256": "008294b46682bac3ec7f09e1301bbfb0aed5463743f0b58886f27abbce60b09c",
+      "model": {
+        "tensors": 57,
+        "elements": 648815
+      },
+      "optimizer": {
+        "tensors": 171,
+        "elements": 1297687
+      }
+    }
+  ],
+  "created_utc": "2026-12-11T21:41:09.837451+00:00"
+}

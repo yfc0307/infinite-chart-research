@@ -1,0 +1,245 @@
+{
+  "passed": true,
+  "split": "val",
+  "checks": 396,
+  "failures": [],
+  "maximum_numeric_error": 2.220446049250313e-16,
+  "method": "Independent standard-library arithmetic. Equal means use math.fsum and SD uses the n-1 denominator. No production analysis functions are imported.",
+  "audit_script_sha256": "93c868461b8ccebb2c9af04755d47aebb905672002750cf6a5723f265f8b4610",
+  "sources_and_reports": [
+    {
+      "path": "experiments/generator_seed_replications/analysis_protocol.json",
+      "sha256": "100cc511ab26d0eb44742204f770775188b8163af95ae1b05a11df6d2d5ded6f"
+    },
+    {
+      "path": "experiments/generator_seed_replications/protocol.json",
+      "sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c"
+    },
+    {
+      "path": "src/infinite_chart/generator_seed_analysis.py",
+      "sha256": "de90f3e374883a3f2084daa20b1c114193982c89c6cbc6ef33a41db93348386c"
+    },
+    {
+      "path": "src/infinite_chart/train_chart.py",
+      "sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+    },
+    {
+      "path": "src/infinite_chart/train_music.py",
+      "sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+    },
+    {
+      "path": "src/infinite_chart/chart_model.py",
+      "sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+    },
+    {
+      "path": "src/infinite_chart/music_model.py",
+      "sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f"
+    },
+    {
+      "path": "src/infinite_chart/music_schema.py",
+      "sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3"
+    },
+    {
+      "path": "src/infinite_chart/__init__.py",
+      "sha256": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf"
+    },
+    {
+      "path": "src/infinite_chart/chart_model.py",
+      "sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+    },
+    {
+      "path": "src/infinite_chart/music_model.py",
+      "sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f"
+    },
+    {
+      "path": "src/infinite_chart/music_schema.py",
+      "sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3"
+    },
+    {
+      "path": "src/infinite_chart/train_chart.py",
+      "sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+    },
+    {
+      "path": "src/infinite_chart/train_music.py",
+      "sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+    },
+    {
+      "path": "src/infinite_chart/generator_seed_replication.py",
+      "sha256": "768e5fad80091a151142e25d10241298bd52bb31173ae35089ace0b8f00303cc"
+    },
+    {
+      "path": "tests/test_generator_seed_replication.py",
+      "sha256": "c2f00184c9aeaaa3adb756f5db24ac06ef153d8b9fa7e329c9f01e88def2ec5b"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+      "sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+      "sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/test.json",
+      "sha256": "0e30eda49550cc6ccc858acf90a88a4c5d7e1aa636e8d4ee32848fd62f0c06e9"
+    },
+    {
+      "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+      "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/dataset_manifest.json",
+      "sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+      "sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f"
+    },
+    {
+      "path": "prepared/chart_data/dataset.json",
+      "sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+    },
+    {
+      "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+      "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+      "sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+      "sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+      "sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/test.json",
+      "sha256": "f174e3f08ba002484727367bccfd27300631825686f00f70fe7f4615051b7230"
+    },
+    {
+      "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/dataset_manifest.json",
+      "sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+      "sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211"
+    },
+    {
+      "path": "prepared/music_data/dataset.json",
+      "sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+    },
+    {
+      "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+      "sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed20261211/val.json",
+      "sha256": "79b64798ca92496dc6ff4c360fb2fecdd2326d946d28ada9541dbee22cef79cc"
+    },
+    {
+      "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+      "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+      "sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+      "sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed114514/val.json",
+      "sha256": "be1461f5f851d6ebdbe33650dda89c9ef896673e9f52fb62c37948a5843704b4"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed114514/best.pt",
+      "sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed114514/config.json",
+      "sha256": "ccfd44f66f20edab3c0a54ad4305259fcb3dc93e8dc5ba8a43a523287c0799d4"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed114514/summary.json",
+      "sha256": "36fcc7bb6292535c9a8b06dcbb9c4916e1efc54fa6b1a59474a9ce1e478f594b"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed1919810/val.json",
+      "sha256": "2b2f7c361cfec7f2b8e5e659dadf04940078ffda39da1de34eaa6b21deea9482"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed1919810/best.pt",
+      "sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed1919810/config.json",
+      "sha256": "e55541e18b108d62e75ce0c0a2eeac0c78c6ff3e1d6e924910aa2eace4def23a"
+    },
+    {
+      "path": "experiments/generator_seed_replications/chart_seed1919810/summary.json",
+      "sha256": "983896c7cc781bc0d72fd35ca0cae8fdc2a6d4738ba09df65e143c960a316bb7"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed20261211/val.json",
+      "sha256": "c8e3ec56bc492d8fd8f813a67bf22ab3a03d2c6a7d8dcc1fb2ef5bb466cfc15b"
+    },
+    {
+      "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+      "sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211"
+    },
+    {
+      "path": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+      "sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed114514/val.json",
+      "sha256": "920110785d6c3a5b615a3a9da0e22a8bf87f4e5229946412bee3d434bb0c1e5f"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed114514/best.pt",
+      "sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed114514/config.json",
+      "sha256": "62909a7036f1089f827fc056a199efb0c6580c1394b643fc1dcf005faf728be7"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed114514/summary.json",
+      "sha256": "3a4a168a7cab77d0664cd0215916c7465c818fa561fc8720fc8f96054806cca0"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed1919810/val.json",
+      "sha256": "14ba2741aecafae0da7b0ad7a94ba4e3b949e485212034a7984fae83b347b202"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed1919810/best.pt",
+      "sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed1919810/config.json",
+      "sha256": "9382516e3598bdeb9016cdac554a37bb680d7f4c7f337ddba7e5ace88ab9ec22"
+    },
+    {
+      "path": "experiments/generator_seed_replications/music_seed1919810/summary.json",
+      "sha256": "34bfb50109a227d5cbb00f3ec62f3ef96cd32a4291601c6408ac3bb80f0842ec"
+    }
+  ],
+  "summary_sha256": "3fb22d27fe454d7b644c5da1c0b9bf4ded6c094ba1e2c20593ab8b05a12b1109",
+  "markdown_sha256": "66bb6f8c284e4de685b17508f5f6bb3fb311b13f9c8d4472f60a6f0b2ca2e652"
+}

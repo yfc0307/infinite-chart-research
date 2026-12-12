@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "models": [
+    "chart",
+    "music"
+  ],
+  "purpose": "Training-seed replication of chart and role-conditioned music generators",
+  "prior_20261211_test_already_observed": true,
+  "new_seed_test_used_for_design": false,
+  "disclosure": "The seed-20261211 test reports were observed before this extension. Analysis choices are fixed before evaluating the two additional seeds. All three selected replicates receive equal weight.",
+  "aggregation": {
+    "unit": "selected training replicate",
+    "weight": "one third for every seed",
+    "mean": "arithmetic mean of each existing full-split metric",
+    "sample_sd": "sample standard deviation across three seeds with ddof=1",
+    "confidence_intervals": "not requested for this extension",
+    "checkpoint_selection": "minimum validation loss within each fixed training run",
+    "no_seed_selection": true
+  },
+  "metric_definitions": {
+    "chart.loss": "Mask cross entropy per valid step plus 0.5 times duration cross entropy per target lane onset.",
+    "chart.mask_accuracy": "Correct 4-lane onset masks divided by valid steps.",
+    "chart.onset_f1": "Lane-onset micro F1 across all valid steps and four lanes.",
+    "chart.duration_accuracy_given_target_onset": "Correct duration classes divided by reference lane onsets, with the reference current onset mask supplied.",
+    "music.loss": "Weighted sum of component cross entropies normalized by their scored-label counts.",
+    "music.background_pitch_onset.f1": "Micro F1 for accompaniment pitch multiplicities per step, using predicted accompaniment counts.",
+    "music.attribute_accuracy_given_reference_presence.anchor.pitch": "Correct matched anchor pitches divided by matched anchor labels, conditional on reference presence.",
+    "other_metrics": "Retain the unchanged evaluator definitions, including component NLLs, song-macro loss, detection precision and recall, attribute accuracy and duration/count MAE."
+  },
+  "music_loss_weights": {
+    "count": 1.0,
+    "anchor_pitch": 1.0,
+    "anchor_duration": 0.3,
+    "anchor_family": 0.3,
+    "background_pitch": 1.0,
+    "background_duration": 0.3,
+    "background_family": 0.3
+  },
+  "primary_metrics": {
+    "chart": [
+      "loss",
+      "mask_accuracy",
+      "onset_f1",
+      "duration_accuracy_given_target_onset"
+    ],
+    "music": [
+      "loss",
+      "background_pitch_onset.f1",
+      "attribute_accuracy_given_reference_presence.anchor.pitch",
+      "background_count_mae"
+    ]
+  },
+  "references": {
+    "chart": {
+      "files": {
+        "config.json": {
+          "path": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+          "sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f"
+        },
+        "summary.json": {
+          "path": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+          "sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+        },
+        "test.json": {
+          "path": "experiments/generator_seed_replications/reference/chart_seed20261211/test.json",
+          "sha256": "0e30eda49550cc6ccc858acf90a88a4c5d7e1aa636e8d4ee32848fd62f0c06e9"
+        },
+        "best.pt": {
+          "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+          "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb"
+        },
+        "dataset_manifest.json": {
+          "path": "experiments/generator_seed_replications/reference/chart_seed20261211/dataset_manifest.json",
+          "sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+        }
+      },
+      "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+      "matched_configuration": {
+        "epochs": 12,
+        "batch_size": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "patience": 4,
+        "context": 128,
+        "d_model": 128,
+        "layers": 3,
+        "heads": 4,
+        "feedforward": 384,
+        "dropout": 0.1,
+        "float32": false,
+        "smoke": false,
+        "model_config": {
+          "d_model": 128,
+          "n_layers": 3,
+          "n_heads": 4,
+          "feedforward": 384,
+          "dropout": 0.1,
+          "context_steps": 128
+        },
+        "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+        "train_windows": 16797,
+        "val_windows": 1063,
+        "parameter_count": 563892,
+        "precision": "bfloat16",
+        "effective_epochs": 12,
+        "steps_per_epoch": 263
+      },
+      "targets": {
+        "val": {
+          "steps": 127568,
+          "note_onsets": 113318,
+          "songs": 78
+        },
+        "test": {
+          "steps": 140528,
+          "note_onsets": 121405,
+          "songs": 77
+        }
+      },
+      "scope": {
+        "scope": "Teacher-forced chart-step prediction with measured source-bar controls",
+        "duration_conditioning": "Ground-truth current onset mask",
+        "limited_batches": null
+      }
+    },
+    "music": {
+      "files": {
+        "config.json": {
+          "path": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+          "sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211"
+        },
+        "summary.json": {
+          "path": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+          "sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+        },
+        "test.json": {
+          "path": "experiments/generator_seed_replications/reference/music_seed20261211/test.json",
+          "sha256": "f174e3f08ba002484727367bccfd27300631825686f00f70fe7f4615051b7230"
+        },
+        "best.pt": {
+          "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+          "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+        },
+        "dataset_manifest.json": {
+          "path": "experiments/generator_seed_replications/reference/music_seed20261211/dataset_manifest.json",
+          "sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+        }
+      },
+      "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+      "matched_configuration": {
+        "epochs": 20,
+        "batch_size": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "patience": 4,
+        "context": 128,
+        "d_model": 128,
+        "layers": 3,
+        "heads": 4,
+        "feedforward": 384,
+        "dropout": 0.1,
+        "float32": false,
+        "smoke": false,
+        "model_config": {
+          "d_model": 128,
+          "n_layers": 3,
+          "n_heads": 4,
+          "feedforward": 384,
+          "dropout": 0.1,
+          "context_steps": 128
+        },
+        "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+        "train_windows": 16288,
+        "val_windows": 1053,
+        "parameter_count": 647247,
+        "precision": "bfloat16",
+        "effective_epochs": 20,
+        "steps_per_epoch": 255
+      },
+      "targets": {
+        "val": {
+          "steps": 126320,
+          "songs": 77,
+          "anchor_labels": 103885,
+          "chart_onsets": 111972,
+          "anchor_label_coverage": 0.9277765870038939,
+          "background_labels": 213692,
+          "component_counts": {
+            "count": 126320,
+            "anchor_pitch": 103885,
+            "anchor_duration": 103885,
+            "anchor_family": 103885,
+            "background_pitch": 213692,
+            "background_duration": 213692,
+            "background_family": 213692
+          }
+        },
+        "test": {
+          "steps": 136832,
+          "songs": 74,
+          "anchor_labels": 110044,
+          "chart_onsets": 118379,
+          "anchor_label_coverage": 0.929590552378378,
+          "background_labels": 223133,
+          "component_counts": {
+            "count": 136832,
+            "anchor_pitch": 110044,
+            "anchor_duration": 110044,
+            "anchor_family": 110044,
+            "background_pitch": 223133,
+            "background_duration": 223133,
+            "background_family": 223133
+          }
+        }
+      },
+      "scope": {
+        "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+        "chart_conditions": "observed source chart",
+        "history_conditioning": "Reference previous anchor and background music events",
+        "attribute_conditioning": "Reference background count and reference active anchor slots",
+        "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+        "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored.",
+        "limited_batches": null
+      }
+    }
+  },
+  "source_hashes": {
+    "generator_seed_analysis.py": "de90f3e374883a3f2084daa20b1c114193982c89c6cbc6ef33a41db93348386c",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3"
+  },
+  "scope": "Teacher-forced prediction on the fixed prepared partitions. Chart and music use different retained target subsets, matched across seeds within each model. No new free-generation, zero-input probe, runtime or enjoyment measurement is included.",
+  "created_utc": "2026-12-11T20:54:59.359282+00:00"
+}

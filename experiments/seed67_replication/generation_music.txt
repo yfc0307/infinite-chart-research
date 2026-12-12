@@ -1,0 +1,13 @@
+{"stage": "music", "seed": 67, "bpm": 150, "difficulty": 1, "passed": true}
+{"stage": "music", "seed": 67, "bpm": 150, "difficulty": 5, "passed": true}
+{"stage": "music", "seed": 67, "bpm": 150, "difficulty": 10, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 150, "difficulty": 1, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 150, "difficulty": 5, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 150, "difficulty": 10, "passed": true}
+{"stage": "music", "seed": 1919810, "bpm": 150, "difficulty": 1, "passed": true}
+{"stage": "music", "seed": 1919810, "bpm": 150, "difficulty": 5, "passed": true}
+{"stage": "music", "seed": 1919810, "bpm": 150, "difficulty": 10, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 80, "difficulty": 5, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 200, "difficulty": 10, "passed": true}
+{"stage": "music", "seed": 114514, "bpm": 150, "difficulty": 10, "passed": true}
+{"stage": "music", "passed": true}

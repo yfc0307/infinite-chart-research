@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-11T21:42:09.989876+00:00",
+  "processes": {
+    "chart": {
+      "stage": "chart",
+      "native_exit": 0,
+      "updated_utc": "2026-12-11T21:33:36.5882440Z"
+    },
+    "music": {
+      "updated_utc": "2026-12-11T21:35:42.2610664Z",
+      "stage": "music",
+      "native_exit": 0
+    },
+    "guided": {
+      "native_exit": 0,
+      "updated_utc": "2026-12-11T21:36:31.2722384Z",
+      "stage": "guided"
+    },
+    "probe": {
+      "native_exit": 0,
+      "updated_utc": "2026-12-11T21:41:16.0326669Z",
+      "stage": "probe"
+    }
+  },
+  "targeted_tests_passed": 2,
+  "independent_audit_sha256": "3b94f4e25c4232bc8c106205ef91fa7f986b61f51ea99444beec8b40697d964b",
+  "post_result_tuning": false,
+  "training_seed": 67,
+  "sampling_seeds": [
+    67,
+    114514,
+    1919810
+  ]
+}

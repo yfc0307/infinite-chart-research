@@ -1,5 +1,23 @@
 # Package verification
 
+## Current seed-67 replacement experiment
+
+The reported training seeds are 67, 114514 and 1919810. Five new seed-67 models and ten retained models contribute equally within their matched conditions. All fifteen selected checkpoints passed identity and finite-tensor checks. Fresh-process validation reproduced all saved metrics for the five new models exactly.
+
+The four Transformer training processes exited normally. The LSTM completed its training budget, selected epoch 20 and saved verified checkpoints before reporting a native shutdown failure. Independent validation and authorized test evaluation exited normally. The execution audit retains all statuses.
+
+The update passed 59 focused public tests. Independent numerical audits passed 768 validation checks and 746 test checks. Portable replay verified the selected checkpoints, prediction reports and preserved records, then reproduced the current means, sample standard deviations, paired contrasts and supporting bootstrap calculations.
+
+Two role-free evaluation reports required an outer precision field. Their raw reports remain available. A frozen runtime supplement supplies CUDA and bfloat16 evidence, and independent checks confirm every metric value and literal metric JSON byte remains unchanged. The earlier failed audit-reader check is preserved with the corrected audit.
+
+All four generation and probe processes exited normally. Independent generation checks verify 1,088 bars, 11,101 chart anchors, exact symbolic timing and the matched guided comparison. The validation probe uses the selected seed-67 music checkpoint.
+
+The [generator results](generator_replication_results.md), [music comparisons](comparison_results.md), [reproduction guide](seed67_reproduction.md) and [package audit](../experiments/seed67_replication/package_verification.json) document the current update. A fresh environment installation and the full earlier runtime suite were not repeated for this update.
+
+## Archived local-player runtime checks
+
+These records use the packaged seed-20261211 local-player checkpoints and retain their recorded scope.
+
 The prepared repository was checked on 11 December 2026 using Python 3.10.20, NumPy 1.26.4 and PyTorch 2.11.0+cu128. Inference used CPU. A fresh dependency installation was not exercised during packaging.
 
 `python scripts/reproduce.py verify` passed checkpoint integrity, packaged reference hashes, corpus identities, song partitions, selected epochs and saved-result consistency checks. The corpus contains 1,067 charts, 794 recordings and 780 songs.
@@ -20,4 +38,4 @@ The complete packaged test suite passed 120 Python tests and 164 subtests in 21.
 
 The music audit passed all twelve conditions and generated 1,088 bars. It preserved all 11,227 chart anchors and produced 9,258 accompaniment events, matching the reference totals. The regenerated preview had zero clipped PCM samples and zero truncated voice samples. Timing throughput is specific to the verification machine.
 
-These checks used the released frozen weights. No new training run or full transcription extraction was performed during package verification. Source-data and extraction preflight checks are described in the [source preparation guide](source_preparation.md).
+These checks used the packaged frozen weights. No new training run or full transcription extraction was performed during package verification. Source-data and extraction preflight checks are described in the [source preparation guide](source_preparation.md).

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "lstm_artifacts_verified": 58,
+  "selected_lstm_checkpoints": 3,
+  "prior_comparison_records_preserved": true,
+  "historical_reference_files_verified": 20,
+  "saved_statistics_replay": {
+    "val": {
+      "songs": 77,
+      "model_estimates_and_intervals_match": true,
+      "paired_contrasts_and_intervals_match": true,
+      "new_predictions": false
+    },
+    "test": {
+      "songs": 74,
+      "model_estimates_and_intervals_match": true,
+      "paired_contrasts_and_intervals_match": true,
+      "new_predictions": false
+    }
+  },
+  "recorded_project_suite": {
+    "passed": 255,
+    "subtests_passed": 178,
+    "skipped": 1,
+    "seconds": 31.08
+  },
+  "package_runner_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "cuda_runner_check": {
+    "native_exit": 0,
+    "selected_checkpoints_loaded": 3,
+    "device": "cuda",
+    "existing_validation_reports_verified": true,
+    "predictions_recomputed": false,
+    "original_experiment_records_modified": false,
+    "cleanup_and_failure_tests_passed": 4
+  },
+  "original_process_status": {
+    "phase": "authorized_test_evaluation",
+    "native_exit": 0,
+    "updated_utc": "2026-12-11T20:01:42.4893508Z",
+    "validation_replay_native_exit": 0,
+    "training_suite_shutdown_native_exit": -1073740791
+  },
+  "documentation_sha256": {
+    "README.md": "0f90f7603c4e3ae7e40100e78b6c705319e34fd3fdcd8cb20caa8340565c713d",
+    "docs/comparison_results.md": "5a68eff7349721c3c00321e7d0f0f60e31425b2b872e979292d3390e97bc8b37",
+    "docs/baseline_comparison_plan.md": "4b5b272b550e5fa73e5679b0d6036add2912adf88d8611f75a882e2ce7c23777",
+    "docs/lstm_reproduction.md": "7dce788b11de4b2bc4ec8265f7c86bc267b7e892ebd0ae47dfab5a1b2cf50a7f",
+    "docs/reproduction.md": "bc8220f2647bbafba62fe8f6d4a19c94631045e53aba3f474557f21d325c6481",
+    "docs/research.md": "bad677b929273080c4f9344ec037671665d3f945732c12fd419d06236999d6c7",
+    "docs/arrangement_policy.md": "7f153ae6df786a85ac9a0b78a43dfc479c73413f31779d6385fdb674183c46d4",
+    "docs/data_collection.md": "93b59f603c11aed5d99e5648040e14529b4f7477057fa08f23430cd22663df4c",
+    "docs/music_comparison_reproduction.md": "045bbb743c44f1640ef85767890c7c7730e32d4e2cbb5b5530ef4dc999661ee1",
+    "docs/music_styles.md": "137efbe708fe854904eff45bcf77ea38fe179fb7329018e09847e2795c9df3ed",
+    "docs/source_preparation.md": "d046512992a91b61856588ad44e404aa729a2b847f990a332f72d2e072f8e27d",
+    "docs/verification.md": "a821d155fb07d3369da21116d68bba592a0fffbd548a28775151491d782c2504"
+  },
+  "local_document_links_checked": 42,
+  "pdfs": {
+    "docs/paper.pdf": {
+      "sha256": "fa037ed4c94991a9464dc1dfae95d3c35a72cea40f417e43570153ae080d28cd",
+      "bytes": 142670,
+      "pages_verified_by_manuscript_review": 6
+    },
+    "docs/paper_anonymous.pdf": {
+      "sha256": "5eaec83447a5c17001cac5efa514b05e54092e6773cf772ca790e305c113e487",
+      "bytes": 149394,
+      "pages_verified_by_manuscript_review": 6
+    }
+  },
+  "repository_head_observations": {
+    "at_task_start": {
+      "infinite-chart-demo": "bfce2d6",
+      "infinite-chart-research": "199e79e"
+    },
+    "at_packaging": {
+      "infinite-chart-demo": "bfce2d6",
+      "infinite-chart-research": "199e79e"
+    }
+  },
+  "git_write_commands_issued_by_this_task": false,
+  "full_project_tests_rerun_during_packaging": false,
+  "raw_media_packaged": false,
+  "presentation": {
+    "main_table": "Mean and sample standard deviation across three training seeds",
+    "paired_rows": "Mean and sample standard deviation of seed-paired differences",
+    "empirical_rows": "Single fitted values",
+    "supplementary_confidence_intervals_preserved": true,
+    "manuscript_table_cells_verified": 24,
+    "summary_table_cells_verified": 32,
+    "model_or_statistical_experiments_rerun": false,
+    "updated_utc": "2026-12-11T20:46:27.486846+00:00"
+  },
+  "link_check_scope": "All research repository Markdown files during archive verification",
+  "terminology": {
+    "models_named_by_architecture_and_inputs": true,
+    "seed_priority_labels_removed": true,
+    "online_deployment_claims_removed": true,
+    "matched_three_seed_means_equally_weighted": true,
+    "training_seed_retained_in_experimental_settings": true,
+    "checkpoint_and_provenance_identifiers_preserved": true
+  }
+}

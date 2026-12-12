@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "split": "val",
+  "checked_at_utc": "2026-12-11T20:01:40.593945+00:00",
+  "scope": "Independent formulas, direct sampled-song indexing and standard-library mean/SD calculations. No production analysis function is imported or called. No retraining, model selection or data changes.",
+  "audit_script_sha256": "e381ac9b3585f96f2db2a1192776550248b8d02511737df715e611df901435c5",
+  "checks": {
+    "prior_test_observation_disclosed": true,
+    "three_fixed_training_seeds": true,
+    "all_five_primary_rows_planned": true,
+    "all_three_contrasts_planned": true,
+    "fixed_bootstrap_settings": true,
+    "fixed_loss_weights": true,
+    "same_prepared_dataset": true,
+    "plan_precedes_lstm_selection": true,
+    "selection_pins_analysis_protocol": true,
+    "analysis_pins_current_selections": true,
+    "analysis_pins_protocol": true,
+    "prior_selection_hash_unchanged": true,
+    "prior_analysis_protocol_unchanged": true,
+    "pinned_reference_empirical_verified/chart_structure_val.json": true,
+    "pinned_reference_empirical_verified/chart_structure_calibrated_val.json": true,
+    "pinned_reference_music_history_seed20261211/val.json": true,
+    "pinned_reference_music_history_seed114514/val.json": true,
+    "pinned_reference_music_history_seed1919810/val.json": true,
+    "pinned_reference_chart_structure_seed20261211/val.json": true,
+    "pinned_reference_chart_structure_seed114514/val.json": true,
+    "pinned_reference_chart_structure_seed1919810/val.json": true,
+    "pinned_reference_empirical_verified/unconditional_val.json": true,
+    "pinned_reference_empirical_verified/historical_roles_val.json": true,
+    "pinned_reference_historical_roles_val.json": true,
+    "pinned_reference_empirical_verified/chart_structure_test.json": true,
+    "pinned_reference_empirical_verified/chart_structure_calibrated_test.json": true,
+    "pinned_reference_music_history_seed20261211/test.json": true,
+    "pinned_reference_music_history_seed114514/test.json": true,
+    "pinned_reference_music_history_seed1919810/test.json": true,
+    "pinned_reference_chart_structure_seed20261211/test.json": true,
+    "pinned_reference_chart_structure_seed114514/test.json": true,
+    "pinned_reference_chart_structure_seed1919810/test.json": true,
+    "pinned_reference_empirical_verified/unconditional_test.json": true,
+    "pinned_reference_empirical_verified/historical_roles_test.json": true,
+    "pinned_reference_historical_roles_test.json": true,
+    "lstm_source_unchanged_lstm_music_comparison.py": true,
+    "lstm_source_unchanged_conditioning_comparison.py": true,
+    "lstm_source_unchanged_music_model.py": true,
+    "lstm_source_unchanged_music_schema.py": true,
+    "lstm_source_unchanged_train_music.py": true,
+    "lstm_source_unchanged_train_chart.py": true,
+    "lstm_source_unchanged_chart_model.py": true,
+    "lstm_source_unchanged_lstm_comparison_analysis.py": true,
+    "reference_source_unchanged_evaluate_music_comparisons.py": true,
+    "reference_source_unchanged_conditioning_comparison.py": true,
+    "reference_source_unchanged_empirical_music.py": true,
+    "reference_source_unchanged_calibrate_empirical_music.py": true,
+    "reference_source_unchanged_music_comparison_analysis.py": true,
+    "reference_source_unchanged_music_model.py": true,
+    "reference_source_unchanged_music_schema.py": true,
+    "reference_source_unchanged_chart_model.py": true,
+    "reference_source_unchanged_train_music.py": true,
+    "reference_source_unchanged_train_chart.py": true,
+    "all_fourteen_checkpoint_hashes_match": true,
+    "analysis_input_hash_referenceempirical_verified/chart_structure_val.json": true,
+    "report_identity_referenceempirical_verified/chart_structure_val.json": true,
+    "report_selection_referenceempirical_verified/chart_structure_val.json": true,
+    "complete_report_referenceempirical_verified/chart_structure_val.json": true,
+    "analysis_input_hash_referenceempirical_verified/chart_structure_calibrated_val.json": true,
+    "report_identity_referenceempirical_verified/chart_structure_calibrated_val.json": true,
+    "report_selection_referenceempirical_verified/chart_structure_calibrated_val.json": true,
+    "complete_report_referenceempirical_verified/chart_structure_calibrated_val.json": true,
+    "analysis_input_hash_referencemusic_history_seed20261211/val.json": true,
+    "report_identity_referencemusic_history_seed20261211/val.json": true,
+    "report_selection_referencemusic_history_seed20261211/val.json": true,
+    "complete_report_referencemusic_history_seed20261211/val.json": true,
+    "analysis_input_hash_referencemusic_history_seed114514/val.json": true,
+    "report_identity_referencemusic_history_seed114514/val.json": true,
+    "report_selection_referencemusic_history_seed114514/val.json": true,
+    "complete_report_referencemusic_history_seed114514/val.json": true,
+    "analysis_input_hash_referencemusic_history_seed1919810/val.json": true,
+    "report_identity_referencemusic_history_seed1919810/val.json": true,
+    "report_selection_referencemusic_history_seed1919810/val.json": true,
+    "complete_report_referencemusic_history_seed1919810/val.json": true,
+    "analysis_input_hash_referencechart_structure_seed20261211/val.json": true,
+    "report_identity_referencechart_structure_seed20261211/val.json": true,
+    "report_selection_referencechart_structure_seed20261211/val.json": true,
+    "complete_report_referencechart_structure_seed20261211/val.json": true,
+    "analysis_input_hash_referencechart_structure_seed114514/val.json": true,
+    "report_identity_referencechart_structure_seed114514/val.json": true,
+    "report_selection_referencechart_structure_seed114514/val.json": true,
+    "complete_report_referencechart_structure_seed114514/val.json": true,
+    "analysis_input_hash_referencechart_structure_seed1919810/val.json": true,
+    "report_identity_referencechart_structure_seed1919810/val.json": true,
+    "report_selection_referencechart_structure_seed1919810/val.json": true,
+    "complete_report_referencechart_structure_seed1919810/val.json": true,
+    "analysis_input_hash_lstmlstm_seed20261211/val.json": true,
+    "report_identity_lstmlstm_seed20261211/val.json": true,
+    "report_selection_lstmlstm_seed20261211/val.json": true,
+    "selection_precedes_new_report_lstm_seed20261211/val.json": true,
+    "complete_report_lstmlstm_seed20261211/val.json": true,
+    "analysis_input_hash_lstmlstm_seed114514/val.json": true,
+    "report_identity_lstmlstm_seed114514/val.json": true,
+    "report_selection_lstmlstm_seed114514/val.json": true,
+    "selection_precedes_new_report_lstm_seed114514/val.json": true,
+    "complete_report_lstmlstm_seed114514/val.json": true,
+    "analysis_input_hash_lstmlstm_seed1919810/val.json": true,
+    "report_identity_lstmlstm_seed1919810/val.json": true,
+    "report_selection_lstmlstm_seed1919810/val.json": true,
+    "selection_precedes_new_report_lstm_seed1919810/val.json": true,
+    "complete_report_lstmlstm_seed1919810/val.json": true,
+    "analysis_input_hash_referenceempirical_verified/unconditional_val.json": true,
+    "report_identity_referenceempirical_verified/unconditional_val.json": true,
+    "report_selection_referenceempirical_verified/unconditional_val.json": true,
+    "complete_report_referenceempirical_verified/unconditional_val.json": true,
+    "analysis_input_hash_referenceempirical_verified/historical_roles_val.json": true,
+    "report_identity_referenceempirical_verified/historical_roles_val.json": true,
+    "report_selection_referenceempirical_verified/historical_roles_val.json": true,
+    "complete_report_referenceempirical_verified/historical_roles_val.json": true,
+    "analysis_input_hash_referencehistorical_roles_val.json": true,
+    "report_identity_referencehistorical_roles_val.json": true,
+    "report_selection_referencehistorical_roles_val.json": true,
+    "complete_report_referencehistorical_roles_val.json": true,
+    "correct_song_count": true,
+    "analysis_song_ids_match": true,
+    "same_songs_empirical_structure_0": true,
+    "same_denominators_empirical_structure_0": true,
+    "reference_pitch_counts_empirical_structure_0": true,
+    "same_songs_empirical_structure_calibrated_0": true,
+    "same_denominators_empirical_structure_calibrated_0": true,
+    "reference_pitch_counts_empirical_structure_calibrated_0": true,
+    "same_songs_neural_history_0": true,
+    "same_denominators_neural_history_0": true,
+    "reference_pitch_counts_neural_history_0": true,
+    "same_songs_neural_history_1": true,
+    "same_denominators_neural_history_1": true,
+    "reference_pitch_counts_neural_history_1": true,
+    "same_songs_neural_history_2": true,
+    "same_denominators_neural_history_2": true,
+    "reference_pitch_counts_neural_history_2": true,
+    "same_songs_neural_structure_0": true,
+    "same_denominators_neural_structure_0": true,
+    "reference_pitch_counts_neural_structure_0": true,
+    "same_songs_neural_structure_1": true,
+    "same_denominators_neural_structure_1": true,
+    "reference_pitch_counts_neural_structure_1": true,
+    "same_songs_neural_structure_2": true,
+    "same_denominators_neural_structure_2": true,
+    "reference_pitch_counts_neural_structure_2": true,
+    "same_songs_lstm_structure_0": true,
+    "same_denominators_lstm_structure_0": true,
+    "reference_pitch_counts_lstm_structure_0": true,
+    "same_songs_lstm_structure_1": true,
+    "same_denominators_lstm_structure_1": true,
+    "reference_pitch_counts_lstm_structure_1": true,
+    "same_songs_lstm_structure_2": true,
+    "same_denominators_lstm_structure_2": true,
+    "reference_pitch_counts_lstm_structure_2": true,
+    "same_songs_empirical_unconditional_0": true,
+    "same_denominators_empirical_unconditional_0": true,
+    "reference_pitch_counts_empirical_unconditional_0": true,
+    "same_songs_empirical_historical_roles_0": true,
+    "same_denominators_empirical_historical_roles_0": true,
+    "reference_pitch_counts_empirical_historical_roles_0": true,
+    "same_songs_historical_model_0": true,
+    "same_denominators_historical_model_0": true,
+    "reference_pitch_counts_historical_model_0": true,
+    "primary_row_order": true,
+    "all_rows_have_conditions": true,
+    "shared_bootstrap_draws_reproduced": true,
+    "row_label_empirical_structure": true,
+    "row_point_empirical_structure_background_pitch_onset_f1": true,
+    "row_ci_empirical_structure_background_pitch_onset_f1": true,
+    "row_point_empirical_structure_weighted_nll": true,
+    "row_ci_empirical_structure_weighted_nll": true,
+    "row_point_empirical_structure_anchor_pitch_accuracy": true,
+    "row_ci_empirical_structure_anchor_pitch_accuracy": true,
+    "row_point_empirical_structure_background_count_mae": true,
+    "row_ci_empirical_structure_background_count_mae": true,
+    "row_label_empirical_structure_calibrated": true,
+    "row_point_empirical_structure_calibrated_background_pitch_onset_f1": true,
+    "row_ci_empirical_structure_calibrated_background_pitch_onset_f1": true,
+    "row_point_empirical_structure_calibrated_weighted_nll": true,
+    "row_ci_empirical_structure_calibrated_weighted_nll": true,
+    "row_point_empirical_structure_calibrated_anchor_pitch_accuracy": true,
+    "row_ci_empirical_structure_calibrated_anchor_pitch_accuracy": true,
+    "row_point_empirical_structure_calibrated_background_count_mae": true,
+    "row_ci_empirical_structure_calibrated_background_count_mae": true,
+    "row_label_neural_history": true,
+    "row_point_neural_history_background_pitch_onset_f1": true,
+    "row_ci_neural_history_background_pitch_onset_f1": true,
+    "row_point_neural_history_weighted_nll": true,
+    "row_ci_neural_history_weighted_nll": true,
+    "row_point_neural_history_anchor_pitch_accuracy": true,
+    "row_ci_neural_history_anchor_pitch_accuracy": true,
+    "row_point_neural_history_background_count_mae": true,
+    "row_ci_neural_history_background_count_mae": true,
+    "row_label_neural_structure": true,
+    "row_point_neural_structure_background_pitch_onset_f1": true,
+    "row_ci_neural_structure_background_pitch_onset_f1": true,
+    "row_point_neural_structure_weighted_nll": true,
+    "row_ci_neural_structure_weighted_nll": true,
+    "row_point_neural_structure_anchor_pitch_accuracy": true,
+    "row_ci_neural_structure_anchor_pitch_accuracy": true,
+    "row_point_neural_structure_background_count_mae": true,
+    "row_ci_neural_structure_background_count_mae": true,
+    "row_label_lstm_structure": true,
+    "row_point_lstm_structure_background_pitch_onset_f1": true,
+    "row_ci_lstm_structure_background_pitch_onset_f1": true,
+    "row_point_lstm_structure_weighted_nll": true,
+    "row_ci_lstm_structure_weighted_nll": true,
+    "row_point_lstm_structure_anchor_pitch_accuracy": true,
+    "row_ci_lstm_structure_anchor_pitch_accuracy": true,
+    "row_point_lstm_structure_background_count_mae": true,
+    "row_ci_lstm_structure_background_count_mae": true,
+    "row_label_empirical_unconditional": true,
+    "row_point_empirical_unconditional_background_pitch_onset_f1": true,
+    "row_ci_empirical_unconditional_background_pitch_onset_f1": true,
+    "row_point_empirical_unconditional_weighted_nll": true,
+    "row_ci_empirical_unconditional_weighted_nll": true,
+    "row_point_empirical_unconditional_anchor_pitch_accuracy": true,
+    "row_ci_empirical_unconditional_anchor_pitch_accuracy": true,
+    "row_point_empirical_unconditional_background_count_mae": true,
+    "row_ci_empirical_unconditional_background_count_mae": true,
+    "row_label_empirical_historical_roles": true,
+    "row_point_empirical_historical_roles_background_pitch_onset_f1": true,
+    "row_ci_empirical_historical_roles_background_pitch_onset_f1": true,
+    "row_point_empirical_historical_roles_weighted_nll": true,
+    "row_ci_empirical_historical_roles_weighted_nll": true,
+    "row_point_empirical_historical_roles_anchor_pitch_accuracy": true,
+    "row_ci_empirical_historical_roles_anchor_pitch_accuracy": true,
+    "row_point_empirical_historical_roles_background_count_mae": true,
+    "row_ci_empirical_historical_roles_background_count_mae": true,
+    "row_label_historical_model": true,
+    "row_point_historical_model_background_pitch_onset_f1": true,
+    "row_ci_historical_model_background_pitch_onset_f1": true,
+    "row_point_historical_model_weighted_nll": true,
+    "row_ci_historical_model_weighted_nll": true,
+    "row_point_historical_model_anchor_pitch_accuracy": true,
+    "row_ci_historical_model_anchor_pitch_accuracy": true,
+    "row_point_historical_model_background_count_mae": true,
+    "row_ci_historical_model_background_count_mae": true,
+    "paired_contrast_choices": true,
+    "contrast_values_transformer_minus_lstm_background_pitch_onset_f1": true,
+    "contrast_ci_transformer_minus_lstm_background_pitch_onset_f1": true,
+    "contrast_values_transformer_minus_lstm_weighted_nll": true,
+    "contrast_ci_transformer_minus_lstm_weighted_nll": true,
+    "contrast_values_transformer_minus_lstm_anchor_pitch_accuracy": true,
+    "contrast_ci_transformer_minus_lstm_anchor_pitch_accuracy": true,
+    "contrast_values_transformer_minus_lstm_background_count_mae": true,
+    "contrast_ci_transformer_minus_lstm_background_count_mae": true,
+    "contrast_values_transformer_minus_history_background_pitch_onset_f1": true,
+    "contrast_ci_transformer_minus_history_background_pitch_onset_f1": true,
+    "contrast_values_transformer_minus_history_weighted_nll": true,
+    "contrast_ci_transformer_minus_history_weighted_nll": true,
+    "contrast_values_transformer_minus_history_anchor_pitch_accuracy": true,
+    "contrast_ci_transformer_minus_history_anchor_pitch_accuracy": true,
+    "contrast_values_transformer_minus_history_background_count_mae": true,
+    "contrast_ci_transformer_minus_history_background_count_mae": true,
+    "contrast_values_transformer_minus_calibrated_empirical_background_pitch_onset_f1": true,
+    "contrast_ci_transformer_minus_calibrated_empirical_background_pitch_onset_f1": true,
+    "contrast_values_transformer_minus_calibrated_empirical_weighted_nll": true,
+    "contrast_ci_transformer_minus_calibrated_empirical_weighted_nll": true,
+    "contrast_values_transformer_minus_calibrated_empirical_anchor_pitch_accuracy": true,
+    "contrast_ci_transformer_minus_calibrated_empirical_anchor_pitch_accuracy": true,
+    "contrast_values_transformer_minus_calibrated_empirical_background_count_mae": true,
+    "contrast_ci_transformer_minus_calibrated_empirical_background_count_mae": true,
+    "markdown_row_empirical_structure": true,
+    "markdown_row_empirical_structure_calibrated": true,
+    "markdown_row_neural_history": true,
+    "markdown_row_neural_structure": true,
+    "markdown_row_lstm_structure": true,
+    "markdown_row_empirical_unconditional": true,
+    "markdown_row_empirical_historical_roles": true,
+    "markdown_row_historical_model": true,
+    "markdown_contrast_transformer_minus_lstm": true,
+    "markdown_contrast_transformer_minus_history": true,
+    "markdown_contrast_transformer_minus_calibrated_empirical": true,
+    "numeric_ci_endpoints_only_in_tables": true,
+    "markdown_has_no_semicolons": true
+  },
+  "failures": [],
+  "songs": 77,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261211,
+  "bootstrap_sample_indices_sha256": "c038cabb1c5ca7bb562e778906a39c4f8735dcff147bf513647398f8d6f04e47",
+  "selected_lstm_utc": "2026-12-11T19:59:58.899881+00:00",
+  "new_report_timestamps": [
+    "2026-12-11T20:00:28.813847+00:00",
+    "2026-12-11T20:00:29.133534+00:00",
+    "2026-12-11T20:00:29.452139+00:00"
+  ],
+  "checkpoint_checks": [
+    {
+      "area": "lstm",
+      "name": "lstm_seed20261211",
+      "kind": "lstm",
+      "sha256": "17320efc80204ee95b6a06d5e6c013ffa81d3c7740d466798b10732b5fc53ded",
+      "matches": true
+    },
+    {
+      "area": "lstm",
+      "name": "lstm_seed114514",
+      "kind": "lstm",
+      "sha256": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+      "matches": true
+    },
+    {
+      "area": "lstm",
+      "name": "lstm_seed1919810",
+      "kind": "lstm",
+      "sha256": "008294b46682bac3ec7f09e1301bbfb0aed5463743f0b58886f27abbce60b09c",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "chart_structure_seed20261211",
+      "kind": "neural",
+      "sha256": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "music_history_seed20261211",
+      "kind": "neural",
+      "sha256": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "chart_structure_seed114514",
+      "kind": "neural",
+      "sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "music_history_seed114514",
+      "kind": "neural",
+      "sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "chart_structure_seed1919810",
+      "kind": "neural",
+      "sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "music_history_seed1919810",
+      "kind": "neural",
+      "sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "unconditional",
+      "kind": "empirical",
+      "sha256": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "chart_structure",
+      "kind": "empirical",
+      "sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "historical_roles",
+      "kind": "empirical",
+      "sha256": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "chart_structure_calibrated",
+      "kind": "calibrated_empirical",
+      "sha256": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+      "matches": true
+    },
+    {
+      "area": "reference",
+      "name": "historical_roles",
+      "kind": "historical",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "matches": true
+    }
+  ],
+  "maximum_absolute_errors": {
+    "point_means": 1.7763568394002505e-15,
+    "seed_sample_sd": 5.100087019371813e-16,
+    "row_ci": 1.7763568394002505e-15,
+    "contrast_ci": 8.881784197001252e-16
+  },
+  "row_recalculation": {
+    "empirical_structure": {
+      "background_pitch_onset_f1": {
+        "mean": 0.0,
+        "sample_sd": null,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "weighted_nll": {
+        "mean": 9.082739974072537,
+        "sample_sd": null,
+        "ci95": [
+          8.852172906726832,
+          9.315281302498846
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.2649853203061077,
+        "sample_sd": null,
+        "ci95": [
+          0.2391211862632246,
+          0.2917965429302516
+        ]
+      },
+      "background_count_mae": {
+        "mean": 1.6916719442685244,
+        "sample_sd": null,
+        "ci95": [
+          1.5140263863420993,
+          1.879757557627885
+        ]
+      }
+    },
+    "empirical_structure_calibrated": {
+      "background_pitch_onset_f1": {
+        "mean": 0.09236124292546778,
+        "sample_sd": null,
+        "ci95": [
+          0.07753858835588515,
+          0.10782274710060814
+        ]
+      },
+      "weighted_nll": {
+        "mean": 9.93277196647115,
+        "sample_sd": null,
+        "ci95": [
+          9.719386810046187,
+          10.172020116195936
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.2649853203061077,
+        "sample_sd": null,
+        "ci95": [
+          0.2391211862632246,
+          0.2917965429302516
+        ]
+      },
+      "background_count_mae": {
+        "mean": 1.8493429385687143,
+        "sample_sd": null,
+        "ci95": [
+          1.7404157613009268,
+          1.9599277716430326
+        ]
+      }
+    },
+    "neural_history": {
+      "background_pitch_onset_f1": {
+        "mean": 0.44533686500795344,
+        "sample_sd": 0.001636678476747351,
+        "ci95": [
+          0.4204605570009615,
+          0.4712192233648001
+        ]
+      },
+      "weighted_nll": {
+        "mean": 5.888595216379346,
+        "sample_sd": 0.01641406476016348,
+        "ci95": [
+          5.635716591295145,
+          6.130613200973685
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.4341659848229613,
+        "sample_sd": 0.0015098245354710248,
+        "ci95": [
+          0.4049110134403811,
+          0.4631822006096867
+        ]
+      },
+      "background_count_mae": {
+        "mean": 0.7092120540426431,
+        "sample_sd": 0.007307531602554257,
+        "ci95": [
+          0.6427355293609405,
+          0.7755114092089397
+        ]
+      }
+    },
+    "neural_structure": {
+      "background_pitch_onset_f1": {
+        "mean": 0.4606942114948462,
+        "sample_sd": 0.0034010554737553995,
+        "ci95": [
+          0.4358397072207181,
+          0.48613071295548943
+        ]
+      },
+      "weighted_nll": {
+        "mean": 5.360161123542803,
+        "sample_sd": 0.018327321701565636,
+        "ci95": [
+          5.116916449978762,
+          5.596439235324301
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.5253693988545026,
+        "sample_sd": 0.0016845550368195478,
+        "ci95": [
+          0.495598520898994,
+          0.5538847759404453
+        ]
+      },
+      "background_count_mae": {
+        "mean": 0.683024593624657,
+        "sample_sd": 0.008708375307919075,
+        "ci95": [
+          0.6165748131221889,
+          0.7490851546719575
+        ]
+      }
+    },
+    "lstm_structure": {
+      "background_pitch_onset_f1": {
+        "mean": 0.466104638434859,
+        "sample_sd": 0.0016693538491231008,
+        "ci95": [
+          0.4403841104326647,
+          0.49295409096254494
+        ]
+      },
+      "weighted_nll": {
+        "mean": 5.433289854947951,
+        "sample_sd": 0.013115579163872983,
+        "ci95": [
+          5.192451902516835,
+          5.6689129013508435
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.5016412379073013,
+        "sample_sd": 0.0018222456402389338,
+        "ci95": [
+          0.47304552547411244,
+          0.5284493379792482
+        ]
+      },
+      "background_count_mae": {
+        "mean": 0.6835866582225036,
+        "sample_sd": 0.005010184523802322,
+        "ci95": [
+          0.6141357238090773,
+          0.7544571058177184
+        ]
+      }
+    },
+    "empirical_unconditional": {
+      "background_pitch_onset_f1": {
+        "mean": 0.0,
+        "sample_sd": null,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "weighted_nll": {
+        "mean": 9.90303004033128,
+        "sample_sd": null,
+        "ci95": [
+          9.70694731169104,
+          10.106812349889854
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.21228281272561006,
+        "sample_sd": null,
+        "ci95": [
+          0.19850587575213632,
+          0.22659885909860616
+        ]
+      },
+      "background_count_mae": {
+        "mean": 1.6916719442685244,
+        "sample_sd": null,
+        "ci95": [
+          1.5140263863420993,
+          1.879757557627885
+        ]
+      }
+    },
+    "empirical_historical_roles": {
+      "background_pitch_onset_f1": {
+        "mean": 0.0,
+        "sample_sd": null,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "weighted_nll": {
+        "mean": 7.591941032542589,
+        "sample_sd": null,
+        "ci95": [
+          7.34855579536755,
+          7.837610511551702
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.5370265197092939,
+        "sample_sd": null,
+        "ci95": [
+          0.49615139030101835,
+          0.577078703641158
+        ]
+      },
+      "background_count_mae": {
+        "mean": 1.6916719442685244,
+        "sample_sd": null,
+        "ci95": [
+          1.5140263863420993,
+          1.879757557627885
+        ]
+      }
+    },
+    "historical_model": {
+      "background_pitch_onset_f1": {
+        "mean": 0.4714929687519318,
+        "sample_sd": null,
+        "ci95": [
+          0.4470548066542965,
+          0.49609030655527975
+        ]
+      },
+      "weighted_nll": {
+        "mean": 4.361063950672775,
+        "sample_sd": null,
+        "ci95": [
+          4.124234534493421,
+          4.596853169565221
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.7263801318765943,
+        "sample_sd": null,
+        "ci95": [
+          0.6892874000104823,
+          0.7610851926522123
+        ]
+      },
+      "background_count_mae": {
+        "mean": 0.6522878404053198,
+        "sample_sd": null,
+        "ci95": [
+          0.5879738686960202,
+          0.7150092485425998
+        ]
+      }
+    }
+  },
+  "contrast_recalculation": {
+    "transformer_minus_lstm": {
+      "background_pitch_onset_f1": {
+        "mean_difference": -0.005410426940012832,
+        "sample_sd": 0.0036084804988664562,
+        "ci95": [
+          -0.009620252745161994,
+          -0.0012679136311064215
+        ]
+      },
+      "weighted_nll": {
+        "mean_difference": -0.07312873140514735,
+        "sample_sd": 0.030812077765508088,
+        "ci95": [
+          -0.0960486398955025,
+          -0.05064164530731982
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean_difference": 0.023728160947201222,
+        "sample_sd": 0.002823086299436478,
+        "ci95": [
+          0.018841640016701668,
+          0.029208462262736594
+        ]
+      },
+      "background_count_mae": {
+        "mean_difference": -0.0005620645978466898,
+        "sample_sd": 0.004237553618363263,
+        "ci95": [
+          -0.01441453017929243,
+          0.01199554389185621
+        ]
+      }
+    },
+    "transformer_minus_history": {
+      "background_pitch_onset_f1": {
+        "mean_difference": 0.015357346486892742,
+        "sample_sd": 0.0021473392486986024,
+        "ci95": [
+          0.012248393641612933,
+          0.018522191143075642
+        ]
+      },
+      "weighted_nll": {
+        "mean_difference": -0.5284340928365415,
+        "sample_sd": 0.003932686853753048,
+        "ci95": [
+          -0.6106822450016258,
+          -0.45104791540438693
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean_difference": 0.0912034140315413,
+        "sample_sd": 0.0018881826171391121,
+        "ci95": [
+          0.0789768508981086,
+          0.10230873014252417
+        ]
+      },
+      "background_count_mae": {
+        "mean_difference": -0.02618746041798603,
+        "sample_sd": 0.0014302860916637036,
+        "ci95": [
+          -0.0327766140965608,
+          -0.019668538440729688
+        ]
+      }
+    },
+    "transformer_minus_calibrated_empirical": {
+      "background_pitch_onset_f1": {
+        "mean_difference": 0.3683329685693784,
+        "sample_sd": 0.0034010554737553995,
+        "ci95": [
+          0.340876345110471,
+          0.3984665506895903
+        ]
+      },
+      "weighted_nll": {
+        "mean_difference": -4.572610842928346,
+        "sample_sd": 0.018327321701565636,
+        "ci95": [
+          -4.8059746152843825,
+          -4.375646040966779
+        ]
+      },
+      "anchor_pitch_accuracy": {
+        "mean_difference": 0.26038407854839485,
+        "sample_sd": 0.0016845550368195478,
+        "ci95": [
+          0.24199596791361966,
+          0.27995594122980283
+        ]
+      },
+      "background_count_mae": {
+        "mean_difference": -1.1663183449440575,
+        "sample_sd": 0.008708375307919155,
+        "ci95": [
+          -1.2568861257864814,
+          -1.084889372751485
+        ]
+      }
+    }
+  },
+  "source_and_report_hashes": {
+    "lstm/analysis_protocol.json": "398c3c2fbf20b355d8cab38f3ba456615cd7e52fd94048baa34273a7594ddba3",
+    "lstm/selected_before_test.json": "f64a51f6ddbcd9e71dd4a4b416e0c9a4a80ee87d606ece0a923951cb45a04d21",
+    "reference/selected_before_test.json": "20ee5788e9dafc8a49c1c6a9183c67d2d7197b5cf8d9915d5b01c88e3c70245a",
+    "lstm/analysis/val_comparison.json": "b56c6cd5c7ff8075225eb40bcc83ba5c0c0d9a80ec743658fb6dfed1e4d9194b",
+    "reference/empirical_verified/chart_structure_val.json": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c",
+    "reference/empirical_verified/chart_structure_calibrated_val.json": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615",
+    "reference/music_history_seed20261211/val.json": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989",
+    "reference/music_history_seed114514/val.json": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227",
+    "reference/music_history_seed1919810/val.json": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00",
+    "reference/chart_structure_seed20261211/val.json": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c",
+    "reference/chart_structure_seed114514/val.json": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd",
+    "reference/chart_structure_seed1919810/val.json": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1",
+    "reference/empirical_verified/unconditional_val.json": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53",
+    "reference/empirical_verified/historical_roles_val.json": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6",
+    "reference/historical_roles_val.json": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365",
+    "reference/empirical_verified/chart_structure_test.json": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578",
+    "reference/empirical_verified/chart_structure_calibrated_test.json": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598",
+    "reference/music_history_seed20261211/test.json": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1",
+    "reference/music_history_seed114514/test.json": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd",
+    "reference/music_history_seed1919810/test.json": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911",
+    "reference/chart_structure_seed20261211/test.json": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9",
+    "reference/chart_structure_seed114514/test.json": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5",
+    "reference/chart_structure_seed1919810/test.json": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0",
+    "reference/empirical_verified/unconditional_test.json": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086",
+    "reference/empirical_verified/historical_roles_test.json": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2",
+    "reference/historical_roles_test.json": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e",
+    "source/lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "source/conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "source/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "source/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "source/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "source/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "source/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "source/lstm_comparison_analysis.py": "1305cb4898e2fd385600c521453b9dc160a80edb11fe836ede64cfade34322ea",
+    "source/evaluate_music_comparisons.py": "abf92ab27c2354635504397a4f5b8e59f101ea80bc95c50d9bf0ed2b97c866fe",
+    "source/empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "source/calibrate_empirical_music.py": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0",
+    "source/music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "lstm/lstm_seed20261211/val.json": "3a8b590f1e67baa0147cffdd3becd58161ab1ed8f4b5d4a09d701308ad4f1bd1",
+    "lstm/lstm_seed114514/val.json": "82c1e88e6d7531a9dd0170306243ca70d0089a6db9435217744a9ecc95532f26",
+    "lstm/lstm_seed1919810/val.json": "92aa5785d9d404a33a000baa524d9be528fa83ef75e3e6e5a11d72c9ceb549be",
+    "lstm/analysis/val_comparison.md": "45c9dd1ba1ab1b8fe46b0f1f6c89879616cb3e1a079d2e18929ac40412539ca5"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-12-11T21:41:25.188583+00:00",
+  "source_sha256": {
+    "protocol.json": "a84dff6724136b7165e7a7dbd310c826451d8b54c607403672ee46f87aaf16d6",
+    "chart.json": "c297d15aea7f91baeb526a0456fec3e377c60eb7361aae8cef3006438b3f6794",
+    "music.json": "654cc90b476e9a08a4c5cdb548c0a9e08d9cd5a23e6b8ed3b2329691644d898d",
+    "guided.json": "67479ebc6d438807177080e687927fed31acdcf1157716356de39c848a7950c7",
+    "probe.json": "ef135c91baf7d5de53e065f6932f6ea682a5a2a8c524483963c3f8bcb4543cd1"
+  },
+  "manuscript_quantities": {
+    "chart_notes": 11101,
+    "bars": 1088,
+    "requested_chart_notes": 11654,
+    "mean_raw_invalid_probability_percent": 4.93425623767292,
+    "note_rate_hz_by_difficulty": {
+      "1": 1.7708333333333333,
+      "5": 5.022786458333333,
+      "10": 8.141276041666666
+    },
+    "background_events": 11777,
+    "maximum_batch_seconds": 0.9825761001557112,
+    "maximum_generation_to_playback_ratio": 0.07953254166447248,
+    "longest_stream_seconds": 614.4000000000001,
+    "isolated_voices": 768,
+    "maximum_isolated_attack_ms": 1.0,
+    "probe_observed_loss": 4.385092344393137,
+    "probe_zeroed_loss": 7.5686140179268335,
+    "guided_primary_summary": {
+      "lead_median_interval_semitones": {
+        "rules_only": {
+          "n": 3,
+          "mean": 3.3333333333333335,
+          "sample_standard_deviation": 0.5773502691896257
+        },
+        "learned": {
+          "n": 3,
+          "mean": 3.0,
+          "sample_standard_deviation": 0.0
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": -0.3333333333333333,
+          "sample_standard_deviation": 0.5773502691896257
+        }
+      },
+      "lead_mean_interval_semitones": {
+        "rules_only": {
+          "n": 3,
+          "mean": 3.4796573404494313,
+          "sample_standard_deviation": 0.34298089698877493
+        },
+        "learned": {
+          "n": 3,
+          "mean": 3.050972391725411,
+          "sample_standard_deviation": 0.22012629609320475
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": -0.4286849487240203,
+          "sample_standard_deviation": 0.22016079118151757
+        }
+      },
+      "lead_octave_jump_fraction": {
+        "rules_only": {
+          "n": 3,
+          "mean": 0.006410256410256411,
+          "sample_standard_deviation": 0.011102889792108188
+        },
+        "learned": {
+          "n": 3,
+          "mean": 0.011335209505941213,
+          "sample_standard_deviation": 0.012285737570278373
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": 0.004924953095684803,
+          "sample_standard_deviation": 0.01752960538543514
+        }
+      },
+      "two_bar_pitch_class_recurrence": {
+        "rules_only": {
+          "n": 3,
+          "mean": 0.15238095238095237,
+          "sample_standard_deviation": 0.11635039736067253
+        },
+        "learned": {
+          "n": 3,
+          "mean": 0.21666666666666665,
+          "sample_standard_deviation": 0.06788846394944406
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": 0.06428571428571428,
+          "sample_standard_deviation": 0.14339185642774807
+        }
+      },
+      "background_events_per_second": {
+        "rules_only": {
+          "n": 3,
+          "mean": 5.257161458333333,
+          "sample_standard_deviation": 0.03697205954297053
+        },
+        "learned": {
+          "n": 3,
+          "mean": 5.257161458333333,
+          "sample_standard_deviation": 0.03697205954297053
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": 0.0,
+          "sample_standard_deviation": 0.0
+        }
+      },
+      "background_duration_mean_steps": {
+        "rules_only": {
+          "n": 3,
+          "mean": 5.613917830684534,
+          "sample_standard_deviation": 0.06352355104100252
+        },
+        "learned": {
+          "n": 3,
+          "mean": 5.484571401172646,
+          "sample_standard_deviation": 0.07700745474599262
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": -0.12934642951188824,
+          "sample_standard_deviation": 0.014974628304759824
+        }
+      },
+      "melodic_events_per_second": {
+        "rules_only": {
+          "n": 3,
+          "mean": 5.595703125,
+          "sample_standard_deviation": 0.09618025197066508
+        },
+        "learned": {
+          "n": 3,
+          "mean": 5.595703125,
+          "sample_standard_deviation": 0.09618025197066508
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": 0.0,
+          "sample_standard_deviation": 0.0
+        }
+      },
+      "distinct_melodic_pitches": {
+        "rules_only": {
+          "n": 3,
+          "mean": 21.666666666666668,
+          "sample_standard_deviation": 0.5773502691896257
+        },
+        "learned": {
+          "n": 3,
+          "mean": 21.333333333333332,
+          "sample_standard_deviation": 0.5773502691896257
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": -0.3333333333333333,
+          "sample_standard_deviation": 1.1547005383792515
+        }
+      },
+      "pitch_class_entropy_bits": {
+        "rules_only": {
+          "n": 3,
+          "mean": 2.5833860739932724,
+          "sample_standard_deviation": 0.049334734108467684
+        },
+        "learned": {
+          "n": 3,
+          "mean": 2.4182076140432054,
+          "sample_standard_deviation": 0.0978756489201216
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": -0.16517845995006683,
+          "sample_standard_deviation": 0.08100254911014806
+        }
+      },
+      "unique_melodic_bar_fraction": {
+        "rules_only": {
+          "n": 3,
+          "mean": 1.0,
+          "sample_standard_deviation": 0.0
+        },
+        "learned": {
+          "n": 3,
+          "mean": 1.0,
+          "sample_standard_deviation": 0.0
+        },
+        "paired_learned_minus_rules": {
+          "n": 3,
+          "mean": 0.0,
+          "sample_standard_deviation": 0.0
+        }
+      }
+    },
+    "guided_chart_notes": 2028
+  },
+  "scope": "Independent count, identity and arithmetic checks of recorded generation audits. No new generation or perceptual judgments."
+}

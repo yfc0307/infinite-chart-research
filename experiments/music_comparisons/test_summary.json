@@ -1,0 +1,20 @@
+{
+  "python_tests_passed": 239,
+  "skipped": 1,
+  "skip_reason": "Windows symlink creation permission",
+  "initial_passed": 224,
+  "environment_retry_passed": 15,
+  "remaining_failures": 0,
+  "retry_reason": "Sandbox disallowed localhost sockets and some temporary-directory fixture creation. Failed checks were rerun with localhost access and a verified project-local temporary directory.",
+  "junit_files": [
+    "test_logs/pytest_initial.xml",
+    "test_logs/pytest_retry.xml"
+  ],
+  "logs": [
+    "test_logs/pytest_initial.txt",
+    "test_logs/pytest_retry.txt"
+  ],
+  "new_comparison_tests": 45,
+  "runtime_modified": false,
+  "frontend_tests_rerun": false
+}

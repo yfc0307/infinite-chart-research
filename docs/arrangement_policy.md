@@ -18,7 +18,7 @@ Every accepted chart note retains its identifier, lane, role, velocity and onset
 
 Guidance occurs before the accepted events enter the model's autoregressive history. Each session owns its motif memory, active-note ledger and random generator. Provenance records the decoding policy and its version separately from the checkpoint. Per-bar diagnostics count proposed, added, suppressed and accepted accompaniment events.
 
-`model_only` preserves the original scale-constrained sampling. Historical training and generation results remain associated with that decoding policy. `phrase_guided_v1` preserves the first melodic arrangement policy and its original drum treatment. The library arranger and the `demo`, `validate` and `evaluate_music` commands retain their original `model_only` default. The interactive player defaults to `phrase_guided`.
+`model_only` uses scale-constrained sampling. The role-conditioned model prediction and generation results use that decoding policy. `phrase_guided_v1` retains its melodic arrangement rules and drum treatment. The library arranger and the `demo`, `validate` and `evaluate_music` commands use `model_only` by default. The local player defaults to `phrase_guided`.
 
 ## Run and compare
 

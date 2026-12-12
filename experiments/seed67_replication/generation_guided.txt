@@ -1,0 +1,9 @@
+{"condition": "seed67", "arm": "rules_only", "passed": true, "generation_seconds": 0.272}
+{"condition": "seed67", "arm": "learned", "passed": true, "generation_seconds": 3.794}
+{"condition": "seed114514", "arm": "rules_only", "passed": true, "generation_seconds": 0.264}
+{"condition": "seed114514", "arm": "learned", "passed": true, "generation_seconds": 3.911}
+{"condition": "seed1919810", "arm": "rules_only", "passed": true, "generation_seconds": 0.313}
+{"condition": "seed1919810", "arm": "learned", "passed": true, "generation_seconds": 3.791}
+{"condition": "stamina_boundary", "arm": "rules_only", "passed": true, "generation_seconds": 0.343}
+{"condition": "stamina_boundary", "arm": "learned", "passed": true, "generation_seconds": 3.822}
+{"stage": "guided", "passed": true}

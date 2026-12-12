@@ -1,0 +1,101 @@
+{
+  "state": "complete",
+  "updated_utc": "2026-12-11T19:55:43.490192+00:00",
+  "architecture": "lstm",
+  "variant": "chart_structure",
+  "seed": 114514,
+  "smoke": false,
+  "epochs_completed": 20,
+  "best_epoch": 20,
+  "global_step": 5100,
+  "elapsed_seconds": 165.45855330000632,
+  "parameter_count": 648815,
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "precision": "bfloat16",
+  "observed_temporal_dtypes": {
+    "input": "torch.float32",
+    "recurrent_output": "torch.float16",
+    "projection_output": "torch.bfloat16"
+  },
+  "best_validation": {
+    "loss": 5.418879539225445,
+    "components_nll": {
+      "count": 0.9148297416476829,
+      "anchor_pitch": 1.8309508081727992,
+      "anchor_duration": 0.4105324359430571,
+      "anchor_family": 0.48655861965953695,
+      "background_pitch": 2.1089084855812574,
+      "background_duration": 0.6232941191232546,
+      "background_family": 0.36024983801983745
+    },
+    "background_count_accuracy": 0.667273590880304,
+    "background_count_mae": 0.6893603546548448,
+    "background_presence": {
+      "precision": 0.894937643583853,
+      "recall": 0.7744328872164437,
+      "f1": 0.8303359025597108,
+      "true_positive": 43630,
+      "false_positive": 5122,
+      "false_negative": 12708
+    },
+    "background_pitch_onset": {
+      "precision": 0.493729720706528,
+      "recall": 0.4429131647417779,
+      "f1": 0.4669429438318656,
+      "true_positive": 94647,
+      "false_positive": 97051,
+      "false_negative": 119045
+    },
+    "steps": 126320,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 191698,
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.5019685228858835,
+        "duration": 0.8605092169225586,
+        "family": 0.817875535447851
+      },
+      "background": {
+        "pitch": 0.4347097692005316,
+        "duration": 0.7933193568313274,
+        "family": 0.8712118375980383
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 0.24057371131539684,
+      "background": 0.5875372030773263
+    },
+    "song_macro_loss": 5.467570069098045,
+    "songs": 77,
+    "seconds": 0.27392529998905957,
+    "limited_batches": null,
+    "variant": "chart_structure",
+    "chart_conditions": "Observed masks and durations, all explicit roles zeroed",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous music with anchor slots and validity retained",
+    "attribute_conditioning": "Reference background count and matched anchor labels",
+    "pitch_onset_scope": "Background pitch multiplicities per frame with predicted count, ignoring instrument identity",
+    "anchor_scope": "Matched transcription labels only, with identical target masks across variants"
+  },
+  "test_evaluated": false,
+  "checkpoint_sha256": {
+    "best.pt": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+    "latest.pt": "ebf301baff8472346d91b526051bacc9762cc7e21254430d305051121df697ca"
+  },
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "protocol_sha256": "d7f291b528633fd4ac428a69658687b1ba4ab01a7153e98d1b651231bb0ce7cf",
+  "checkpoint_reload_verified": true,
+  "peak_cuda_memory_bytes": 418506752
+}

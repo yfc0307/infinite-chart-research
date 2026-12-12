@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-11T21:56:06.154314+00:00",
+  "training_seeds": [
+    67,
+    114514,
+    1919810
+  ],
+  "data_cohort_and_fixed_split_preserved": true,
+  "provenance_tracked_files_verified": 155,
+  "prior_reference_records_verified": 267,
+  "prior_files_preserved": 308,
+  "new_checkpoints": 5,
+  "reused_checkpoints": 10,
+  "selected_identities": 15,
+  "prediction_reports": 30,
+  "raw_precision_reports": 4,
+  "enriched_precision_reports": 4,
+  "focused_public_tests": {
+    "trainer": 13,
+    "analysis": 15,
+    "generation": 2,
+    "replay": 17,
+    "fresh_driver": 12,
+    "total_passed": 59,
+    "failed": 0,
+    "evidence": "public_tests.xml",
+    "evidence_sha256": "936ffa19b7bc3ea69bbd230656d1cf5bcbcbde3c6e0879ca46b6f1fb85c45a80"
+  },
+  "independent_numeric_audits": {
+    "val": {
+      "passed": true,
+      "checks": 768,
+      "maximum_numeric_error": 1.1368683772161603e-13
+    },
+    "test": {
+      "passed": true,
+      "checks": 746,
+      "maximum_numeric_error": 3.3306690738754696e-16
+    }
+  },
+  "generation_audit_passed": true,
+  "saved_statistics_replay": {
+    "validation_means_sds_bootstraps_match": true,
+    "test_means_sds_bootstraps_match": true,
+    "predictions_recomputed_during_packaging": false
+  },
+  "execution_audit": {
+    "created_utc": "2026-12-11T21:41:09.867606+00:00",
+    "unit_tests_passed": 13,
+    "combined_smoke_outer_exit_code": 1,
+    "combined_smoke_training_checks_passed": true,
+    "smoke_replay": {
+      "native_exit_code": 0,
+      "finished_utc": "2026-12-11T21:28:40.3809181Z"
+    },
+    "training": {
+      "chart": {
+        "finished_utc": "2026-12-11T21:29:38.9753733Z",
+        "native_exit_code": 0,
+        "condition": "chart"
+      },
+      "music": {
+        "condition": "music",
+        "native_exit_code": 0,
+        "finished_utc": "2026-12-11T21:32:14.2044493Z"
+      },
+      "music_history": {
+        "native_exit_code": 0,
+        "condition": "music_history",
+        "finished_utc": "2026-12-11T21:34:52.7814611Z"
+      },
+      "chart_structure": {
+        "condition": "chart_structure",
+        "finished_utc": "2026-12-11T21:37:27.6811624Z",
+        "native_exit_code": 0
+      },
+      "lstm": {
+        "finished_utc": "2026-12-11T21:40:35.3435397Z",
+        "condition": "lstm",
+        "native_exit_code": -1073740791
+      }
+    },
+    "selected_checkpoint_finite_audit_passed": true,
+    "new_test_evaluated": true,
+    "shutdown_interpretation": "All five training completion records and finite audits were saved. The LSTM process then returned a native shutdown failure. Independent validation is evaluated separately.",
+    "independent_validation": {
+      "finished_utc": "2026-12-11T21:41:36.7962175Z",
+      "native_exit_code": 0
+    },
+    "independent_validation_metrics_match_exactly": true,
+    "test_authorized_after_validation_audit": true,
+    "test_evaluation": {
+      "finished_utc": "2026-12-11T21:48:21.0939354Z",
+      "native_exit_code": 0
+    },
+    "test_metadata_enrichment": {
+      "native_exit_code": 0,
+      "finished_utc": "2026-12-11T21:48:33.9233060Z"
+    },
+    "post_test_tuning": false
+  },
+  "documentation_sha256": {
+    "README.md": "cc6520f6d3ae07edb2e0682d22fbf6794088e5acf26f9031af8e5eedf23e8724",
+    "docs/arrangement_policy.md": "7f153ae6df786a85ac9a0b78a43dfc479c73413f31779d6385fdb674183c46d4",
+    "docs/baseline_comparison_plan.md": "18e72eca84853a5637ae532c54c913dea017c91e2e2497f9f5f05bf90cca0aec",
+    "docs/comparison_results.md": "35143a704bb30b25eff4286ea7197fa6145bdf16982436e10f68bfa496af14f6",
+    "docs/data_collection.md": "22c069188a2d73081f220375074fd1e24486aff204497ced3334a18f156df8d0",
+    "docs/generator_replication_results.md": "8f5562728984f3b6c3b5901a2089bcfdcbe15c4098fcaaef435f388f96eb5ff3",
+    "docs/generator_seed_reproduction.md": "0c94faa18bf3a5b2d34ce1e1ea0b0386f5f7a71a2b212b99349d5df771c455c8",
+    "docs/lstm_reproduction.md": "5ee9a254e8979b57242aa456b6c4d1fd7a84d36bc5bb8d7c1058caaa101f8d18",
+    "docs/music_comparison_reproduction.md": "4cc24d405491f6465711e0cefe3013efcffc1c22c7e9f09276b437b25c6321b8",
+    "docs/music_styles.md": "137efbe708fe854904eff45bcf77ea38fe179fb7329018e09847e2795c9df3ed",
+    "docs/reproduction.md": "97919db1741165f56bc7d335090e34abe17e4b2b7319b9b662c8f9d0942d334a",
+    "docs/research.md": "d9b60afd6a7eb072eba6fba6eb88aebf4530049c6ad42c950ae68f688ec481ff",
+    "docs/seed67_reproduction.md": "9e1bf0f9a6539bf43256d95527c31384a6cd0eaa8cd0d33825dd4766a277f324",
+    "docs/source_preparation.md": "d046512992a91b61856588ad44e404aa729a2b847f990a332f72d2e072f8e27d",
+    "docs/verification.md": "50ba99be76d0a3fbaa4ced52e0db5861d6feb852bd8dd20806bb2d722a50384b"
+  },
+  "local_markdown_links_checked": 73,
+  "pdfs": {
+    "docs/paper_anonymous.pdf": {
+      "sha256": "df63a5bc24687019c0fc4c9cda78eb5f94ca208500102668f5547346a7333dd9",
+      "bytes": 149531,
+      "pages": 6,
+      "rendered_layout_review_passed": true
+    },
+    "docs/paper.pdf": {
+      "sha256": "c1f3ad8e3e61501acfef6a038934adbb18688815341579dd217b126bb2282dd1",
+      "bytes": 142987,
+      "pages": 6,
+      "rendered_layout_review_passed": true
+    }
+  },
+  "manuscript_retired_training_seed_absent": true,
+  "manuscript_split_seed_number_absent": true,
+  "single_seed_training_limitation_removed": true,
+  "local_player_checkpoint_records_preserved": true,
+  "repository_head_observations": {
+    "infinite-chart-demo": "bfce2d6",
+    "infinite-chart-research": "199e79e"
+  },
+  "git_write_commands_issued_by_this_task": false,
+  "full_prior_runtime_test_suite_rerun": false,
+  "raw_media_packaged": false
+}

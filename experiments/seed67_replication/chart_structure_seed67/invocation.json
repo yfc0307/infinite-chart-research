@@ -1,0 +1,8 @@
+{
+  "condition": "chart_structure",
+  "seed": 67,
+  "protocol_sha256": "b008dbf0f305f5421f75bf5f9398a89a819eba7ca64ce14cafe779be9e7fa3e9",
+  "trainer": "infinite_chart.conditioning_comparison.train_comparison",
+  "smoke": false,
+  "created_utc": "2026-12-11T21:35:02.832904+00:00"
+}

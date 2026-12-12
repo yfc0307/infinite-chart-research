@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "condition": "chart",
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "condition": "music",
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "condition": "music_history",
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "condition": "chart_structure",
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "condition": "lstm",
+      "equal_except_runtime": true,
+      "differences": []
+    }
+  ],
+  "validation_native_exit_code": 0
+}

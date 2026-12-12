@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-11T19:50:42.700915+00:00",
+  "protocol_sha256": "d7f291b528633fd4ac428a69658687b1ba4ab01a7153e98d1b651231bb0ce7cf",
+  "checkpoint": "smoke/best.pt",
+  "checkpoint_weights_finite": true,
+  "checkpoint_optimizer_tensors_finite": true,
+  "loss_finite": true,
+  "gradients_checked": 57,
+  "all_gradients_finite": true,
+  "nonfinite_parameters": [],
+  "observed_temporal_dtypes": {
+    "input": "torch.float32",
+    "recurrent_output": "torch.float16",
+    "projection_output": "torch.bfloat16"
+  },
+  "scope": "One independent backward pass on 64 training windows using the smoke checkpoint. No weights were updated and no test examples were read."
+}

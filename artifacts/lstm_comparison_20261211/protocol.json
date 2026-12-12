@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-11T19:48:42.801639+00:00",
+  "kind": "matched_lstm_music",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "variant": "chart_structure",
+  "model_config": {
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 4,
+    "feedforward": 384,
+    "dropout": 0.1,
+    "context_steps": 128
+  },
+  "training": {
+    "epochs": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "patience": 4,
+    "max_optimizer_steps": 5100,
+    "gradient_clip": 1.0,
+    "warmup_fraction": 0.05,
+    "minimum_lr_fraction": 0.1,
+    "selection_min_delta": 1e-05
+  },
+  "parameter_match": {
+    "selection": "Minimum absolute total-parameter difference over integer widths 1 through 512, ties choose smaller width",
+    "reference_parameters": 647247,
+    "removed_transformer_parameters": 496128,
+    "shared_parameters": 151119,
+    "chosen": {
+      "hidden_size": 142,
+      "parameters": 648815,
+      "absolute_difference": 1568
+    },
+    "relative_difference_percent": 0.24225682003933582,
+    "neighbors": [
+      {
+        "hidden_size": 140,
+        "parameters": 636207,
+        "absolute_difference": 11040
+      },
+      {
+        "hidden_size": 141,
+        "parameters": 642491,
+        "absolute_difference": 4756
+      },
+      {
+        "hidden_size": 142,
+        "parameters": 648815,
+        "absolute_difference": 1568
+      },
+      {
+        "hidden_size": 143,
+        "parameters": 655179,
+        "absolute_difference": 7932
+      },
+      {
+        "hidden_size": 144,
+        "parameters": 661583,
+        "absolute_difference": 14336
+      }
+    ],
+    "selection_uses_data_or_scores": false
+  },
+  "source_sha256": {
+    "lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+  },
+  "reference_training_protocol_sha256": "942719787d69983dfc9cbe59f1529fa417c6a149a7aa493a2503d189d246909a",
+  "role_policy": "Explicit chart roles are zero throughout training and evaluation",
+  "temporal_policy": "Three-layer unidirectional LSTM, fresh zero state per 128-frame window, then projection to width 128",
+  "shared_policy": "Original stem, input dropout, final norm, all prediction heads, losses and target masks",
+  "padding_policy": "Trailing padded steps have zero loss. Causal recurrence prevents them affecting valid prefixes",
+  "precision_policy": "Same CUDA bfloat16 autocast when supported, with observed recurrent/output dtypes recorded. Backend errors are not silently retried in another precision",
+  "training_backend": "PyTorch LSTM, using cuDNN when the installed backend supports it",
+  "test_evaluated": false,
+  "test_scope": "Supplementary architecture comparison after prior Transformer test results were observed",
+  "selection": "Minimum validation weighted loss with the matched patience and improvement threshold"
+}

@@ -1,0 +1,293 @@
+{
+  "created_utc": "2026-12-11T21:32:46.997087+00:00",
+  "training_seed": 67,
+  "sampling_seeds": [
+    67,
+    114514,
+    1919810
+  ],
+  "checkpoints": {
+    "chart": {
+      "path": "experiments/seed67_replication/chart_seed67/best.pt",
+      "sha256": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+      "training_seed": 67,
+      "epoch": 12,
+      "global_step": 3156,
+      "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+    },
+    "music": {
+      "path": "experiments/seed67_replication/music_seed67/best.pt",
+      "sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+      "training_seed": 67,
+      "epoch": 20,
+      "global_step": 5100,
+      "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+    }
+  },
+  "model_only_conditions": [
+    {
+      "config": {
+        "seed": 67,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 1,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 67,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 67,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 1,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 1919810,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 1,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 1919810,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 1919810,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 80,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 200,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 64
+    },
+    {
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 8,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "bars": 384
+    }
+  ],
+  "guided_conditions": "Three 64-bar 150-BPM difficulty-5 streams, plus the unchanged seed-114514 280-BPM Stamina boundary case",
+  "probe": "Validation only, jointly zero chart masks, durations and roles with unchanged reference history",
+  "source_sha256": {
+    "seed67_generation.py": "d99923b4834e186475995f2f2819fec2b11d716d133b6a58f31217d548a70ce0",
+    "evaluate_generator.py": "70cd2c0acd977f76d4cd409f9be86c7d7514b07b2d59aaf80be892ee80808271",
+    "evaluate_music.py": "41ad3e9910d32f42ea1411185a90faed52043d7a7f2c2cb0ff2ee23efeea99ab",
+    "compare_rules_only.py": "7d006a00a962b7d801bef2d53c9dc892012bd71858782c1bb51877fc8fa03376",
+    "compare_arrangements.py": "13bffa4b09077cc7351d327f0bca33eac064479234e0de2c1fb3ea9b192b14d5",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
+    "learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
+    "learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+    "music.py": "0ec7396304b646f31d94d4fe58c2af6692c5986b6eabbb953faca6e80fb8bbaa",
+    "music_validation.py": "387292f708effe55b91c1f88332aed3cc3e512118080e038559c285204293a3d",
+    "export.py": "6621760ea62301f21d5d78631be6876bdb220cb127eef720ae01c81786bee902",
+    "arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+    "music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+    "drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+    "drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70"
+  },
+  "profile_sha256": "899abd2e8f285fb5d195f0bb3c97520c7f33c82e69342ebd42079aab40613135",
+  "prior_results_observed": true,
+  "seed_selection": "Seed 67 replaces 20261211 at the user's request before observing seed-67 results. No result-based seed selection or tuning.",
+  "scope": "Timing, constraints and descriptive generation measurements. Training-replicate prediction summaries are evaluated separately."
+}

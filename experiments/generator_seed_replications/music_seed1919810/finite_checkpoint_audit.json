@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "created_utc": "2026-12-11T21:00:32.118071+00:00",
+  "checkpoints": {
+    "best.pt": {
+      "sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      },
+      "epoch": 20,
+      "global_step": 5100
+    },
+    "latest.pt": {
+      "sha256": "9d1e03f1b19653c73881ec61b6ce389398d2b5dff8f944a1a23d5590ad1d35e0",
+      "model": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer": {
+        "tensors": 237,
+        "elements": 1294573
+      },
+      "epoch": 20,
+      "global_step": 5100
+    }
+  }
+}

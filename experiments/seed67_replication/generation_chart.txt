@@ -1,0 +1,10 @@
+{"stage": "chart", "seed": 67, "difficulty": 1, "status": "passed"}
+{"stage": "chart", "seed": 67, "difficulty": 5, "status": "passed"}
+{"stage": "chart", "seed": 67, "difficulty": 10, "status": "passed"}
+{"stage": "chart", "seed": 114514, "difficulty": 1, "status": "passed"}
+{"stage": "chart", "seed": 114514, "difficulty": 5, "status": "passed"}
+{"stage": "chart", "seed": 114514, "difficulty": 10, "status": "passed"}
+{"stage": "chart", "seed": 1919810, "difficulty": 1, "status": "passed"}
+{"stage": "chart", "seed": 1919810, "difficulty": 5, "status": "passed"}
+{"stage": "chart", "seed": 1919810, "difficulty": 10, "status": "passed"}
+{"stage": "chart", "passed": true}

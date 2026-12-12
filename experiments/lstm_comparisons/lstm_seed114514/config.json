@@ -1,0 +1,60 @@
+{
+  "epochs": 20,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "patience": 4,
+  "max_optimizer_steps": 5100,
+  "gradient_clip": 1.0,
+  "warmup_fraction": 0.05,
+  "minimum_lr_fraction": 0.1,
+  "selection_min_delta": 1e-05,
+  "model_config": {
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 4,
+    "feedforward": 384,
+    "dropout": 0.1,
+    "context_steps": 128
+  },
+  "hidden_size": 142,
+  "variant": "chart_structure",
+  "seed": 114514,
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "protocol_sha256": "d7f291b528633fd4ac428a69658687b1ba4ab01a7153e98d1b651231bb0ce7cf",
+  "source_sha256": {
+    "lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+  },
+  "train_windows": 16288,
+  "val_windows": 1053,
+  "parameter_count": 648815,
+  "torch_version": "2.11.0+cu128",
+  "precision": "bfloat16",
+  "cudnn_version": 91900,
+  "cudnn_enabled": true,
+  "device_name": "NVIDIA GeForce RTX 5070 Ti",
+  "effective_epochs": 20,
+  "steps_per_epoch": 255,
+  "loss_weights": {
+    "count": 1.0,
+    "anchor_pitch": 1.0,
+    "anchor_duration": 0.3,
+    "anchor_family": 0.3,
+    "background_pitch": 1.0,
+    "background_duration": 0.3,
+    "background_family": 0.3
+  },
+  "smoke": false,
+  "started_utc": "2026-12-11T19:52:58.030659+00:00",
+  "observed_temporal_dtypes": {
+    "input": "torch.float32",
+    "recurrent_output": "torch.float16",
+    "projection_output": "torch.bfloat16"
+  }
+}

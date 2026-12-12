@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-11T21:01:12.749101+00:00",
+  "chart_smoke_exit_code": 0,
+  "music_smoke_exit_code": 0,
+  "full_training_suite_exit_code": 0,
+  "explicit_cleanup": "gc.collect, CUDA synchronize and empty_cache if initialized, gc.collect",
+  "new_test_evaluated": true,
+  "unit_tests_passed": 16,
+  "independent_validation_exit_code": 0,
+  "test_evaluation_exit_code": 0,
+  "test_authorization": "Root authorization after frozen selections and independent validation audit",
+  "post_test_tuning": false
+}

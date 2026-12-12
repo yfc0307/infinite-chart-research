@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "checked_at_utc": "2026-12-11T18:41:15.975314+00:00",
+  "scope": "Exact raw human-chart cohort used by Infinite-Chart, traced through frozen collection and TSFM manifests. No data preprocessing or training was rerun.",
+  "collection": {
+    "snapshot_utc": "2026-11-23T09:16:42.488520+00:00",
+    "ranking_start_inclusive": "2024-01-01T00:00:00Z",
+    "search": {
+      "m": 3,
+      "nsfw": true,
+      "sort": "ranked_desc",
+      "q": "key=4 star>3 star<4 length>60 length<150 status=ranked ranked>=2024-01-01 ranked<2027-01-01"
+    },
+    "acquisition_route": "Official signed-in search inventory and individually recorded official downloads, with public osudl.org full archives for bulk transfers. CRC and official .osu MD5 checks precede acceptance.",
+    "archive_count": 881,
+    "inspected_charts": 4555,
+    "api_eligible_charts": 1159,
+    "local_sr_exclusions": 0,
+    "bpm_flagged_charts": 92,
+    "retained_charts": 1067,
+    "distinct_excluded_chart_rows": 3488,
+    "exclusion_reason_occurrences": 3489,
+    "overlapping_exclusions": [
+      {
+        "beatmap_id": 5031423,
+        "reasons": [
+          "api_star_rating_outside_strict_bounds",
+          "total_length_outside_strict_bounds"
+        ]
+      }
+    ],
+    "recordings": 794,
+    "songs_after_tsfm_grouping": 780,
+    "all_difficulties_retained": true,
+    "chart_length_filter": {
+      "source_field": "osu website/API total_length",
+      "minimum_exclusive_seconds": 60,
+      "maximum_exclusive_seconds": 150
+    },
+    "bpm_filter": {
+      "unit": "individual chart",
+      "relative_change": "abs(next_BPM / previous_BPM - 1)",
+      "threshold_exclusive": 0.1,
+      "points": "successive uninherited positive beat-length points",
+      "inherited_scroll_velocity": "ignored for BPM-transition filtering"
+    },
+    "selection_did_not_filter_by": [
+      "minijack occurrence",
+      "hold proportion",
+      "genre",
+      "language",
+      "tag"
+    ],
+    "duration_scope": "Official chart total_length is filtered. Full source audio is retained without cropping.",
+    "full_audio_duration_seconds": {
+      "count": 794,
+      "minimum": 63.21632653061225,
+      "maximum": 174.76024943310657,
+      "above_150_seconds": 55
+    },
+    "audio_storage": "Original audio bytes were hardlinked or copied with hash verification. No source-audio re-encoding or cropping was performed.",
+    "exclusion_reason_counts_overlapping": {
+      "api_star_rating_outside_strict_bounds": 2990,
+      "not_native_4k": 401,
+      "adjacent_bpm_change_over_10_percent": 92,
+      "missing_beatmap_metadata": 4,
+      "chart_parse_or_copy_error": 1,
+      "total_length_outside_strict_bounds": 1
+    },
+    "retained_star_rating": {
+      "n": 1067,
+      "min": 3.0000986137983054,
+      "max": 3.9984866083196184,
+      "mean": 3.462981316482276,
+      "median": 3.459227383480728
+    },
+    "retained_chart_length": {
+      "n": 1067,
+      "min": 61.0,
+      "max": 149.0,
+      "mean": 109.1593252108716,
+      "median": 110.0
+    }
+  },
+  "split": {
+    "seed": 20261202,
+    "ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "method": "DSU over exact audio bytes, positive mapset IDs, and normalized artist/title aliases; shuffle sorted family IDs with seeded Python Random",
+    "limitations": "Automatic metadata families are approximate. No acoustic fingerprints, manual family annotation, or proof of independence across re-encodings/remixes is claimed.",
+    "counts": {
+      "train": {
+        "charts": 855,
+        "recordings": 634,
+        "songs": 624
+      },
+      "val": {
+        "charts": 100,
+        "recordings": 79,
+        "songs": 78
+      },
+      "test": {
+        "charts": 112,
+        "recordings": 81,
+        "songs": 78
+      }
+    }
+  },
+  "checks": {
+    "historical_human_verification_passed": true,
+    "acquisition_completed": true,
+    "collection_audit_hash_matches_independent_verification": true,
+    "inventory_hash_matches_independent_verification": true,
+    "tsfm_collection_protocol_hash_matches": true,
+    "tsfm_collection_audit_hash_matches": true,
+    "tsfm_independent_collection_verification_hash_matches": true,
+    "infinite_chart_source_hash_charts.jsonl": true,
+    "infinite_chart_source_hash_recordings.jsonl": true,
+    "infinite_chart_source_hash_split_manifest.json": true,
+    "all_three_cohorts_have_1067_unique_beatmap_ids": true,
+    "collection_tsfm_infinite_chart_beatmap_ids_equal": true,
+    "no_extra_tsfm_chart_exclusions_or_duplicates": true,
+    "fresh_chart_checks_all_pass": true,
+    "all_794_recording_identities_match": true,
+    "partitions_match_active_source_manifest": true,
+    "780_song_groups_and_fixed_seed": true,
+    "read_only_input_hashes_unchanged": true
+  },
+  "fresh_chart_verification_counts": {
+    "source_original_and_cleaned_bytes_identical": 1067,
+    "sha256_matches_all_manifests": 1067,
+    "md5_matches_official_inventory_and_verification": 1067,
+    "native_ranked_4k": 1067,
+    "strict_sr_bounds": 1067,
+    "strict_api_chart_length_bounds": 1067,
+    "no_flagged_bpm_transition": 1067,
+    "source_identity_retained": 1067,
+    "source_ranking_date_in_window": 1067
+  },
+  "beatmap_ids_file": "ranked_beatmap_ids.txt",
+  "beatmap_ids_sha256": "0442240ce5c7b940fd1f29370e542d798d55abce811bca55d2edefb776a5e561",
+  "beatmap_ids_encoding": "UTF-8, ascending numeric BeatmapID, one ID and LF per line",
+  "raw_audio_rehashed": false,
+  "star_ratings_recomputed_in_this_audit": false,
+  "rating_evidence": "Existing independent 2026-11-23 verification recalculated all 1,159 API-eligible charts with NoMod rosu-pp-py 3.1.0.",
+  "original_evidence_hashes": {
+    "collection_protocol": {
+      "filename": "protocol.json",
+      "sha256": "09fe1623e68e8444c9bd57a00cc551c993cda76154f8605d38309c7985369129"
+    },
+    "collection_inventory": {
+      "filename": "beatmapsets.json",
+      "sha256": "ccf844e996d28fd3577f470ae68f4097ff8bf1fdbac755a7a375989761493238"
+    },
+    "acquisition_status": {
+      "filename": "acquisition_status.json",
+      "sha256": "7194ceedc5aea6a7e25183f1c4a4dbb7a5df7816759ac0f9d344833a880684e0"
+    },
+    "collection_audit": {
+      "filename": "human_preprocessing_audit.json",
+      "sha256": "fb9d818d66f784150ddd463f050a3437701c554cc6ee8c65e0d2b0215bfa4a6e"
+    },
+    "combined_collection_audit": {
+      "filename": "collection_audit.json",
+      "sha256": "95e502204059aee584a35d388065ece01b7feba393289e628cbbe640bd42871a"
+    },
+    "independent_collection_verification": {
+      "filename": "retained_source_verification.json",
+      "sha256": "78f35f35462c48b3e59dfd494dc86f6e748bfd47c9b9061cc775a394c6e745cd"
+    },
+    "tsfm_audit": {
+      "filename": "audit.json",
+      "sha256": "f28644647aca4afddb0691856abdf0aa3d1144bc439d16d0200eef3e1ed795cc"
+    },
+    "tsfm_charts": {
+      "filename": "charts.jsonl",
+      "sha256": "c1d19906f4fff9f848872b520679d093234ef86583dac66b682294851497b743"
+    },
+    "tsfm_recordings": {
+      "filename": "recordings.jsonl",
+      "sha256": "d5a106ee7862cb1eb24445eb249e7a806da99af017301e1e5be654dc95b17bb2"
+    },
+    "tsfm_splits": {
+      "filename": "split_manifest.json",
+      "sha256": "9975e5ad31a4f1086a791651aee73c7495da4cc6649a9904e5d0fd90a50b9d60"
+    },
+    "infinite_chart_source_manifest": {
+      "filename": "source_manifest.json",
+      "sha256": "2179c4970b202f6d474856e656319b3b93df9bef66316b44326edbdaa0aec1fb"
+    },
+    "infinite_chart_chart_index": {
+      "filename": "chart_index.jsonl",
+      "sha256": "daaf08e25b4312686a242c0a6d0ef72d5b4d106adec3b9f17b9f3feec6bee7f0"
+    },
+    "infinite_chart_recording_index": {
+      "filename": "recording_index.jsonl",
+      "sha256": "8b1dfc39985083826f5ed52f07571b1c0d495eef314ddf10b023a40d130161e5"
+    },
+    "collection_processing_code": {
+      "filename": "human_pipeline.py",
+      "sha256": "abaf3c0b3427127d6685670491fc03639583190eddc083e48e01f3f5db167ac7"
+    },
+    "tsfm_preprocessing_code": {
+      "filename": "preprocess.py",
+      "sha256": "9b76ddc7e19ecb9fc2a8240fe67f2d8e83491f17cd08124fa336525afea2cb7f"
+    }
+  },
+  "interpretation": [
+    "The 1,067 charts are the complete retained cohort, not the original search inventory or the smaller generation-comparison subset.",
+    "The later combined collection audit is marked incomplete because generated-chart requirements were unfinished. Independent human collection verification passed.",
+    "Infinite-Chart training conversion subsequently retains fewer charts and bars. Those stage-specific counts are separate from source collection.",
+    "Historical classification and generation subsets are outside this audit.",
+    "The snapshot inventory and protocol were saved at different stages. Current protocol provenance is pinned by TSFM and matches here. Original inventory protocol SHA refers to its earlier save."
+  ],
+  "failures": []
+}

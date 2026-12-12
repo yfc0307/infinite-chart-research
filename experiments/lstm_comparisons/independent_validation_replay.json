@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-11T20:00:29.563910+00:00",
+  "validation_replay_passed": true,
+  "checks": [
+    {
+      "seed": 20261211,
+      "loss_absolute_difference": 0.0,
+      "sufficient_stats_exact": true,
+      "songs": 77
+    },
+    {
+      "seed": 114514,
+      "loss_absolute_difference": 0.0,
+      "sufficient_stats_exact": true,
+      "songs": 77
+    },
+    {
+      "seed": 1919810,
+      "loss_absolute_difference": 0.0,
+      "sufficient_stats_exact": true,
+      "songs": 77
+    }
+  ],
+  "cleanup": "Explicit garbage collection, CUDA synchronization and cache release after all evaluation work",
+  "test_evaluated": false
+}

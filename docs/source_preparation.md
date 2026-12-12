@@ -4,6 +4,8 @@ Frozen generation checks use the bundled chart and music models. Retraining requ
 
 ## Ranked charts
 
+The [collection guide](data_collection.md) documents the exact search, acquisition checks, eligibility rules and retained cohort. The [portable audit](../experiments/collection_provenance.json) verifies its correspondence with the packaged Beatmap IDs.
+
 Obtain and extract the maps listed in `data/beatmap_ids.txt`, retaining their audio files. The detailed inventory in `data/ranked_charts.jsonl` records source hashes, original ranked timing references, song identities and the fixed train, validation and test assignments. The source corpus has 1,067 charts, 794 audio files and 780 songs. The split seed is 20261202. The legacy `family_` prefix in an identity denotes a song.
 
 Install FFmpeg and ffprobe on `PATH`. From the repository root:
@@ -12,7 +14,7 @@ Install FFmpeg and ffprobe on `PATH`. From the repository root:
 python scripts/prepare_sources.py --source /path/to/extracted/maps --output prepared_chart
 ```
 
-This checks the supplied chart and audio bytes, parses native four-key maps, builds bar caches using the released timing reference and quantizes chart training segments. It also fits the generation profile using training charts only. Updated downloads can differ from the original source files. Changed identities are reported and rejected.
+This checks the supplied chart and audio bytes, parses native four-key maps, builds bar caches using the packaged timing reference and quantizes chart training segments. It also fits the generation profile using training charts only. Updated downloads can differ from the original source files. Changed identities are reported and rejected.
 
 An existing cache tree can be used instead:
 
@@ -20,7 +22,7 @@ An existing cache tree can be used instead:
 python scripts/prepare_sources.py --tsfm-root /path/to/source/tree --output prepared_chart
 ```
 
-That tree must contain `artifacts/processed/charts.jsonl`, `recordings.jsonl`, `split_manifest.json` and chart NPZ files. Relative chart-cache paths are resolved against `artifacts/processed`. This route verifies note contents and released metadata. It does not rehash source audio. Add `--check-only` to inspect the inputs without creating outputs.
+That tree must contain `artifacts/processed/charts.jsonl`, `recordings.jsonl`, `split_manifest.json` and chart NPZ files. Relative chart-cache paths are resolved against `artifacts/processed`. This route verifies note contents and packaged metadata. It does not rehash source audio. Add `--check-only` to inspect the inputs without creating outputs.
 
 ## Music transcriptions
 

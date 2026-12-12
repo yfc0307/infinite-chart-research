@@ -1,0 +1,157 @@
+{
+  "split": "val",
+  "epoch": 20,
+  "checkpoint": "experiments/seed67_replication/music_seed67/best.pt",
+  "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "metrics": {
+    "loss": 4.385092344393137,
+    "components_nll": {
+      "count": 0.8855260190667799,
+      "anchor_pitch": 1.0195874915302228,
+      "anchor_duration": 0.22493730096963438,
+      "anchor_family": 0.11611425147603024,
+      "background_pitch": 2.0923902971698167,
+      "background_duration": 0.601187118308345,
+      "background_family": 0.349723118000385
+    },
+    "song_macro_loss": 4.429582781250874,
+    "background_count_accuracy": 0.6884262191260291,
+    "background_count_mae": 0.664914502849905,
+    "background_presence": {
+      "precision": 0.9057284154131465,
+      "recall": 0.78020164010082,
+      "f1": 0.8382919479726894,
+      "true_positive": 43955,
+      "false_positive": 4575,
+      "false_negative": 12383
+    },
+    "background_pitch_onset": {
+      "precision": 0.4966525647805394,
+      "recall": 0.43949703311307864,
+      "f1": 0.4663300164849351,
+      "true_positive": 93917,
+      "false_positive": 95183,
+      "false_negative": 119775
+    },
+    "steps": 126320,
+    "songs": 77,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 189100,
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.7235019492708283,
+        "duration": 0.9311161380372527,
+        "family": 0.957279684266256
+      },
+      "background": {
+        "pitch": 0.4436759448177751,
+        "duration": 0.8065486775358928,
+        "family": 0.878975347696685
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 0.14877027482312172,
+      "background": 0.5564691237856354
+    },
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "seconds": 0.5389324999414384,
+    "limited_batches": null,
+    "chart_conditions": "observed source chart",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous anchor and background music events",
+    "attribute_conditioning": "Reference background count and reference active anchor slots",
+    "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+    "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+  },
+  "used_for_checkpoint_selection": false,
+  "updated_utc": "2026-12-11T21:41:15.410296+00:00",
+  "zero_chart_metrics": {
+    "loss": 7.5686140179268335,
+    "components_nll": {
+      "count": 1.0371236326424211,
+      "anchor_pitch": 3.0835984549095756,
+      "anchor_duration": 0.9385900302543077,
+      "anchor_family": 1.4246678503047239,
+      "background_pitch": 2.3589960274673945,
+      "background_duration": 0.716816722307983,
+      "background_family": 0.5495784068244615
+    },
+    "song_macro_loss": 7.652718891356661,
+    "background_count_accuracy": 0.6372941735275491,
+    "background_count_mae": 0.8310481317289423,
+    "background_presence": {
+      "precision": 0.8523828920570264,
+      "recall": 0.7428733714366857,
+      "f1": 0.7938693829549118,
+      "true_positive": 41852,
+      "false_positive": 7248,
+      "false_negative": 14486
+    },
+    "background_pitch_onset": {
+      "precision": 0.44351798372276185,
+      "recall": 0.39527918686707975,
+      "f1": 0.4180114910105854,
+      "true_positive": 84468,
+      "false_positive": 105982,
+      "false_negative": 129224
+    },
+    "steps": 126320,
+    "songs": 77,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 190450,
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.23924531934350485,
+        "duration": 0.7200077008230255,
+        "family": 0.614275400683448
+      },
+      "background": {
+        "pitch": 0.3934962469348408,
+        "duration": 0.763776837691631,
+        "family": 0.8067124646687757
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 0.4146989459498484,
+      "background": 0.6310390655710088
+    },
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "seconds": 0.28018390014767647,
+    "limited_batches": null,
+    "chart_conditions": "zeroed mask, durations and roles",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous anchor and background music events",
+    "attribute_conditioning": "Reference background count and reference active anchor slots",
+    "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+    "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+  },
+  "zero_minus_observed_loss": 3.183521673533696,
+  "zero_minus_observed_song_macro_loss": 3.223136110105787,
+  "zero_minus_observed_background_pitch_f1": -0.04831852547434973,
+  "scope": "Chart-conditioning dependence probe with unchanged reference music history. This is not causal evidence of music quality.",
+  "passed": true,
+  "protocol_sha256": "a84dff6724136b7165e7a7dbd310c826451d8b54c607403672ee46f87aaf16d6"
+}

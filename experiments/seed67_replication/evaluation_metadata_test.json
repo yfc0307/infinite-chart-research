@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-11T21:48:33.716887+00:00",
+  "split": "test",
+  "protocol_sha256": "f7b5dde7a3af5c31ae23e7cc64166252af42179d3cce9718940a1cb273fa8e4e",
+  "records": [
+    {
+      "condition": "music_history",
+      "raw_path": "music_history_seed67/test.raw.json",
+      "raw_sha256": "cdd6fe90adcb9831fa4c41eeeffc635b92b66fa0707f287e00408c65f1d50bb9",
+      "enriched_path": "music_history_seed67/test.json",
+      "enriched_sha256": "83df9bcb8c7798c7c73b812483920b1059996c69b4a58758356d77f0ff24d9a8",
+      "added_fields": {
+        "precision": "bfloat16",
+        "metadata_provenance": "evaluation_metadata_test.json"
+      },
+      "metrics_literal_sha256": "55249cc921d09d2044f251b4107b9221346225226365692a8d3f03c9b113bafa",
+      "metrics_values_and_bytes_unchanged": true
+    },
+    {
+      "condition": "chart_structure",
+      "raw_path": "chart_structure_seed67/test.raw.json",
+      "raw_sha256": "fff5ed8888f28410fcee1692b49ade8ba4cf3a2a6d4b5403790dfa169324b331",
+      "enriched_path": "chart_structure_seed67/test.json",
+      "enriched_sha256": "4b9b5a7b050abca948cab6bedc901c416449f859d3b0288df448bf056a329742",
+      "added_fields": {
+        "precision": "bfloat16",
+        "metadata_provenance": "evaluation_metadata_test.json"
+      },
+      "metrics_literal_sha256": "88d517402b0906631eecce7eef32a87d3d22ab2fb248a23e2c796b4511dc039a",
+      "metrics_values_and_bytes_unchanged": true
+    }
+  ]
+}

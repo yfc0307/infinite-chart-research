@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "purpose": "Additional trained LSTM comparison with frozen prior music predictors",
+  "prior_transformer_test_already_observed": true,
+  "new_lstm_test_used_for_design": false,
+  "disclosure": "The prior Transformer and empirical test results were observed before this extension. The LSTM protocol and this analysis are fixed before its new test evaluation. The original song assignments are reused.",
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "primary_rows": [
+    "empirical_structure",
+    "empirical_structure_calibrated",
+    "neural_history",
+    "neural_structure",
+    "lstm_structure"
+  ],
+  "supplementary_rows": [
+    "empirical_unconditional",
+    "empirical_historical_roles",
+    "historical_model"
+  ],
+  "expected_song_counts": {
+    "val": 77,
+    "test": 74
+  },
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "prior_selection_sha256": "20ee5788e9dafc8a49c1c6a9183c67d2d7197b5cf8d9915d5b01c88e3c70245a",
+  "prior_analysis_protocol_sha256": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c",
+  "reference_reports": {
+    "val": {
+      "empirical_structure": [
+        {
+          "path": "empirical_verified/chart_structure_val.json",
+          "sha256": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c"
+        }
+      ],
+      "empirical_structure_calibrated": [
+        {
+          "path": "empirical_verified/chart_structure_calibrated_val.json",
+          "sha256": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615"
+        }
+      ],
+      "neural_history": [
+        {
+          "path": "music_history_seed20261211/val.json",
+          "sha256": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989"
+        },
+        {
+          "path": "music_history_seed114514/val.json",
+          "sha256": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227"
+        },
+        {
+          "path": "music_history_seed1919810/val.json",
+          "sha256": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00"
+        }
+      ],
+      "neural_structure": [
+        {
+          "path": "chart_structure_seed20261211/val.json",
+          "sha256": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c"
+        },
+        {
+          "path": "chart_structure_seed114514/val.json",
+          "sha256": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd"
+        },
+        {
+          "path": "chart_structure_seed1919810/val.json",
+          "sha256": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1"
+        }
+      ],
+      "empirical_unconditional": [
+        {
+          "path": "empirical_verified/unconditional_val.json",
+          "sha256": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53"
+        }
+      ],
+      "empirical_historical_roles": [
+        {
+          "path": "empirical_verified/historical_roles_val.json",
+          "sha256": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6"
+        }
+      ],
+      "historical_model": [
+        {
+          "path": "historical_roles_val.json",
+          "sha256": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365"
+        }
+      ]
+    },
+    "test": {
+      "empirical_structure": [
+        {
+          "path": "empirical_verified/chart_structure_test.json",
+          "sha256": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578"
+        }
+      ],
+      "empirical_structure_calibrated": [
+        {
+          "path": "empirical_verified/chart_structure_calibrated_test.json",
+          "sha256": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598"
+        }
+      ],
+      "neural_history": [
+        {
+          "path": "music_history_seed20261211/test.json",
+          "sha256": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1"
+        },
+        {
+          "path": "music_history_seed114514/test.json",
+          "sha256": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd"
+        },
+        {
+          "path": "music_history_seed1919810/test.json",
+          "sha256": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911"
+        }
+      ],
+      "neural_structure": [
+        {
+          "path": "chart_structure_seed20261211/test.json",
+          "sha256": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9"
+        },
+        {
+          "path": "chart_structure_seed114514/test.json",
+          "sha256": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5"
+        },
+        {
+          "path": "chart_structure_seed1919810/test.json",
+          "sha256": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0"
+        }
+      ],
+      "empirical_unconditional": [
+        {
+          "path": "empirical_verified/unconditional_test.json",
+          "sha256": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086"
+        }
+      ],
+      "empirical_historical_roles": [
+        {
+          "path": "empirical_verified/historical_roles_test.json",
+          "sha256": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2"
+        }
+      ],
+      "historical_model": [
+        {
+          "path": "historical_roles_test.json",
+          "sha256": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e"
+        }
+      ]
+    }
+  },
+  "metric_definitions": {
+    "background_pitch_onset_f1": "Primary. Micro 2TP/(2TP+FP+FN), using predicted accompaniment counts and pitch multiplicities per frame. Zero when its denominator is zero.",
+    "weighted_nll": "Secondary. Fixed weighted sum of corpus-wide component negative log-likelihoods normalized by their scored-label counts. Lower is better.",
+    "anchor_pitch_accuracy": "Secondary. Correct matched anchor pitches divided by matched anchor labels, conditional on reference presence.",
+    "background_count_mae": "Secondary. Absolute accompaniment-count error divided by valid frames. Lower is better."
+  },
+  "loss_weights": {
+    "count": 1.0,
+    "anchor_pitch": 1.0,
+    "anchor_duration": 0.3,
+    "anchor_family": 0.3,
+    "background_pitch": 1.0,
+    "background_duration": 0.3,
+    "background_family": 0.3
+  },
+  "row_statistics": "For each trained model, report the arithmetic mean and sample SD across the three fixed seeds. Deterministic references have no training-seed SD. The row CI resamples whole songs jointly and averages the reaggregated metric across trained seeds in every draw.",
+  "contrasts": [
+    {
+      "name": "transformer_minus_lstm",
+      "left": "neural_structure",
+      "right": "lstm_structure",
+      "pairing": "same training seed"
+    },
+    {
+      "name": "transformer_minus_history",
+      "left": "neural_structure",
+      "right": "neural_history",
+      "pairing": "same training seed"
+    },
+    {
+      "name": "transformer_minus_calibrated_empirical",
+      "left": "neural_structure",
+      "right": "empirical_structure_calibrated",
+      "pairing": "each neural seed against one fixed empirical reference"
+    }
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261211,
+    "rng": "NumPy default_rng with PCG64",
+    "unit": "metadata-defined song",
+    "sampling": "Sample the sorted song IDs with replacement, keeping the original song count. The same draw is used for every model and training seed.",
+    "reaggregation": "Sum per-song sufficient statistics, recompute nonlinear micro metrics for each trained replicate, then average seed-paired differences or row metrics.",
+    "interval": "Nominal 95% percentile CI at quantiles 0.025 and 0.975, with linear interpolation",
+    "scope": "Song-sampling uncertainty conditional on the trained replicates. Training-seed variability is reported separately.",
+    "multiplicity": "No multiple-comparison correction. Accompaniment F1 is primary and other metrics are secondary diagnostics."
+  },
+  "target_matching": "Identical dataset hash, song set, per-song scored-label counts, chart-onset count and reference pitch multiplicities across all included models",
+  "presentation": "Row estimates and their confidence intervals appear together in tables. Paired contrasts and their intervals appear in a separate table panel. Explanatory prose does not repeat numerical interval endpoints.",
+  "interpretation": "Teacher-forced prediction of estimated symbolic targets. The intervals and model comparisons do not establish listening preference or enjoyment.",
+  "source_sha256": {
+    "lstm_comparison_analysis.py": "1305cb4898e2fd385600c521453b9dc160a80edb11fe836ede64cfade34322ea",
+    "music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+  },
+  "created_utc": "2026-12-11T19:48:46.633359+00:00"
+}

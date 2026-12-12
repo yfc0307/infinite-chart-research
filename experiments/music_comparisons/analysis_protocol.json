@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "purpose": "Supplementary symbolic-prediction comparison on the existing song partitions",
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "primary_rows": [
+    "empirical_unconditional",
+    "empirical_structure",
+    "empirical_structure_calibrated",
+    "neural_history",
+    "neural_structure"
+  ],
+  "privileged_information_rows": [
+    "empirical_historical_roles",
+    "historical_model"
+  ],
+  "expected_song_counts": {
+    "val": 77,
+    "test": 74
+  },
+  "metrics": {
+    "background_pitch_onset_f1": "Primary. Micro 2TP/(2TP+FP+FN), with predicted counts and per-frame pitch multiplicities. Zero when the denominator is zero.",
+    "weighted_nll": "Secondary. Sum of fixed loss weights times corpus-wide component NLL sums divided by their valid-label counts. Lower is better.",
+    "anchor_pitch_accuracy": "Secondary. Correct matched anchor pitches divided by matched anchor labels, conditional on reference presence.",
+    "background_count_mae": "Secondary. Absolute background-count errors divided by valid frames. Lower is better."
+  },
+  "loss_weights": {
+    "count": 1.0,
+    "anchor_pitch": 1.0,
+    "anchor_duration": 0.3,
+    "anchor_family": 0.3,
+    "background_pitch": 1.0,
+    "background_duration": 0.3,
+    "background_family": 0.3
+  },
+  "training_seed_variability": "Arithmetic mean and sample SD (ddof=1) over the three separately trained seeds. A single deterministic or historical reference has no seed SD.",
+  "empirical_decoding": "Retain the MAP references and add a chart-structure reference with a nonzero-count logit bias selected by validation background pitch-onset F1. Its base smoothing remains selected by validation NLL. No test score selects either setting.",
+  "empirical_nonzero_count_bias_candidates": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "contrasts": [
+    {
+      "name": "chart_structure_minus_music_history",
+      "left": "neural_structure",
+      "right": "neural_history",
+      "pairing": "same training seed"
+    },
+    {
+      "name": "chart_structure_minus_empirical_structure",
+      "left": "neural_structure",
+      "right": "empirical_structure",
+      "pairing": "each neural seed against the same empirical reference"
+    },
+    {
+      "name": "chart_structure_minus_calibrated_empirical_structure",
+      "left": "neural_structure",
+      "right": "empirical_structure_calibrated",
+      "pairing": "each neural seed against the same validation-calibrated empirical reference"
+    }
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261211,
+    "generator": "NumPy PCG64 via default_rng",
+    "unit": "metadata-defined song",
+    "sampling": "Sample the sorted song IDs with replacement, preserving the number of songs. Use the same draw for all conditions and training seeds.",
+    "reaggregation": "Sum per-song sufficient statistics within each draw, recompute each nonlinear micro metric for each seed, then average paired metric differences across the three seeds.",
+    "interval": "Nominal 95% percentile interval, quantiles 0.025 and 0.975 with linear interpolation",
+    "scope": "Song-sampling uncertainty conditional on the trained replicates. It excludes additional model-training uncertainty.",
+    "multiplicity": "No multiple-comparison correction. Background pitch-onset F1 is primary. Remaining metrics are secondary diagnostics."
+  },
+  "matching_requirements": "Identical dataset hashes, song sets, per-song component-label counts, chart-onset counts and reference pitch multiplicities across every included report",
+  "interpretation": "Measures prediction of estimated symbolic transcription targets. It does not establish listening preference, enjoyment or generator-quality rankings.",
+  "source_sha256": {
+    "music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+  },
+  "created_utc": "2026-12-11T18:58:34.344840+00:00"
+}

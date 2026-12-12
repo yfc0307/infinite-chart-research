@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "created_utc": "2026-12-11T21:32:13.696638+00:00",
+  "condition": "music",
+  "seed": 67,
+  "smoke": false,
+  "reference_settings_verified": [
+    "model_config",
+    "dataset_sha256",
+    "train_windows",
+    "val_windows",
+    "parameter_count",
+    "precision",
+    "torch_version",
+    "device_name",
+    "batch_size",
+    "lr",
+    "weight_decay",
+    "epochs",
+    "patience"
+  ],
+  "unchanged_trainer": true,
+  "test_evaluated": false
+}

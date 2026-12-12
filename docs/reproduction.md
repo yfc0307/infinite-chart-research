@@ -33,6 +33,12 @@ Verification checks the selected checkpoint hashes, normalized reference-file ha
 
 The summary command writes `reproduced/prediction_results.csv` and `reproduced/prediction_results.md`. It reconstructs the table from saved reports. It does not rerun model prediction or recreate a missing source dataset.
 
+## Music input and architecture comparisons
+
+The [comparison reproduction guide](music_comparison_reproduction.md) covers the fitted empirical references, three-seed input comparison and rules-only component comparison. Saved-result replay verifies packaged files and recomputes the recorded metrics and song-bootstrap intervals without source data. Fresh training and prediction use separate commands and new output directories.
+
+The [matched LSTM guide](lstm_reproduction.md) covers the recurrent baseline, confidence-interval replay and explicit process cleanup. It retains the recorded experiments and packaged local-player checkpoints.
+
 ## Frozen generation experiments
 
 ```bash
@@ -42,13 +48,13 @@ python scripts/reproduce.py audit
 
 The quick audit generates eight bars with both frozen models and checks structural constraints and symbolic chart-to-music alignment.
 
-The full command runs the original chart audit followed by the original music audit. Each contains 1,088 learned-generation bars across twelve conditions. The chart audit also runs matched procedural comparators. Outputs include detailed reports and music exports under `reproduced/`. Original settings use eight bars per section, seeds 20261211, 114514 and 1919810, and difficulty levels 1, 5 and 10. Additional conditions cover tempo extremes and a 384-bar stream. Runtime checks describe the machine used for the rerun.
+The full command runs the recorded chart audit followed by the recorded music audit. Each contains 1,088 learned-generation bars across twelve conditions. The chart audit also runs matched procedural comparators. Outputs include detailed reports and music exports under `reproduced/`. The recorded settings use eight bars per section, seeds 20261211, 114514 and 1919810, and difficulty levels 1, 5 and 10. Additional conditions cover tempo extremes and a 384-bar stream. Runtime checks describe the machine used for the rerun.
 
 ## Prepare source data
 
 The [source preparation guide](source_preparation.md) covers source acquisition, cache rebuilding and optional transcription extraction with the recorded primary and recovery rules.
 
-`data/beatmap_ids.txt` lists the 1,067 ranked charts. The released metadata fixes chart identities, recording identities, timing references and song assignments. Supply extracted `.osu` files and their associated recordings. The raw-data route uses FFmpeg's `ffprobe` executable to read recording duration.
+`data/beatmap_ids.txt` lists the 1,067 ranked charts. The packaged metadata fixes chart identities, recording identities, timing references and song assignments. Supply extracted `.osu` files and their associated recordings. The raw-data route uses FFmpeg's `ffprobe` executable to read recording duration.
 
 Check an extracted corpus before writing prepared data:
 
@@ -93,7 +99,7 @@ Use `--model chart` or `--model music` to run one stage. Use `--device cpu` for 
 
 The full command trains each stage, selects its checkpoint using validation, evaluates the selected checkpoint on test and runs the music conditioning ablation on validation. Smoke runs do not evaluate test. Detailed configurations, epoch histories and checkpoints are written under `runs/reproduction/chart` and `runs/reproduction/music`.
 
-The evaluator requires the same prepared-manifest hash that was used for its checkpoint. Newly trained checkpoints should be paired with their newly prepared data. The frozen released checkpoints support the data-free generation audits above. Recomputing their teacher-forced results requires the exact original prepared manifests and arrays.
+The evaluator requires the same prepared-manifest hash that was used for its checkpoint. Newly trained checkpoints should be paired with their newly prepared data. The packaged frozen checkpoints support the data-free generation audits above. Recomputing their teacher-forced results requires the exact original prepared manifests and arrays.
 
 To audit newly trained models:
 
@@ -116,7 +122,9 @@ Node.js is needed only for the JavaScript tests. The Python suite includes local
 - `experiments/reference/chart`: final chart training history, configuration, validation, test, preparation audit and generation results.
 - `experiments/reference/music`: final music training history, configuration, validation, test, conditioning ablation, preparation audit and generation results.
 - `experiments/package_provenance.json`: original and packaged hashes for normalized reference files and the profile.
-- `artifacts/*_training/deployed`: original selected checkpoints.
+- `artifacts/*_training/deployed`: packaged selected checkpoints.
 - `data`: Beatmap IDs, chart and recording metadata, fixed song partitions and training-only generator statistics.
 
-The original chart training run with superseded boundary handling is excluded. The release contains the final chart run selected at epoch 12 and the music run selected at epoch 20. No new training run is represented by the package preparation.
+The chart training run with superseded boundary handling is excluded. The package contains the final chart run selected at epoch 12 and the music run selected at epoch 20. No new training run is represented by the package preparation.
+
+The [generator seed replication guide](generator_seed_reproduction.md) covers the three-seed chart generator and role-conditioned music Transformer results. It includes saved-statistic replay and matched training commands.

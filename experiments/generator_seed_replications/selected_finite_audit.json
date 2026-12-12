@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "created_utc": "2026-12-11T21:01:12.748101+00:00",
+  "records": [
+    {
+      "model": "chart",
+      "seed": 20261211,
+      "checkpoint_sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "model_tensors": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer_tensors": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "model": "chart",
+      "seed": 114514,
+      "checkpoint_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+      "model_tensors": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer_tensors": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "model": "chart",
+      "seed": 1919810,
+      "checkpoint_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+      "model_tensors": {
+        "tensors": 56,
+        "elements": 563892
+      },
+      "optimizer_tensors": {
+        "tensors": 168,
+        "elements": 1127840
+      }
+    },
+    {
+      "model": "music",
+      "seed": 20261211,
+      "checkpoint_sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "model_tensors": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer_tensors": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "model": "music",
+      "seed": 114514,
+      "checkpoint_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+      "model_tensors": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer_tensors": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    },
+    {
+      "model": "music",
+      "seed": 1919810,
+      "checkpoint_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+      "model_tensors": {
+        "tensors": 79,
+        "elements": 647247
+      },
+      "optimizer_tensors": {
+        "tensors": 237,
+        "elements": 1294573
+      }
+    }
+  ]
+}

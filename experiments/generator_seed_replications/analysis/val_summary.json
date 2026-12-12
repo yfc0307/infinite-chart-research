@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "split": "val",
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "rows": {
+    "chart": {
+      "seeds": [
+        20261211,
+        114514,
+        1919810
+      ],
+      "replicate_count": 3,
+      "targets": {
+        "steps": 127568,
+        "note_onsets": 113318,
+        "songs": 78
+      },
+      "scope": {
+        "scope": "Teacher-forced chart-step prediction with measured source-bar controls",
+        "duration_conditioning": "Ground-truth current onset mask",
+        "limited_batches": null
+      },
+      "metrics": {
+        "loss": {
+          "mean": 1.1608281825083606,
+          "sample_sd": 0.006139636944290955,
+          "replicate_values": [
+            1.1572894346125397,
+            1.1572774916723543,
+            1.1679176212401876
+          ]
+        },
+        "mask_nll": {
+          "mean": 0.9744395003220504,
+          "sample_sd": 0.00486297826882646,
+          "replicate_values": [
+            0.9704272610980026,
+            0.9730434133045709,
+            0.9798478265635778
+          ]
+        },
+        "duration_nll": {
+          "mean": 0.3727773643726201,
+          "sample_sd": 0.003922410192154286,
+          "replicate_values": [
+            0.37372434702907414,
+            0.3684681567355666,
+            0.3761395893532195
+          ]
+        },
+        "song_macro_loss": {
+          "mean": 1.1791251360835717,
+          "sample_sd": 0.006372467077023634,
+          "replicate_values": [
+            1.1748911144659202,
+            1.1760303206909883,
+            1.1864539730938066
+          ]
+        },
+        "mask_accuracy": {
+          "mean": 0.6543412140975794,
+          "sample_sd": 0.0016971476553264715,
+          "replicate_values": [
+            0.6560344286968519,
+            0.6543490530540574,
+            0.6526401605418287
+          ]
+        },
+        "onset_precision": {
+          "mean": 0.6635534272297018,
+          "sample_sd": 0.0017546611332193594,
+          "replicate_values": [
+            0.665360229494418,
+            0.6618560268060386,
+            0.6634440253886487
+          ]
+        },
+        "onset_recall": {
+          "mean": 0.6402072045041388,
+          "sample_sd": 0.003298747216313185,
+          "replicate_values": [
+            0.6426957764874072,
+            0.6414603152191178,
+            0.6364655218058913
+          ]
+        },
+        "onset_f1": {
+          "mean": 0.6516683503958304,
+          "sample_sd": 0.0020836113689231862,
+          "replicate_values": [
+            0.6538316515244013,
+            0.6514985838740903,
+            0.6496748157889995
+          ]
+        },
+        "duration_accuracy_given_target_onset": {
+          "mean": 0.8648523035469504,
+          "sample_sd": 0.001242824777544397,
+          "replicate_values": [
+            0.8644610741453256,
+            0.866243668261,
+            0.8638521682345258
+          ]
+        }
+      },
+      "evaluation_seconds": {
+        "mean": 0.1645737332291901,
+        "sample_sd": 0.12464174636904839,
+        "replicate_values": [
+          0.10584099986590445,
+          0.3077312000095844,
+          0.08014899981208146
+        ]
+      },
+      "training_runs": [
+        {
+          "best_epoch": 12,
+          "epochs_completed": 12,
+          "global_step": 3156,
+          "elapsed_seconds": 44.953641900094226,
+          "parameter_count": 563892,
+          "precision": "bfloat16",
+          "seed": 20261211,
+          "checkpoint_sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+          "selected_updates": 3156,
+          "steps_per_epoch": 263,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f",
+          "summary_sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+        },
+        {
+          "best_epoch": 12,
+          "epochs_completed": 12,
+          "global_step": 3156,
+          "elapsed_seconds": 43.32328460016288,
+          "parameter_count": 563892,
+          "precision": "bfloat16",
+          "seed": 114514,
+          "checkpoint_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+          "selected_updates": 3156,
+          "steps_per_epoch": 263,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "ccfd44f66f20edab3c0a54ad4305259fcb3dc93e8dc5ba8a43a523287c0799d4",
+          "summary_sha256": "36fcc7bb6292535c9a8b06dcbb9c4916e1efc54fa6b1a59474a9ce1e478f594b"
+        },
+        {
+          "best_epoch": 12,
+          "epochs_completed": 12,
+          "global_step": 3156,
+          "elapsed_seconds": 42.196314400061965,
+          "parameter_count": 563892,
+          "precision": "bfloat16",
+          "seed": 1919810,
+          "checkpoint_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+          "selected_updates": 3156,
+          "steps_per_epoch": 263,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "e55541e18b108d62e75ce0c0a2eeac0c78c6ff3e1d6e924910aa2eace4def23a",
+          "summary_sha256": "983896c7cc781bc0d72fd35ca0cae8fdc2a6d4738ba09df65e143c960a316bb7"
+        }
+      ],
+      "training_statistics": {
+        "epochs_completed": {
+          "mean": 12,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            12,
+            12,
+            12
+          ]
+        },
+        "best_epoch": {
+          "mean": 12,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            12,
+            12,
+            12
+          ]
+        },
+        "global_step": {
+          "mean": 3156,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            3156,
+            3156,
+            3156
+          ]
+        },
+        "selected_updates": {
+          "mean": 3156,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            3156,
+            3156,
+            3156
+          ]
+        },
+        "elapsed_seconds": {
+          "mean": 43.491080300106354,
+          "sample_sd": 1.3863009353304863,
+          "replicate_values": [
+            44.953641900094226,
+            43.32328460016288,
+            42.196314400061965
+          ]
+        }
+      }
+    },
+    "music": {
+      "seeds": [
+        20261211,
+        114514,
+        1919810
+      ],
+      "replicate_count": 3,
+      "targets": {
+        "steps": 126320,
+        "songs": 77,
+        "anchor_labels": 103885,
+        "chart_onsets": 111972,
+        "anchor_label_coverage": 0.9277765870038939,
+        "background_labels": 213692,
+        "component_counts": {
+          "count": 126320,
+          "anchor_pitch": 103885,
+          "anchor_duration": 103885,
+          "anchor_family": 103885,
+          "background_pitch": 213692,
+          "background_duration": 213692,
+          "background_family": 213692
+        }
+      },
+      "scope": {
+        "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+        "chart_conditions": "observed source chart",
+        "history_conditioning": "Reference previous anchor and background music events",
+        "attribute_conditioning": "Reference background count and reference active anchor slots",
+        "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+        "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored.",
+        "limited_batches": null
+      },
+      "metrics": {
+        "loss": {
+          "mean": 4.373280566343257,
+          "sample_sd": 0.010579914749088697,
+          "replicate_values": [
+            4.36106393309493,
+            4.37938848940502,
+            4.37938927652982
+          ]
+        },
+        "components_nll.count": {
+          "mean": 0.8812092570682757,
+          "sample_sd": 0.001121368853240352,
+          "replicate_values": [
+            0.8816789381861914,
+            0.8799294199348628,
+            0.8820194130837729
+          ]
+        },
+        "components_nll.anchor_pitch": {
+          "mean": 1.018954808489656,
+          "sample_sd": 0.0025582184327667145,
+          "replicate_values": [
+            1.016077141340184,
+            1.019815926405626,
+            1.0209713577231585
+          ]
+        },
+        "components_nll.anchor_duration": {
+          "mean": 0.22711497631783845,
+          "sample_sd": 0.0018617668315040984,
+          "replicate_values": [
+            0.22911742570661067,
+            0.22679111642098987,
+            0.22543638682591477
+          ]
+        },
+        "components_nll.anchor_family": {
+          "mean": 0.11656941524667858,
+          "sample_sd": 0.0011234049563017142,
+          "replicate_values": [
+            0.11614662629782181,
+            0.11784287178350572,
+            0.11571874765870821
+          ]
+        },
+        "components_nll.background_pitch": {
+          "mean": 2.086161802456924,
+          "sample_sd": 0.008635327241646703,
+          "replicate_values": [
+            2.0762177596179607,
+            2.0917709153792314,
+            2.09049673237358
+          ]
+        },
+        "components_nll.background_duration": {
+          "mean": 0.5968706003534487,
+          "sample_sd": 0.0022199578045986866,
+          "replicate_values": [
+            0.595581125521779,
+            0.5955967044932076,
+            0.5994339710453597
+          ]
+        },
+        "components_nll.background_family": {
+          "mean": 0.34929400251003784,
+          "sample_sd": 0.0034661071621627905,
+          "replicate_values": [
+            0.3494551356424346,
+            0.3526767329199634,
+            0.3457501389677155
+          ]
+        },
+        "song_macro_loss": {
+          "mean": 4.416164521549494,
+          "sample_sd": 0.011707260959159084,
+          "replicate_values": [
+            4.403241401363492,
+            4.426061875969789,
+            4.4191902873152005
+          ]
+        },
+        "background_count_accuracy": {
+          "mean": 0.6889830061220181,
+          "sample_sd": 0.0008074860194255867,
+          "replicate_values": [
+            0.68863204559848,
+            0.6899065864471184,
+            0.688410386320456
+          ]
+        },
+        "background_count_mae": {
+          "mean": 0.650744141861938,
+          "sample_sd": 0.0023005426083812786,
+          "replicate_values": [
+            0.6522878404053198,
+            0.6481000633312223,
+            0.6518445218492717
+          ]
+        },
+        "background_presence.precision": {
+          "mean": 0.9064947494631841,
+          "sample_sd": 0.0016896694207186413,
+          "replicate_values": [
+            0.9069366298410613,
+            0.907919573245794,
+            0.904628045302697
+          ]
+        },
+        "background_presence.recall": {
+          "mean": 0.7858993929496965,
+          "sample_sd": 0.0021967025459767864,
+          "replicate_values": [
+            0.783946891973446,
+            0.7854733927366964,
+            0.7882778941389471
+          ]
+        },
+        "background_presence.f1": {
+          "mean": 0.8418976907071589,
+          "sample_sd": 0.0008097433863991564,
+          "replicate_values": [
+            0.8409688106934765,
+            0.8422695521422181,
+            0.8424547092857821
+          ]
+        },
+        "background_presence.true_positive": {
+          "mean": 44276.0,
+          "sample_sd": 123.75782803523985,
+          "replicate_values": [
+            44166.0,
+            44252.0,
+            44410.0
+          ]
+        },
+        "background_presence.false_positive": {
+          "mean": 4567.333333333333,
+          "sample_sd": 101.71201174558162,
+          "replicate_values": [
+            4532.0,
+            4488.0,
+            4682.0
+          ]
+        },
+        "background_presence.false_negative": {
+          "mean": 12062.0,
+          "sample_sd": 123.75782803523985,
+          "replicate_values": [
+            12172.0,
+            12086.0,
+            11928.0
+          ]
+        },
+        "background_pitch_onset.precision": {
+          "mean": 0.4977124733878628,
+          "sample_sd": 0.003705333194485364,
+          "replicate_values": [
+            0.4998925108931034,
+            0.49981072555205047,
+            0.49343418371843456
+          ]
+        },
+        "background_pitch_onset.recall": {
+          "mean": 0.44547292364711827,
+          "sample_sd": 0.0006436153434645867,
+          "replicate_values": [
+            0.44614679070812197,
+            0.4448645714392677,
+            0.4454074087939651
+          ]
+        },
+        "background_pitch_onset.f1": {
+          "mean": 0.47014168478043206,
+          "sample_sd": 0.0017296490438222568,
+          "replicate_values": [
+            0.4714929687519318,
+            0.4707397026927991,
+            0.4681923828965653
+          ]
+        },
+        "background_pitch_onset.true_positive": {
+          "mean": 95194.0,
+          "sample_sd": 137.53544997563355,
+          "replicate_values": [
+            95338.0,
+            95064.0,
+            95180.0
+          ]
+        },
+        "background_pitch_onset.false_positive": {
+          "mean": 96076.0,
+          "sample_sd": 1422.8805290677078,
+          "replicate_values": [
+            95379.0,
+            95136.0,
+            97713.0
+          ]
+        },
+        "background_pitch_onset.false_negative": {
+          "mean": 118498.0,
+          "sample_sd": 137.53544997563355,
+          "replicate_values": [
+            118354.0,
+            118628.0,
+            118512.0
+          ]
+        },
+        "predicted_background_notes": {
+          "mean": 191270.0,
+          "sample_sd": 1429.1322542018286,
+          "replicate_values": [
+            190717.0,
+            190200.0,
+            192893.0
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.anchor.pitch": {
+          "mean": 0.7248078805088961,
+          "sample_sd": 0.0014474082185527877,
+          "replicate_values": [
+            0.7263801318765943,
+            0.7245126822929201,
+            0.7235308273571738
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.anchor.duration": {
+          "mean": 0.9296337296048516,
+          "sample_sd": 0.0009168508177150739,
+          "replicate_values": [
+            0.9285941184964143,
+            0.9299802666409973,
+            0.930326803677143
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.anchor.family": {
+          "mean": 0.9569042691437647,
+          "sample_sd": 0.0005490212920671528,
+          "replicate_values": [
+            0.9574048226404197,
+            0.9563170813880734,
+            0.9569909034028011
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.background.pitch": {
+          "mean": 0.44403471663266136,
+          "sample_sd": 0.0031335173826440724,
+          "replicate_values": [
+            0.4475553600509144,
+            0.44299739812440336,
+            0.4415513917226663
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.background.duration": {
+          "mean": 0.8061852260886385,
+          "sample_sd": 0.0005269592973333356,
+          "replicate_values": [
+            0.806211744005391,
+            0.8066984257716714,
+            0.8056455084888531
+          ]
+        },
+        "attribute_accuracy_given_reference_presence.background.family": {
+          "mean": 0.87984107968478,
+          "sample_sd": 0.0011261008057125764,
+          "replicate_values": [
+            0.8785588604159257,
+            0.8802950040244838,
+            0.8806693746139304
+          ]
+        },
+        "duration_mae_steps_given_reference_presence.anchor": {
+          "mean": 0.1517543437454878,
+          "sample_sd": 0.0007454425526899609,
+          "replicate_values": [
+            0.1526110603070703,
+            0.15139818068056024,
+            0.15125379024883284
+          ]
+        },
+        "duration_mae_steps_given_reference_presence.background": {
+          "mean": 0.5555955924102602,
+          "sample_sd": 0.003388823990313839,
+          "replicate_values": [
+            0.5550465155457387,
+            0.5592254272504352,
+            0.5525148344346068
+          ]
+        }
+      },
+      "evaluation_seconds": {
+        "mean": 0.41714859994438785,
+        "sample_sd": 0.23534617099720206,
+        "replicate_values": [
+          0.6872218998614699,
+          0.3082487001083791,
+          0.25597519986331463
+        ]
+      },
+      "training_runs": [
+        {
+          "best_epoch": 20,
+          "epochs_completed": 20,
+          "global_step": 5100,
+          "elapsed_seconds": 301.5177313000895,
+          "parameter_count": 647247,
+          "precision": "bfloat16",
+          "seed": 20261211,
+          "checkpoint_sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+          "selected_updates": 5100,
+          "steps_per_epoch": 255,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211",
+          "summary_sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+        },
+        {
+          "best_epoch": 20,
+          "epochs_completed": 20,
+          "global_step": 5100,
+          "elapsed_seconds": 141.01319029997103,
+          "parameter_count": 647247,
+          "precision": "bfloat16",
+          "seed": 114514,
+          "checkpoint_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+          "selected_updates": 5100,
+          "steps_per_epoch": 255,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "62909a7036f1089f827fc056a199efb0c6580c1394b643fc1dcf005faf728be7",
+          "summary_sha256": "3a4a168a7cab77d0664cd0215916c7465c818fa561fc8720fc8f96054806cca0"
+        },
+        {
+          "best_epoch": 20,
+          "epochs_completed": 20,
+          "global_step": 5100,
+          "elapsed_seconds": 141.36607089987956,
+          "parameter_count": 647247,
+          "precision": "bfloat16",
+          "seed": 1919810,
+          "checkpoint_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+          "selected_updates": 5100,
+          "steps_per_epoch": 255,
+          "device": "NVIDIA GeForce RTX 5070 Ti",
+          "config_sha256": "9382516e3598bdeb9016cdac554a37bb680d7f4c7f337ddba7e5ace88ab9ec22",
+          "summary_sha256": "34bfb50109a227d5cbb00f3ec62f3ef96cd32a4291601c6408ac3bb80f0842ec"
+        }
+      ],
+      "training_statistics": {
+        "epochs_completed": {
+          "mean": 20,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            20,
+            20,
+            20
+          ]
+        },
+        "best_epoch": {
+          "mean": 20,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            20,
+            20,
+            20
+          ]
+        },
+        "global_step": {
+          "mean": 5100,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            5100,
+            5100,
+            5100
+          ]
+        },
+        "selected_updates": {
+          "mean": 5100,
+          "sample_sd": 0.0,
+          "replicate_values": [
+            5100,
+            5100,
+            5100
+          ]
+        },
+        "elapsed_seconds": {
+          "mean": 194.63233083331338,
+          "sample_sd": 92.56564025537111,
+          "replicate_values": [
+            301.5177313000895,
+            141.01319029997103,
+            141.36607089987956
+          ]
+        }
+      }
+    }
+  },
+  "input_reports": [
+    {
+      "path": "chart_seed20261211/val.json",
+      "sha256": "79b64798ca92496dc6ff4c360fb2fecdd2326d946d28ada9541dbee22cef79cc"
+    },
+    {
+      "path": "chart_seed114514/val.json",
+      "sha256": "be1461f5f851d6ebdbe33650dda89c9ef896673e9f52fb62c37948a5843704b4"
+    },
+    {
+      "path": "chart_seed1919810/val.json",
+      "sha256": "2b2f7c361cfec7f2b8e5e659dadf04940078ffda39da1de34eaa6b21deea9482"
+    },
+    {
+      "path": "music_seed20261211/val.json",
+      "sha256": "c8e3ec56bc492d8fd8f813a67bf22ab3a03d2c6a7d8dcc1fb2ef5bb466cfc15b"
+    },
+    {
+      "path": "music_seed114514/val.json",
+      "sha256": "920110785d6c3a5b615a3a9da0e22a8bf87f4e5229946412bee3d434bb0c1e5f"
+    },
+    {
+      "path": "music_seed1919810/val.json",
+      "sha256": "14ba2741aecafae0da7b0ad7a94ba4e3b949e485212034a7984fae83b347b202"
+    }
+  ],
+  "identities": {
+    "protocol_sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c",
+    "selection_sha256": "a1bc59e5572212d381477f553a9f03470ddf6a2671cb1e0bfbb47cc96a3c2085",
+    "analysis_protocol_sha256": "100cc511ab26d0eb44742204f770775188b8163af95ae1b05a11df6d2d5ded6f"
+  },
+  "aggregation": {
+    "unit": "selected training replicate",
+    "weight": "one third for every seed",
+    "mean": "arithmetic mean of each existing full-split metric",
+    "sample_sd": "sample standard deviation across three seeds with ddof=1",
+    "confidence_intervals": "not requested for this extension",
+    "checkpoint_selection": "minimum validation loss within each fixed training run",
+    "no_seed_selection": true
+  },
+  "prior_20261211_test_already_observed": true,
+  "created_utc": "2026-12-11T21:01:56.173592+00:00"
+}

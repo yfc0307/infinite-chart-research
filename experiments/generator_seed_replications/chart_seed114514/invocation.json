@@ -1,0 +1,8 @@
+{
+  "model": "chart",
+  "seed": 114514,
+  "created_utc": "2026-12-11T20:54:16.940238+00:00",
+  "protocol_sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c",
+  "training_function": "infinite_chart.train_chart.train",
+  "smoke": false
+}

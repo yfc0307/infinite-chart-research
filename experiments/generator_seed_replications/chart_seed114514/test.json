@@ -1,0 +1,32 @@
+{
+  "split": "test",
+  "epoch": 12,
+  "checkpoint": "experiments/generator_seed_replications/chart_seed114514/best.pt",
+  "checkpoint_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+  "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+  "metrics": {
+    "loss": 1.114507209935856,
+    "mask_nll": 0.9312334370127194,
+    "duration_nll": 0.3665475458462732,
+    "song_macro_loss": 1.1894773986887492,
+    "mask_accuracy": 0.6687848684959581,
+    "onset_precision": 0.6715643026806922,
+    "onset_recall": 0.6520654009307689,
+    "onset_f1": 0.6616712288693399,
+    "duration_accuracy_given_target_onset": 0.8707302005683456,
+    "steps": 140528,
+    "note_onsets": 121405,
+    "songs": 77,
+    "seconds": 0.34093840001150966,
+    "scope": "Teacher-forced chart-step prediction with measured source-bar controls",
+    "duration_conditioning": "Ground-truth current onset mask",
+    "limited_batches": null
+  },
+  "used_for_checkpoint_selection": false,
+  "updated_utc": "2026-12-11T21:02:49.625829+00:00",
+  "model": "chart",
+  "seed": 114514,
+  "selection_sha256": "a1bc59e5572212d381477f553a9f03470ddf6a2671cb1e0bfbb47cc96a3c2085",
+  "protocol_sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c",
+  "analysis_protocol_sha256": "100cc511ab26d0eb44742204f770775188b8163af95ae1b05a11df6d2d5ded6f"
+}

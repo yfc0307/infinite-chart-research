@@ -1,0 +1,71 @@
+{
+  "loss": 16.323834337516708,
+  "components_nll": {
+    "count": 3.0867961513913076,
+    "anchor_pitch": 4.918320288058911,
+    "anchor_duration": 2.7307089871011216,
+    "anchor_family": 2.8067217506136592,
+    "background_pitch": 4.908696497178181,
+    "background_duration": 2.882356308963368,
+    "background_family": 2.9469509562828744
+  },
+  "song_macro_loss": 16.298623252763846,
+  "background_count_accuracy": 0.0262982900569981,
+  "background_count_mae": 6.705968967701077,
+  "background_presence": {
+    "precision": 0.44599430018999364,
+    "recall": 1.0,
+    "f1": 0.6168686835506795,
+    "true_positive": 56338,
+    "false_positive": 69982,
+    "false_negative": 0
+  },
+  "background_pitch_onset": {
+    "precision": 0.00954550081941198,
+    "recall": 0.044756003968328247,
+    "f1": 0.015735050961229978,
+    "true_positive": 9564,
+    "false_positive": 992374,
+    "false_negative": 204128
+  },
+  "steps": 126320,
+  "songs": 77,
+  "anchor_labels": 103885,
+  "chart_onsets": 111972,
+  "anchor_label_coverage": 0.9277765870038939,
+  "background_labels": 213692,
+  "predicted_background_notes": 1001938,
+  "attribute_accuracy_given_reference_presence": {
+    "anchor": {
+      "pitch": 0.005987389902295808,
+      "duration": 0.025085431005438707,
+      "family": 0.09258314482360303
+    },
+    "background": {
+      "pitch": 0.009457537015892031,
+      "duration": 0.016186848361192746,
+      "family": 0.029823297081781254
+    }
+  },
+  "duration_mae_steps_given_reference_presence": {
+    "anchor": 6.404437599268422,
+    "background": 10.147066806431686
+  },
+  "component_counts": {
+    "count": 126320,
+    "anchor_pitch": 103885,
+    "anchor_duration": 103885,
+    "anchor_family": 103885,
+    "background_pitch": 213692,
+    "background_duration": 213692,
+    "background_family": 213692
+  },
+  "seconds": 0.2795871999114752,
+  "limited_batches": null,
+  "chart_conditions": "observed source chart",
+  "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+  "history_conditioning": "Reference previous anchor and background music events",
+  "attribute_conditioning": "Reference background count and reference active anchor slots",
+  "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+  "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+}

@@ -1,0 +1,18 @@
+{
+  "loss": 4.026391290177608,
+  "mask_nll": 2.9165348946248275,
+  "duration_nll": 2.2197127911055614,
+  "song_macro_loss": 4.019665644027525,
+  "mask_accuracy": 0.06656057945566286,
+  "onset_precision": 0.20787084794718383,
+  "onset_recall": 0.5334810003706384,
+  "onset_f1": 0.2991700854658558,
+  "duration_accuracy_given_target_onset": 0.06528530330574137,
+  "steps": 127568,
+  "note_onsets": 113318,
+  "songs": 78,
+  "seconds": 0.08026459999382496,
+  "scope": "Teacher-forced chart-step prediction with measured source-bar controls",
+  "duration_conditioning": "Ground-truth current onset mask",
+  "limited_batches": null
+}

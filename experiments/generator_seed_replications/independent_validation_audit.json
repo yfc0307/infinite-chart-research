@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "validation_exit_code": 0,
+  "records": [
+    {
+      "model": "chart",
+      "seed": 114514,
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "model": "chart",
+      "seed": 1919810,
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "model": "music",
+      "seed": 114514,
+      "equal_except_runtime": true,
+      "differences": []
+    },
+    {
+      "model": "music",
+      "seed": 1919810,
+      "equal_except_runtime": true,
+      "differences": []
+    }
+  ]
+}

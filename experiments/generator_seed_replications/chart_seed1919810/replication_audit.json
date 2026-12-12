@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "model": "chart",
+  "seed": 1919810,
+  "smoke": false,
+  "unchanged_training_arguments": [
+    "command",
+    "data",
+    "resume",
+    "epochs",
+    "batch_size",
+    "lr",
+    "weight_decay",
+    "patience",
+    "context",
+    "d_model",
+    "layers",
+    "heads",
+    "feedforward",
+    "dropout",
+    "device",
+    "threads",
+    "float32",
+    "smoke_steps"
+  ],
+  "reference_settings_verified": true,
+  "test_evaluated": false,
+  "protocol_sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c",
+  "created_utc": "2026-12-11T20:55:46.019182+00:00"
+}

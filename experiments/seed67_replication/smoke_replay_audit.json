@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "lstm_metrics_equal_except_runtime": true,
+  "combined_smoke_outer_exit_code": 1,
+  "combined_smoke_completion_message_seen": true,
+  "all_five_smoke_training_and_finite_audits_passed": true
+}

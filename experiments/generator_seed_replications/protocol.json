@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-11T20:53:14.543296+00:00",
+  "seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "new_training_seeds": [
+    114514,
+    1919810
+  ],
+  "equal_seed_weight": true,
+  "references": {
+    "chart": {
+      "config": {
+        "path": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+        "sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f"
+      },
+      "settings": {
+        "command": "train",
+        "data": "prepared/chart_data",
+        "output": "experiments/generator_seed_replications/reference/chart_seed20261211",
+        "resume": null,
+        "seed": 20261211,
+        "epochs": 12,
+        "batch_size": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "patience": 4,
+        "context": 128,
+        "d_model": 128,
+        "layers": 3,
+        "heads": 4,
+        "feedforward": 384,
+        "dropout": 0.1,
+        "device": "auto",
+        "threads": 4,
+        "float32": false,
+        "smoke": false,
+        "smoke_steps": 10,
+        "model_config": {
+          "d_model": 128,
+          "n_layers": 3,
+          "n_heads": 4,
+          "feedforward": 384,
+          "dropout": 0.1,
+          "context_steps": 128
+        },
+        "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+        "train_windows": 16797,
+        "val_windows": 1063,
+        "parameter_count": 563892,
+        "torch_version": "2.11.0+cu128",
+        "precision": "bfloat16",
+        "device_name": "NVIDIA GeForce RTX 5070 Ti",
+        "effective_epochs": 12,
+        "steps_per_epoch": 263,
+        "control_names": [
+          "notes_per_grid_step",
+          "chord_onset_fraction",
+          "hold_start_fraction"
+        ],
+        "started_utc": "2026-12-11T05:17:54.410145+00:00"
+      },
+      "dataset": {
+        "path": "prepared/chart_data/dataset.json",
+        "sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4"
+      },
+      "checkpoint": {
+        "path": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+        "sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb"
+      },
+      "summary": {
+        "path": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+        "sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd"
+      }
+    },
+    "music": {
+      "config": {
+        "path": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+        "sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211"
+      },
+      "settings": {
+        "command": "train",
+        "data": "prepared/music_data",
+        "output": "experiments/generator_seed_replications/reference/music_seed20261211",
+        "resume": null,
+        "seed": 20261211,
+        "epochs": 20,
+        "batch_size": 64,
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "patience": 4,
+        "context": 128,
+        "d_model": 128,
+        "layers": 3,
+        "heads": 4,
+        "feedforward": 384,
+        "dropout": 0.1,
+        "device": "auto",
+        "threads": 4,
+        "float32": false,
+        "smoke": false,
+        "smoke_steps": 10,
+        "model_config": {
+          "d_model": 128,
+          "n_layers": 3,
+          "n_heads": 4,
+          "feedforward": 384,
+          "dropout": 0.1,
+          "context_steps": 128
+        },
+        "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+        "train_windows": 16288,
+        "val_windows": 1053,
+        "parameter_count": 647247,
+        "torch_version": "2.11.0+cu128",
+        "precision": "bfloat16",
+        "device_name": "NVIDIA GeForce RTX 5070 Ti",
+        "effective_epochs": 20,
+        "steps_per_epoch": 255,
+        "loss_weights": {
+          "count": 1.0,
+          "anchor_pitch": 1.0,
+          "anchor_duration": 0.3,
+          "anchor_family": 0.3,
+          "background_pitch": 1.0,
+          "background_duration": 0.3,
+          "background_family": 0.3
+        },
+        "started_utc": "2026-12-11T05:53:51.693871+00:00"
+      },
+      "dataset": {
+        "path": "prepared/music_data/dataset.json",
+        "sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e"
+      },
+      "checkpoint": {
+        "path": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+        "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+      },
+      "summary": {
+        "path": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+        "sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745"
+      }
+    }
+  },
+  "source_files": {
+    "src/infinite_chart/__init__.py": {
+      "path": "src/infinite_chart/__init__.py",
+      "sha256": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf"
+    },
+    "src/infinite_chart/chart_model.py": {
+      "path": "src/infinite_chart/chart_model.py",
+      "sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+    },
+    "src/infinite_chart/music_model.py": {
+      "path": "src/infinite_chart/music_model.py",
+      "sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f"
+    },
+    "src/infinite_chart/music_schema.py": {
+      "path": "src/infinite_chart/music_schema.py",
+      "sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3"
+    },
+    "src/infinite_chart/train_chart.py": {
+      "path": "src/infinite_chart/train_chart.py",
+      "sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+    },
+    "src/infinite_chart/train_music.py": {
+      "path": "src/infinite_chart/train_music.py",
+      "sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+    },
+    "src/infinite_chart/generator_seed_replication.py": {
+      "path": "src/infinite_chart/generator_seed_replication.py",
+      "sha256": "768e5fad80091a151142e25d10241298bd52bb31173ae35089ace0b8f00303cc"
+    },
+    "tests/test_generator_seed_replication.py": {
+      "path": "tests/test_generator_seed_replication.py",
+      "sha256": "c2f00184c9aeaaa3adb756f5db24ac06ef153d8b9fa7e329c9f01e88def2ec5b"
+    }
+  },
+  "training_implementation": "Unmodified train_chart.train and train_music.train",
+  "changed_training_arguments": [
+    "seed",
+    "output"
+  ],
+  "smoke_scope": "Separate ten-update pipeline checks, never selected as full runs",
+  "selection": "Minimum validation loss, improvement 0.00001, patience four epochs",
+  "test_policy": "All six selected checkpoints and analysis frozen before new test evaluation",
+  "prior_test_observed": true,
+  "prior_test_disclosure": "Seed 20261211 test results were observed before this replication was specified",
+  "music_input_condition": "Observed chart masks, durations and transcription-derived roles",
+  "data_access": "Freeze reads manifests and reference metadata only. Trainers load train and validation arrays only.",
+  "environment": {
+    "python": "3.10.20",
+    "torch": "2.11.0+cu128",
+    "numpy": "1.26.4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-11T20:01:42.186743+00:00",
+  "test_evaluation_complete": true,
+  "selected_checkpoints_unchanged": true,
+  "checks": [
+    {
+      "seed": 20261211,
+      "songs": 74,
+      "loss": 5.620188640477523,
+      "background_f1": 0.4562769966541365,
+      "anchor_pitch_accuracy": 0.4800625204463669
+    },
+    {
+      "seed": 114514,
+      "songs": 74,
+      "loss": 5.604193573515157,
+      "background_f1": 0.45669384323246826,
+      "anchor_pitch_accuracy": 0.47626403983861
+    },
+    {
+      "seed": 1919810,
+      "songs": 74,
+      "loss": 5.627223156402707,
+      "background_f1": 0.45251976107872244,
+      "anchor_pitch_accuracy": 0.4720748064410599
+    }
+  ],
+  "cleanup": "Explicit garbage collection, CUDA synchronization and cache release after all evaluation work",
+  "tuning_after_test": false
+}

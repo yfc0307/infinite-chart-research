@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-11T21:13:29.694549+00:00",
+  "provenance_tracked_files_verified": 90,
+  "selected_checkpoints": 6,
+  "new_selected_checkpoints": 4,
+  "reused_selected_checkpoints": 2,
+  "prediction_reports": 12,
+  "prior_comparison_records_preserved": true,
+  "prior_files_verified": 187,
+  "training_seeds": [
+    20261211,
+    114514,
+    1919810
+  ],
+  "split_seed": 20261202,
+  "aggregation": "Equal-weight arithmetic mean and sample standard deviation across three training seeds",
+  "focused_public_tests": {
+    "trainer": 16,
+    "analysis": 17,
+    "replay": 13,
+    "total_passed": 46,
+    "failed": 0
+  },
+  "independent_numeric_audits": {
+    "val": {
+      "passed": true,
+      "checks": 396,
+      "maximum_numeric_error": 2.220446049250313e-16
+    },
+    "test": {
+      "passed": true,
+      "checks": 390,
+      "maximum_numeric_error": 1.1102230246251565e-16
+    }
+  },
+  "saved_statistics_replay": {
+    "validation_rows_exact_match": true,
+    "test_rows_exact_match": true,
+    "new_predictions_during_packaging": false
+  },
+  "execution_audit": {
+    "created_utc": "2026-12-11T21:01:12.749101+00:00",
+    "chart_smoke_exit_code": 0,
+    "music_smoke_exit_code": 0,
+    "full_training_suite_exit_code": 0,
+    "explicit_cleanup": "gc.collect, CUDA synchronize and empty_cache if initialized, gc.collect",
+    "new_test_evaluated": true,
+    "unit_tests_passed": 16,
+    "independent_validation_exit_code": 0,
+    "test_evaluation_exit_code": 0,
+    "test_authorization": "Root authorization after frozen selections and independent validation audit",
+    "post_test_tuning": false
+  },
+  "documentation_sha256": {
+    "README.md": "079b2d23eb7806c635e51ce4efb4a633a2de648d17eae26d32462060df70bdea",
+    "docs/arrangement_policy.md": "7f153ae6df786a85ac9a0b78a43dfc479c73413f31779d6385fdb674183c46d4",
+    "docs/baseline_comparison_plan.md": "5f46c2f94662a55e65a18e52504a92f31966e3cb8c8434b149e2b8dbbba0ae71",
+    "docs/comparison_results.md": "51e3d6e0ead7136069a613215ead385f718cc85b0c3aedb7463641440592660b",
+    "docs/data_collection.md": "93b59f603c11aed5d99e5648040e14529b4f7477057fa08f23430cd22663df4c",
+    "docs/generator_replication_results.md": "35206220bbdc439f04b4d8e50f8780efba5fdd2c6c24e0a3be52af4dc8a55a4b",
+    "docs/generator_seed_reproduction.md": "fa2f900d4438f2bb4ab0a1ecb2dcc7b146041ea4f56a2a13235ae11cb2b5e53f",
+    "docs/lstm_reproduction.md": "7dce788b11de4b2bc4ec8265f7c86bc267b7e892ebd0ae47dfab5a1b2cf50a7f",
+    "docs/music_comparison_reproduction.md": "045bbb743c44f1640ef85767890c7c7730e32d4e2cbb5b5530ef4dc999661ee1",
+    "docs/music_styles.md": "137efbe708fe854904eff45bcf77ea38fe179fb7329018e09847e2795c9df3ed",
+    "docs/reproduction.md": "97919db1741165f56bc7d335090e34abe17e4b2b7319b9b662c8f9d0942d334a",
+    "docs/research.md": "4e84de450dabe410b170f281abb2d3276e7e20a37b2bb2f6f602d5fca5b17b67",
+    "docs/source_preparation.md": "d046512992a91b61856588ad44e404aa729a2b847f990a332f72d2e072f8e27d",
+    "docs/verification.md": "df16e6025561e3493bbc4a5219bf56ca4622ee3d16f1aa2b34a749d95af11c49"
+  },
+  "local_markdown_links_checked": 58,
+  "pdfs": {
+    "docs/paper_anonymous.pdf": {
+      "sha256": "676f9aeed70c97617c461a1a81058c0701b6f936176737a2b6acf9a02a611525",
+      "bytes": 149550,
+      "pages": 6,
+      "rendered_layout_review_passed": true
+    },
+    "docs/paper.pdf": {
+      "sha256": "c23d1f1886a13ff7e8a0bb9db0ca8f8e171dc5acb724e56936c267b470c769e1",
+      "bytes": 142998,
+      "pages": 6,
+      "rendered_layout_review_passed": true
+    }
+  },
+  "single_seed_training_limitation_removed": true,
+  "generation_audit_scope_preserved": true,
+  "repository_head_observations": {
+    "infinite-chart-demo": "bfce2d6",
+    "infinite-chart-research": "199e79e"
+  },
+  "git_write_commands_issued_by_this_task": false,
+  "full_project_tests_rerun_during_packaging": false,
+  "raw_media_packaged": false
+}

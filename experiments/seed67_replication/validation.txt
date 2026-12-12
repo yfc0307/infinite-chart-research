@@ -1,0 +1,108 @@
+{
+  "split": "val",
+  "epoch": 12,
+  "checkpoint": "PROJECT\\artifacts\\seed67_replication_20261211\\chart_seed67\\best.pt",
+  "checkpoint_sha256": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+  "dataset_sha256": "5de3bf0a5acaca281438e92e6e8a6f84d35ddadf70aa791f849782f739f494b4",
+  "metrics": {
+    "loss": 1.173141627295168,
+    "mask_nll": 0.9850639095423617,
+    "duration_nll": 0.37615543550561253,
+    "song_macro_loss": 1.191004230733295,
+    "mask_accuracy": 0.6526793553242193,
+    "onset_precision": 0.6643929058663028,
+    "onset_recall": 0.6403484000776576,
+    "onset_f1": 0.6521491001415508,
+    "duration_accuracy_given_target_onset": 0.863499179300729,
+    "steps": 127568,
+    "note_onsets": 113318,
+    "songs": 78,
+    "seconds": 0.3113427001517266,
+    "scope": "Teacher-forced chart-step prediction with measured source-bar controls",
+    "duration_conditioning": "Ground-truth current onset mask",
+    "limited_batches": null
+  },
+  "used_for_checkpoint_selection": true,
+  "updated_utc": "2026-12-11T21:41:32.662355+00:00"
+}
+{
+  "split": "val",
+  "epoch": 20,
+  "checkpoint": "PROJECT\\artifacts\\seed67_replication_20261211\\music_seed67\\best.pt",
+  "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "metrics": {
+    "loss": 4.385092344393137,
+    "components_nll": {
+      "count": 0.8855260190667799,
+      "anchor_pitch": 1.0195874915302228,
+      "anchor_duration": 0.22493730096963438,
+      "anchor_family": 0.11611425147603024,
+      "background_pitch": 2.0923902971698167,
+      "background_duration": 0.601187118308345,
+      "background_family": 0.349723118000385
+    },
+    "song_macro_loss": 4.429582781250874,
+    "background_count_accuracy": 0.6884262191260291,
+    "background_count_mae": 0.664914502849905,
+    "background_presence": {
+      "precision": 0.9057284154131465,
+      "recall": 0.78020164010082,
+      "f1": 0.8382919479726894,
+      "true_positive": 43955,
+      "false_positive": 4575,
+      "false_negative": 12383
+    },
+    "background_pitch_onset": {
+      "precision": 0.4966525647805394,
+      "recall": 0.43949703311307864,
+      "f1": 0.4663300164849351,
+      "true_positive": 93917,
+      "false_positive": 95183,
+      "false_negative": 119775
+    },
+    "steps": 126320,
+    "songs": 77,
+    "anchor_labels": 103885,
+    "chart_onsets": 111972,
+    "anchor_label_coverage": 0.9277765870038939,
+    "background_labels": 213692,
+    "predicted_background_notes": 189100,
+    "attribute_accuracy_given_reference_presence": {
+      "anchor": {
+        "pitch": 0.7235019492708283,
+        "duration": 0.9311161380372527,
+        "family": 0.957279684266256
+      },
+      "background": {
+        "pitch": 0.4436759448177751,
+        "duration": 0.8065486775358928,
+        "family": 0.878975347696685
+      }
+    },
+    "duration_mae_steps_given_reference_presence": {
+      "anchor": 0.14877027482312172,
+      "background": 0.5564691237856354
+    },
+    "component_counts": {
+      "count": 126320,
+      "anchor_pitch": 103885,
+      "anchor_duration": 103885,
+      "anchor_family": 103885,
+      "background_pitch": 213692,
+      "background_duration": 213692,
+      "background_family": 213692
+    },
+    "seconds": 0.3385475999675691,
+    "limited_batches": null,
+    "chart_conditions": "observed source chart",
+    "scope": "Teacher-forced prediction of estimated symbolic transcription targets",
+    "history_conditioning": "Reference previous anchor and background music events",
+    "attribute_conditioning": "Reference background count and reference active anchor slots",
+    "pitch_onset_scope": "Background pitch multiplicities per grid step, using predicted count. Instrument identity is ignored.",
+    "anchor_scope": "Matched transcription labels only. Unmatched chart anchors are not scored."
+  },
+  "used_for_checkpoint_selection": false,
+  "updated_utc": "2026-12-11T21:41:33.605480+00:00"
+}
+All five independent validation reports saved.

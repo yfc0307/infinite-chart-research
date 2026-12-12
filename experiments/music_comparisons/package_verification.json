@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "original_reference_files_verified": 20,
+  "comparison_files_verified": 99,
+  "selected_predictors_verified": 11,
+  "saved_prediction_replay": {
+    "val": {
+      "songs": 77,
+      "metrics_and_intervals_match": true,
+      "new_predictions": false
+    },
+    "test": {
+      "songs": 74,
+      "metrics_and_intervals_match": true,
+      "new_predictions": false
+    }
+  },
+  "fresh_empirical_wrapper": {
+    "validation_references": 3,
+    "songs_each": 77,
+    "four_primary_metrics_match_recorded_references": true,
+    "test_without_explicit_flag_rejected": true
+  },
+  "python_suite": {
+    "passed": 239,
+    "skipped": 1,
+    "new_comparison_tests": 45,
+    "test_summary": "test_summary.json"
+  },
+  "frontend_changed": false,
+  "full_test_suite_rerun_during_packaging": false,
+  "pdfs": {
+    "docs/paper.pdf": {
+      "sha256": "7b137172240af09fe889c50cb9b1e54fe89b25d877a00be2947efd365a11d2bc",
+      "bytes": 143461
+    },
+    "docs/paper_anonymous.pdf": {
+      "sha256": "f9832d735b7f7d94262b0588bfe949230945cc10cb6159cab111a851bb7dfa18",
+      "bytes": 150171
+    }
+  },
+  "documentation_sha256": {
+    "README.md": "0e73b14a3db8b3b24ed4ce0017b8ee3d4eee4edf757b275e1eae568e0af1858d",
+    "docs/data_collection.md": "93b59f603c11aed5d99e5648040e14529b4f7477057fa08f23430cd22663df4c",
+    "docs/baseline_comparison_plan.md": "8a46784d22a7bf1c5b8ff4b61699406597c721434328ce3b181d1c5199e41622",
+    "docs/comparison_results.md": "a8f7c8eed80411f7db9b6d2ddf505cb67a00c36bef0c792282ffae6fad0cd443",
+    "docs/music_comparison_reproduction.md": "ddab6b533e8f1487f985bb6b078263dadb2e8e11918479842693c0d626e6b75b",
+    "docs/source_preparation.md": "720c5a45f31381e7a652acff05b1b64b1431b290899067be7c914fd7ae1a7338",
+    "docs/reproduction.md": "52c2bb781ce181c19b54b1be35aa3b5ea7933eb915dae337b7be4ac2808ddf3c",
+    "docs/research.md": "0bda5c567d3051923d49e1f74e61021826e2031e30909d9851b99bf9592c79a0"
+  },
+  "repository_head_observations": {
+    "previous": {
+      "infinite-chart-demo": "51d2e14",
+      "infinite-chart-research": "63c94c7"
+    },
+    "current": {
+      "infinite-chart-demo": "bfce2d6",
+      "infinite-chart-research": "199e79e"
+    },
+    "note": "Heads changed outside this task during the work. Current commits were preserved without reset or revert."
+  },
+  "git_write_commands_issued_by_this_task": false,
+  "raw_media_packaged": false
+}

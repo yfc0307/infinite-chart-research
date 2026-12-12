@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "checked_at_utc": "2026-12-11T19:10:57.598838+00:00",
+  "scope": "Independent read-only timestamp, checkpoint, target-count, aggregate and song-bootstrap audit. No production analysis function was imported or called. No retraining or selection changes.",
+  "checks": {
+    "eleven_selected_predictors": true,
+    "analysis_plan_precedes_selection": true,
+    "analysis_selection_hash_matches": true,
+    "analysis_protocol_hash_matches": true,
+    "fixed_loss_weights": true,
+    "freeze_precedes_chart_structure_seed20261211/val.json": true,
+    "report_identity_chart_structure_seed20261211/val.json": true,
+    "complete_song_count_chart_structure_seed20261211/val.json": true,
+    "freeze_precedes_chart_structure_seed20261211/test.json": true,
+    "report_identity_chart_structure_seed20261211/test.json": true,
+    "complete_song_count_chart_structure_seed20261211/test.json": true,
+    "freeze_precedes_music_history_seed20261211/val.json": true,
+    "report_identity_music_history_seed20261211/val.json": true,
+    "complete_song_count_music_history_seed20261211/val.json": true,
+    "freeze_precedes_music_history_seed20261211/test.json": true,
+    "report_identity_music_history_seed20261211/test.json": true,
+    "complete_song_count_music_history_seed20261211/test.json": true,
+    "freeze_precedes_chart_structure_seed114514/val.json": true,
+    "report_identity_chart_structure_seed114514/val.json": true,
+    "complete_song_count_chart_structure_seed114514/val.json": true,
+    "freeze_precedes_chart_structure_seed114514/test.json": true,
+    "report_identity_chart_structure_seed114514/test.json": true,
+    "complete_song_count_chart_structure_seed114514/test.json": true,
+    "freeze_precedes_music_history_seed114514/val.json": true,
+    "report_identity_music_history_seed114514/val.json": true,
+    "complete_song_count_music_history_seed114514/val.json": true,
+    "freeze_precedes_music_history_seed114514/test.json": true,
+    "report_identity_music_history_seed114514/test.json": true,
+    "complete_song_count_music_history_seed114514/test.json": true,
+    "freeze_precedes_chart_structure_seed1919810/val.json": true,
+    "report_identity_chart_structure_seed1919810/val.json": true,
+    "complete_song_count_chart_structure_seed1919810/val.json": true,
+    "freeze_precedes_chart_structure_seed1919810/test.json": true,
+    "report_identity_chart_structure_seed1919810/test.json": true,
+    "complete_song_count_chart_structure_seed1919810/test.json": true,
+    "freeze_precedes_music_history_seed1919810/val.json": true,
+    "report_identity_music_history_seed1919810/val.json": true,
+    "complete_song_count_music_history_seed1919810/val.json": true,
+    "freeze_precedes_music_history_seed1919810/test.json": true,
+    "report_identity_music_history_seed1919810/test.json": true,
+    "complete_song_count_music_history_seed1919810/test.json": true,
+    "freeze_precedes_empirical_verified/unconditional_val.json": true,
+    "report_identity_empirical_verified/unconditional_val.json": true,
+    "complete_song_count_empirical_verified/unconditional_val.json": true,
+    "freeze_precedes_empirical_verified/unconditional_test.json": true,
+    "report_identity_empirical_verified/unconditional_test.json": true,
+    "complete_song_count_empirical_verified/unconditional_test.json": true,
+    "freeze_precedes_empirical_verified/chart_structure_val.json": true,
+    "report_identity_empirical_verified/chart_structure_val.json": true,
+    "complete_song_count_empirical_verified/chart_structure_val.json": true,
+    "freeze_precedes_empirical_verified/chart_structure_test.json": true,
+    "report_identity_empirical_verified/chart_structure_test.json": true,
+    "complete_song_count_empirical_verified/chart_structure_test.json": true,
+    "freeze_precedes_empirical_verified/historical_roles_val.json": true,
+    "report_identity_empirical_verified/historical_roles_val.json": true,
+    "complete_song_count_empirical_verified/historical_roles_val.json": true,
+    "freeze_precedes_empirical_verified/historical_roles_test.json": true,
+    "report_identity_empirical_verified/historical_roles_test.json": true,
+    "complete_song_count_empirical_verified/historical_roles_test.json": true,
+    "freeze_precedes_empirical_verified/chart_structure_calibrated_val.json": true,
+    "report_identity_empirical_verified/chart_structure_calibrated_val.json": true,
+    "complete_song_count_empirical_verified/chart_structure_calibrated_val.json": true,
+    "freeze_precedes_empirical_verified/chart_structure_calibrated_test.json": true,
+    "report_identity_empirical_verified/chart_structure_calibrated_test.json": true,
+    "complete_song_count_empirical_verified/chart_structure_calibrated_test.json": true,
+    "freeze_precedes_historical_roles_val.json": true,
+    "report_identity_historical_roles_val.json": true,
+    "complete_song_count_historical_roles_val.json": true,
+    "freeze_precedes_historical_roles_test.json": true,
+    "report_identity_historical_roles_test.json": true,
+    "complete_song_count_historical_roles_test.json": true,
+    "all_checkpoint_hashes_match": true,
+    "source_unchanged_evaluate_music_comparisons.py": true,
+    "source_unchanged_conditioning_comparison.py": true,
+    "source_unchanged_empirical_music.py": true,
+    "source_unchanged_calibrate_empirical_music.py": true,
+    "source_unchanged_music_comparison_analysis.py": true,
+    "source_unchanged_music_model.py": true,
+    "source_unchanged_music_schema.py": true,
+    "source_unchanged_chart_model.py": true,
+    "source_unchanged_train_music.py": true,
+    "source_unchanged_train_chart.py": true,
+    "same_song_set_neural_chart_structure_seed20261211_val": true,
+    "same_target_counts_neural_chart_structure_seed20261211_val": true,
+    "pitch_reference_count_neural_chart_structure_seed20261211_val": true,
+    "same_song_set_neural_music_history_seed20261211_val": true,
+    "same_target_counts_neural_music_history_seed20261211_val": true,
+    "pitch_reference_count_neural_music_history_seed20261211_val": true,
+    "same_song_set_neural_chart_structure_seed114514_val": true,
+    "same_target_counts_neural_chart_structure_seed114514_val": true,
+    "pitch_reference_count_neural_chart_structure_seed114514_val": true,
+    "same_song_set_neural_music_history_seed114514_val": true,
+    "same_target_counts_neural_music_history_seed114514_val": true,
+    "pitch_reference_count_neural_music_history_seed114514_val": true,
+    "same_song_set_neural_chart_structure_seed1919810_val": true,
+    "same_target_counts_neural_chart_structure_seed1919810_val": true,
+    "pitch_reference_count_neural_chart_structure_seed1919810_val": true,
+    "same_song_set_neural_music_history_seed1919810_val": true,
+    "same_target_counts_neural_music_history_seed1919810_val": true,
+    "pitch_reference_count_neural_music_history_seed1919810_val": true,
+    "same_song_set_empirical_unconditional_val": true,
+    "same_target_counts_empirical_unconditional_val": true,
+    "pitch_reference_count_empirical_unconditional_val": true,
+    "same_song_set_empirical_chart_structure_val": true,
+    "same_target_counts_empirical_chart_structure_val": true,
+    "pitch_reference_count_empirical_chart_structure_val": true,
+    "same_song_set_empirical_historical_roles_val": true,
+    "same_target_counts_empirical_historical_roles_val": true,
+    "pitch_reference_count_empirical_historical_roles_val": true,
+    "same_song_set_calibrated_empirical_chart_structure_calibrated_val": true,
+    "same_target_counts_calibrated_empirical_chart_structure_calibrated_val": true,
+    "pitch_reference_count_calibrated_empirical_chart_structure_calibrated_val": true,
+    "same_song_set_historical_historical_roles_val": true,
+    "same_target_counts_historical_historical_roles_val": true,
+    "pitch_reference_count_historical_historical_roles_val": true,
+    "same_song_set_neural_chart_structure_seed20261211_test": true,
+    "same_target_counts_neural_chart_structure_seed20261211_test": true,
+    "pitch_reference_count_neural_chart_structure_seed20261211_test": true,
+    "same_song_set_neural_music_history_seed20261211_test": true,
+    "same_target_counts_neural_music_history_seed20261211_test": true,
+    "pitch_reference_count_neural_music_history_seed20261211_test": true,
+    "same_song_set_neural_chart_structure_seed114514_test": true,
+    "same_target_counts_neural_chart_structure_seed114514_test": true,
+    "pitch_reference_count_neural_chart_structure_seed114514_test": true,
+    "same_song_set_neural_music_history_seed114514_test": true,
+    "same_target_counts_neural_music_history_seed114514_test": true,
+    "pitch_reference_count_neural_music_history_seed114514_test": true,
+    "same_song_set_neural_chart_structure_seed1919810_test": true,
+    "same_target_counts_neural_chart_structure_seed1919810_test": true,
+    "pitch_reference_count_neural_chart_structure_seed1919810_test": true,
+    "same_song_set_neural_music_history_seed1919810_test": true,
+    "same_target_counts_neural_music_history_seed1919810_test": true,
+    "pitch_reference_count_neural_music_history_seed1919810_test": true,
+    "same_song_set_empirical_unconditional_test": true,
+    "same_target_counts_empirical_unconditional_test": true,
+    "pitch_reference_count_empirical_unconditional_test": true,
+    "same_song_set_empirical_chart_structure_test": true,
+    "same_target_counts_empirical_chart_structure_test": true,
+    "pitch_reference_count_empirical_chart_structure_test": true,
+    "same_song_set_empirical_historical_roles_test": true,
+    "same_target_counts_empirical_historical_roles_test": true,
+    "pitch_reference_count_empirical_historical_roles_test": true,
+    "same_song_set_calibrated_empirical_chart_structure_calibrated_test": true,
+    "same_target_counts_calibrated_empirical_chart_structure_calibrated_test": true,
+    "pitch_reference_count_calibrated_empirical_chart_structure_calibrated_test": true,
+    "same_song_set_historical_historical_roles_test": true,
+    "same_target_counts_historical_historical_roles_test": true,
+    "pitch_reference_count_historical_historical_roles_test": true,
+    "analysis_input_hash_empirical_verified/unconditional_test.json": true,
+    "analysis_input_hash_empirical_verified/chart_structure_test.json": true,
+    "analysis_input_hash_empirical_verified/chart_structure_calibrated_test.json": true,
+    "analysis_input_hash_music_history_seed20261211/test.json": true,
+    "analysis_input_hash_music_history_seed114514/test.json": true,
+    "analysis_input_hash_music_history_seed1919810/test.json": true,
+    "analysis_input_hash_chart_structure_seed20261211/test.json": true,
+    "analysis_input_hash_chart_structure_seed114514/test.json": true,
+    "analysis_input_hash_chart_structure_seed1919810/test.json": true,
+    "analysis_input_hash_empirical_verified/historical_roles_test.json": true,
+    "analysis_input_hash_historical_roles_test.json": true,
+    "aggregate_empirical_unconditional_background_pitch_onset_f1": true,
+    "aggregate_empirical_unconditional_weighted_nll": true,
+    "aggregate_empirical_unconditional_anchor_pitch_accuracy": true,
+    "aggregate_empirical_unconditional_background_count_mae": true,
+    "aggregate_empirical_structure_background_pitch_onset_f1": true,
+    "aggregate_empirical_structure_weighted_nll": true,
+    "aggregate_empirical_structure_anchor_pitch_accuracy": true,
+    "aggregate_empirical_structure_background_count_mae": true,
+    "aggregate_empirical_structure_calibrated_background_pitch_onset_f1": true,
+    "aggregate_empirical_structure_calibrated_weighted_nll": true,
+    "aggregate_empirical_structure_calibrated_anchor_pitch_accuracy": true,
+    "aggregate_empirical_structure_calibrated_background_count_mae": true,
+    "aggregate_neural_history_background_pitch_onset_f1": true,
+    "aggregate_neural_history_weighted_nll": true,
+    "aggregate_neural_history_anchor_pitch_accuracy": true,
+    "aggregate_neural_history_background_count_mae": true,
+    "aggregate_neural_structure_background_pitch_onset_f1": true,
+    "aggregate_neural_structure_weighted_nll": true,
+    "aggregate_neural_structure_anchor_pitch_accuracy": true,
+    "aggregate_neural_structure_background_count_mae": true,
+    "aggregate_empirical_historical_roles_background_pitch_onset_f1": true,
+    "aggregate_empirical_historical_roles_weighted_nll": true,
+    "aggregate_empirical_historical_roles_anchor_pitch_accuracy": true,
+    "aggregate_empirical_historical_roles_background_count_mae": true,
+    "aggregate_historical_model_background_pitch_onset_f1": true,
+    "aggregate_historical_model_weighted_nll": true,
+    "aggregate_historical_model_anchor_pitch_accuracy": true,
+    "aggregate_historical_model_background_count_mae": true,
+    "test_74_songs": true,
+    "independent_draw_hash": true,
+    "independent_ci_chart_structure_minus_music_history_background_pitch_onset_f1": true,
+    "independent_ci_chart_structure_minus_music_history_weighted_nll": true,
+    "independent_ci_chart_structure_minus_music_history_anchor_pitch_accuracy": true,
+    "independent_ci_chart_structure_minus_music_history_background_count_mae": true,
+    "independent_ci_chart_structure_minus_empirical_structure_background_pitch_onset_f1": true,
+    "independent_ci_chart_structure_minus_empirical_structure_weighted_nll": true,
+    "independent_ci_chart_structure_minus_empirical_structure_anchor_pitch_accuracy": true,
+    "independent_ci_chart_structure_minus_empirical_structure_background_count_mae": true,
+    "independent_ci_chart_structure_minus_calibrated_empirical_structure_background_pitch_onset_f1": true,
+    "independent_ci_chart_structure_minus_calibrated_empirical_structure_weighted_nll": true,
+    "independent_ci_chart_structure_minus_calibrated_empirical_structure_anchor_pitch_accuracy": true,
+    "independent_ci_chart_structure_minus_calibrated_empirical_structure_background_count_mae": true,
+    "documentation_row_empirical_structure": true,
+    "documentation_row_empirical_structure_calibrated": true,
+    "documentation_row_neural_history": true,
+    "documentation_row_neural_structure": true,
+    "documentation_primary_ci": true,
+    "documentation_anchor_ci": true,
+    "documentation_loss_decrease_ci": true,
+    "all_80_empirical_MAP_count_contexts_choose_zero": true,
+    "documented_training_chart_structure_seed20261211": true,
+    "documented_training_music_history_seed20261211": true,
+    "documented_training_chart_structure_seed114514": true,
+    "documented_training_music_history_seed114514": true,
+    "documented_training_chart_structure_seed1919810": true,
+    "documented_training_music_history_seed1919810": true,
+    "documentation_rules_background_events_per_second_rules_only": true,
+    "documentation_rules_background_events_per_second_learned": true,
+    "documentation_rules_lead_mean_interval_semitones_rules_only": true,
+    "documentation_rules_lead_mean_interval_semitones_learned": true,
+    "documentation_rules_two_bar_pitch_class_recurrence_rules_only": true,
+    "documentation_rules_two_bar_pitch_class_recurrence_learned": true,
+    "collection_zero_removal_wording_corrected": true,
+    "collection_exact_cohort_hash_documented": true,
+    "authored_docs_no_semicolons": true,
+    "independent_rules_summary_background_events_per_second_rules_only": true,
+    "independent_rules_summary_background_events_per_second_learned": true,
+    "independent_rules_summary_lead_mean_interval_semitones_rules_only": true,
+    "independent_rules_summary_lead_mean_interval_semitones_learned": true,
+    "independent_rules_summary_two_bar_pitch_class_recurrence_rules_only": true,
+    "independent_rules_summary_two_bar_pitch_class_recurrence_learned": true,
+    "independent_rules_summary_pitch_class_entropy_bits_rules_only": true,
+    "documentation_rules_entropy_rules_only": true,
+    "independent_rules_summary_pitch_class_entropy_bits_learned": true,
+    "documentation_rules_entropy_learned": true,
+    "documentation_four_matching_pairs": true,
+    "documentation_zero_rules_model_calls": true,
+    "documentation_primary_recurrence_support": true
+  },
+  "errors": [],
+  "checkpoint_verification": [
+    {
+      "name": "chart_structure_seed20261211",
+      "kind": "neural",
+      "sha256": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+      "matches": true
+    },
+    {
+      "name": "music_history_seed20261211",
+      "kind": "neural",
+      "sha256": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+      "matches": true
+    },
+    {
+      "name": "chart_structure_seed114514",
+      "kind": "neural",
+      "sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "matches": true
+    },
+    {
+      "name": "music_history_seed114514",
+      "kind": "neural",
+      "sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "matches": true
+    },
+    {
+      "name": "chart_structure_seed1919810",
+      "kind": "neural",
+      "sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "matches": true
+    },
+    {
+      "name": "music_history_seed1919810",
+      "kind": "neural",
+      "sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "matches": true
+    },
+    {
+      "name": "unconditional",
+      "kind": "empirical",
+      "sha256": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+      "matches": true
+    },
+    {
+      "name": "chart_structure",
+      "kind": "empirical",
+      "sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+      "matches": true
+    },
+    {
+      "name": "historical_roles",
+      "kind": "empirical",
+      "sha256": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+      "matches": true
+    },
+    {
+      "name": "chart_structure_calibrated",
+      "kind": "calibrated_empirical",
+      "sha256": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+      "matches": true
+    },
+    {
+      "name": "historical_roles",
+      "kind": "historical",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "matches": true
+    }
+  ],
+  "chronology": {
+    "selection_created_utc": "2026-12-11T19:04:17.125621+00:00",
+    "earliest_evaluation_report_utc": "2026-12-11T19:04:29.568439+00:00",
+    "latest_evaluation_report_utc": "2026-12-11T19:05:02.591360+00:00",
+    "evaluation_reports": 22
+  },
+  "test_target_totals": {
+    "count_count": 136832.0,
+    "anchor_pitch_count": 110044.0,
+    "anchor_duration_count": 110044.0,
+    "anchor_family_count": 110044.0,
+    "background_pitch_count": 223133.0,
+    "background_duration_count": 223133.0,
+    "background_family_count": 223133.0,
+    "chart_onsets": 118379.0
+  },
+  "independent_recalculation": {
+    "means_maximum_absolute_error": 8.881784197001252e-16,
+    "sample_sd_maximum_absolute_error": 2.168404344971009e-19,
+    "bootstrap_ci_maximum_absolute_error": 0.0,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261211,
+    "unit": "song",
+    "conditional_on_fixed_trained_replicates": true,
+    "contrasts": [
+      {
+        "name": "chart_structure_minus_music_history",
+        "metrics": {
+          "background_pitch_onset_f1": {
+            "independent_ci95": [
+              0.012044901810073973,
+              0.01853680433945323
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "weighted_nll": {
+            "independent_ci95": [
+              -0.5378806589573616,
+              -0.4231036353790461
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "anchor_pitch_accuracy": {
+            "independent_ci95": [
+              0.08068245946895099,
+              0.10016183025549026
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "background_count_mae": {
+            "independent_ci95": [
+              -0.03312747147027597,
+              -0.02143663138344037
+            ],
+            "maximum_absolute_error": 0.0
+          }
+        }
+      },
+      {
+        "name": "chart_structure_minus_empirical_structure",
+        "metrics": {
+          "background_pitch_onset_f1": {
+            "independent_ci95": [
+              0.4267107951310674,
+              0.46898001936813066
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "weighted_nll": {
+            "independent_ci95": [
+              -3.9191446129951437,
+              -3.5037433482165685
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "anchor_pitch_accuracy": {
+            "independent_ci95": [
+              0.23377648335216747,
+              0.2761100885701938
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "background_count_mae": {
+            "independent_ci95": [
+              -1.064213703496262,
+              -0.8358502706050485
+            ],
+            "maximum_absolute_error": 0.0
+          }
+        }
+      },
+      {
+        "name": "chart_structure_minus_calibrated_empirical_structure",
+        "metrics": {
+          "background_pitch_onset_f1": {
+            "independent_ci95": [
+              0.3437308132154782,
+              0.3945591461291171
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "weighted_nll": {
+            "independent_ci95": [
+              -4.827665763767834,
+              -4.366344529239508
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "anchor_pitch_accuracy": {
+            "independent_ci95": [
+              0.23377648335216747,
+              0.2761100885701938
+            ],
+            "maximum_absolute_error": 0.0
+          },
+          "background_count_mae": {
+            "independent_ci95": [
+              -1.2377445104904603,
+              -1.062862485015465
+            ],
+            "maximum_absolute_error": 0.0
+          }
+        }
+      }
+    ]
+  },
+  "documentation_checks": "Prediction table, reported contrast intervals, training summaries, independently recomputed four rules-only summary metrics, recurrence support and final collection wording agree with source reports. Original broader collection facts were checked in the prior exact-cohort provenance audit.",
+  "source_and_report_hashes": {
+    "selected_before_test.json": {
+      "sha256": "20ee5788e9dafc8a49c1c6a9183c67d2d7197b5cf8d9915d5b01c88e3c70245a"
+    },
+    "analysis/test_comparison.json": {
+      "sha256": "39c0692773baa82c086a09a446d665724c2279ffce6ba90f76a6b4dc48b5f470"
+    },
+    "analysis_protocol.json": {
+      "sha256": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c"
+    },
+    "chart_structure_seed20261211/val.json": {
+      "sha256": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c"
+    },
+    "chart_structure_seed20261211/test.json": {
+      "sha256": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9"
+    },
+    "music_history_seed20261211/val.json": {
+      "sha256": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989"
+    },
+    "music_history_seed20261211/test.json": {
+      "sha256": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1"
+    },
+    "chart_structure_seed114514/val.json": {
+      "sha256": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd"
+    },
+    "chart_structure_seed114514/test.json": {
+      "sha256": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5"
+    },
+    "music_history_seed114514/val.json": {
+      "sha256": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227"
+    },
+    "music_history_seed114514/test.json": {
+      "sha256": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd"
+    },
+    "chart_structure_seed1919810/val.json": {
+      "sha256": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1"
+    },
+    "chart_structure_seed1919810/test.json": {
+      "sha256": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0"
+    },
+    "music_history_seed1919810/val.json": {
+      "sha256": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00"
+    },
+    "music_history_seed1919810/test.json": {
+      "sha256": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911"
+    },
+    "empirical_verified/unconditional_val.json": {
+      "sha256": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53"
+    },
+    "empirical_verified/unconditional_test.json": {
+      "sha256": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086"
+    },
+    "empirical_verified/chart_structure_val.json": {
+      "sha256": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c"
+    },
+    "empirical_verified/chart_structure_test.json": {
+      "sha256": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578"
+    },
+    "empirical_verified/historical_roles_val.json": {
+      "sha256": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6"
+    },
+    "empirical_verified/historical_roles_test.json": {
+      "sha256": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2"
+    },
+    "empirical_verified/chart_structure_calibrated_val.json": {
+      "sha256": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615"
+    },
+    "empirical_verified/chart_structure_calibrated_test.json": {
+      "sha256": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598"
+    },
+    "historical_roles_val.json": {
+      "sha256": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365"
+    },
+    "historical_roles_test.json": {
+      "sha256": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e"
+    },
+    "source/evaluate_music_comparisons.py": {
+      "sha256": "abf92ab27c2354635504397a4f5b8e59f101ea80bc95c50d9bf0ed2b97c866fe"
+    },
+    "source/conditioning_comparison.py": {
+      "sha256": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06"
+    },
+    "source/empirical_music.py": {
+      "sha256": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3"
+    },
+    "source/calibrate_empirical_music.py": {
+      "sha256": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0"
+    },
+    "source/music_comparison_analysis.py": {
+      "sha256": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599"
+    },
+    "source/music_model.py": {
+      "sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f"
+    },
+    "source/music_schema.py": {
+      "sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3"
+    },
+    "source/chart_model.py": {
+      "sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+    },
+    "source/train_music.py": {
+      "sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+    },
+    "source/train_chart.py": {
+      "sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+    },
+    "docs/comparison_results.md": {
+      "sha256": "e993726405f30fdc239ca1dae8e2fe7e52d9ba32496ae95174d1da613854705a"
+    },
+    "chart_structure_seed20261211/summary.json": {
+      "sha256": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd"
+    },
+    "music_history_seed20261211/summary.json": {
+      "sha256": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de"
+    },
+    "chart_structure_seed114514/summary.json": {
+      "sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674"
+    },
+    "music_history_seed114514/summary.json": {
+      "sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a"
+    },
+    "chart_structure_seed1919810/summary.json": {
+      "sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161"
+    },
+    "music_history_seed1919810/summary.json": {
+      "sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4"
+    },
+    "rules_only_comparison/report.json": {
+      "sha256": "b934fc146c24cb136ac54957afb3615e586bb7b8a9137580f9b31cc5118ecd15"
+    },
+    "docs/data_collection.md": {
+      "sha256": "973829dc3b8512ccef00579f9257aa20dfc634f7914501f5254a5f4711b16c0d"
+    }
+  }
+}

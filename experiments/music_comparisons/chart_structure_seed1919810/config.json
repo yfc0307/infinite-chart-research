@@ -1,0 +1,51 @@
+{
+  "epochs": 20,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "patience": 4,
+  "max_optimizer_steps": 5100,
+  "gradient_clip": 1.0,
+  "warmup_fraction": 0.05,
+  "minimum_lr_fraction": 0.1,
+  "selection_min_delta": 1e-05,
+  "model_config": {
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 4,
+    "feedforward": 384,
+    "dropout": 0.1,
+    "context_steps": 128
+  },
+  "variant": "chart_structure",
+  "seed": 1919810,
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "protocol_sha256": "942719787d69983dfc9cbe59f1529fa417c6a149a7aa493a2503d189d246909a",
+  "source_sha256": {
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef"
+  },
+  "train_windows": 16288,
+  "val_windows": 1053,
+  "parameter_count": 647247,
+  "torch_version": "2.11.0+cu128",
+  "precision": "bfloat16",
+  "device_name": "NVIDIA GeForce RTX 5070 Ti",
+  "effective_epochs": 20,
+  "steps_per_epoch": 255,
+  "loss_weights": {
+    "count": 1.0,
+    "anchor_pitch": 1.0,
+    "anchor_duration": 0.3,
+    "anchor_family": 0.3,
+    "background_pitch": 1.0,
+    "background_duration": 0.3,
+    "background_family": 0.3
+  },
+  "smoke": false,
+  "started_utc": "2026-12-11T18:58:29.220420+00:00"
+}

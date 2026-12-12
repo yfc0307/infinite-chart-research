@@ -1,0 +1,209 @@
+{
+  "kind": "music_comparison_selected_before_test",
+  "created_utc": "2026-12-11T19:04:17.125621+00:00",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "selection_scope": "validation only",
+  "preexisting_test_results_disclosed": true,
+  "new_test_evaluation_started": false,
+  "training_protocol_sha256": "942719787d69983dfc9cbe59f1529fa417c6a149a7aa493a2503d189d246909a",
+  "analysis_protocol_sha256": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c",
+  "empirical_protocol_sha256": "2b59dc2b91435dea9938cac31b35d3e5462dd149bb3f264d2e33689b07ecadb6",
+  "empirical_selection_sha256": "401df7071e6e45e504312a769ea3ba2d41abc7331e4f55d6617b074f0a9daf01",
+  "calibration_protocol_sha256": "baeabda0b542b78b0f496e71fd28c34fa99a54f54c15177c13591e0eff353af8",
+  "calibration_selection_sha256": "227994a4aab586f6955172a013d4b4c1e446752c27b9748cfc5b2135828464e8",
+  "source_sha256": {
+    "evaluate_music_comparisons.py": "abf92ab27c2354635504397a4f5b8e59f101ea80bc95c50d9bf0ed2b97c866fe",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "calibrate_empirical_music.py": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0",
+    "music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+  },
+  "selected": [
+    {
+      "name": "chart_structure_seed20261211",
+      "kind": "neural",
+      "variant": "chart_structure",
+      "seed": 20261211,
+      "checkpoint": "chart_structure_seed20261211/best.pt",
+      "sha256": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+      "selected_epoch": 20
+    },
+    {
+      "name": "music_history_seed20261211",
+      "kind": "neural",
+      "variant": "music_history",
+      "seed": 20261211,
+      "checkpoint": "music_history_seed20261211/best.pt",
+      "sha256": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+      "selected_epoch": 20
+    },
+    {
+      "name": "chart_structure_seed114514",
+      "kind": "neural",
+      "variant": "chart_structure",
+      "seed": 114514,
+      "checkpoint": "chart_structure_seed114514/best.pt",
+      "sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "selected_epoch": 20
+    },
+    {
+      "name": "music_history_seed114514",
+      "kind": "neural",
+      "variant": "music_history",
+      "seed": 114514,
+      "checkpoint": "music_history_seed114514/best.pt",
+      "sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "selected_epoch": 20
+    },
+    {
+      "name": "chart_structure_seed1919810",
+      "kind": "neural",
+      "variant": "chart_structure",
+      "seed": 1919810,
+      "checkpoint": "chart_structure_seed1919810/best.pt",
+      "sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "selected_epoch": 20
+    },
+    {
+      "name": "music_history_seed1919810",
+      "kind": "neural",
+      "variant": "music_history",
+      "seed": 1919810,
+      "checkpoint": "music_history_seed1919810/best.pt",
+      "sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "selected_epoch": 20
+    },
+    {
+      "name": "unconditional",
+      "kind": "empirical",
+      "variant": "unconditional",
+      "checkpoint": "empirical_verified/unconditional.pt",
+      "sha256": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+      "strength": 1.0
+    },
+    {
+      "name": "chart_structure",
+      "kind": "empirical",
+      "variant": "chart_structure",
+      "checkpoint": "empirical_verified/chart_structure.pt",
+      "sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+      "strength": 100.0
+    },
+    {
+      "name": "historical_roles",
+      "kind": "empirical",
+      "variant": "historical_roles",
+      "checkpoint": "empirical_verified/historical_roles.pt",
+      "sha256": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+      "strength": 100.0
+    },
+    {
+      "name": "chart_structure_calibrated",
+      "kind": "calibrated_empirical",
+      "variant": "chart_structure",
+      "checkpoint": "empirical_verified/chart_structure_calibrated.pt",
+      "sha256": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+      "count_bias": 3.0
+    },
+    {
+      "name": "historical_roles",
+      "kind": "historical",
+      "variant": "historical_roles",
+      "checkpoint": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+    }
+  ],
+  "analysis_protocol": {
+    "schema_version": 1,
+    "purpose": "Supplementary symbolic-prediction comparison on the existing song partitions",
+    "seeds": [
+      20261211,
+      114514,
+      1919810
+    ],
+    "primary_rows": [
+      "empirical_unconditional",
+      "empirical_structure",
+      "empirical_structure_calibrated",
+      "neural_history",
+      "neural_structure"
+    ],
+    "privileged_information_rows": [
+      "empirical_historical_roles",
+      "historical_model"
+    ],
+    "expected_song_counts": {
+      "val": 77,
+      "test": 74
+    },
+    "metrics": {
+      "background_pitch_onset_f1": "Primary. Micro 2TP/(2TP+FP+FN), with predicted counts and per-frame pitch multiplicities. Zero when the denominator is zero.",
+      "weighted_nll": "Secondary. Sum of fixed loss weights times corpus-wide component NLL sums divided by their valid-label counts. Lower is better.",
+      "anchor_pitch_accuracy": "Secondary. Correct matched anchor pitches divided by matched anchor labels, conditional on reference presence.",
+      "background_count_mae": "Secondary. Absolute background-count errors divided by valid frames. Lower is better."
+    },
+    "loss_weights": {
+      "count": 1.0,
+      "anchor_pitch": 1.0,
+      "anchor_duration": 0.3,
+      "anchor_family": 0.3,
+      "background_pitch": 1.0,
+      "background_duration": 0.3,
+      "background_family": 0.3
+    },
+    "training_seed_variability": "Arithmetic mean and sample SD (ddof=1) over the three separately trained seeds. A single deterministic or historical reference has no seed SD.",
+    "empirical_decoding": "Retain the MAP references and add a chart-structure reference with a nonzero-count logit bias selected by validation background pitch-onset F1. Its base smoothing remains selected by validation NLL. No test score selects either setting.",
+    "empirical_nonzero_count_bias_candidates": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "contrasts": [
+      {
+        "name": "chart_structure_minus_music_history",
+        "left": "neural_structure",
+        "right": "neural_history",
+        "pairing": "same training seed"
+      },
+      {
+        "name": "chart_structure_minus_empirical_structure",
+        "left": "neural_structure",
+        "right": "empirical_structure",
+        "pairing": "each neural seed against the same empirical reference"
+      },
+      {
+        "name": "chart_structure_minus_calibrated_empirical_structure",
+        "left": "neural_structure",
+        "right": "empirical_structure_calibrated",
+        "pairing": "each neural seed against the same validation-calibrated empirical reference"
+      }
+    ],
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 20261211,
+      "generator": "NumPy PCG64 via default_rng",
+      "unit": "metadata-defined song",
+      "sampling": "Sample the sorted song IDs with replacement, preserving the number of songs. Use the same draw for all conditions and training seeds.",
+      "reaggregation": "Sum per-song sufficient statistics within each draw, recompute each nonlinear micro metric for each seed, then average paired metric differences across the three seeds.",
+      "interval": "Nominal 95% percentile interval, quantiles 0.025 and 0.975 with linear interpolation",
+      "scope": "Song-sampling uncertainty conditional on the trained replicates. It excludes additional model-training uncertainty.",
+      "multiplicity": "No multiple-comparison correction. Background pitch-onset F1 is primary. Remaining metrics are secondary diagnostics."
+    },
+    "matching_requirements": "Identical dataset hashes, song sets, per-song component-label counts, chart-onset counts and reference pitch multiplicities across every included report",
+    "interpretation": "Measures prediction of estimated symbolic transcription targets. It does not establish listening preference, enjoyment or generator-quality rankings.",
+    "source_sha256": {
+      "music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+      "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+      "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+      "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270"
+    },
+    "created_utc": "2026-12-11T18:58:34.344840+00:00"
+  }
+}

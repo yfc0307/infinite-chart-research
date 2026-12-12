@@ -1,0 +1,1264 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/config.json",
+      "source_sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f",
+      "packaged": "artifacts/chart_training/run_seed20261211_v2/config.json",
+      "packaged_sha256": "6430b1e4ef5fb8a57e7accc3da3eb89a35c7c2bd09fdd00106ea72b94c6a8317",
+      "bytes": 1111,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/config.json",
+      "source_sha256": "a71e207d4da38d71ae4ffd9f6f26c050a72451de3d6ccea411fdddba2926fe6f",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/config.json",
+      "packaged_sha256": "6430b1e4ef5fb8a57e7accc3da3eb89a35c7c2bd09fdd00106ea72b94c6a8317",
+      "bytes": 1111,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/history.jsonl",
+      "source_sha256": "a573af6e366996d3c18685d5303893718fcc07a610fb5639b4e003b368016e6f",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/history.jsonl",
+      "packaged_sha256": "a573af6e366996d3c18685d5303893718fcc07a610fb5639b4e003b368016e6f",
+      "bytes": 9812,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/status.json",
+      "source_sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/status.json",
+      "packaged_sha256": "c14094422812d5e501c75baeb702befc5ee4f8cb5c7039f24cde0223248ff1f5",
+      "bytes": 2235,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/summary.json",
+      "source_sha256": "2439b240152f11a381a132ce46cfd3ceebaeec77e913a725b4f310678e075cbd",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/summary.json",
+      "packaged_sha256": "c14094422812d5e501c75baeb702befc5ee4f8cb5c7039f24cde0223248ff1f5",
+      "bytes": 2235,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/test.json",
+      "source_sha256": "0e30eda49550cc6ccc858acf90a88a4c5d7e1aa636e8d4ee32848fd62f0c06e9",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/test.json",
+      "packaged_sha256": "927c21d846b48e5f012f3c4bff987d2883812334a2541010192092f951477cae",
+      "bytes": 1076,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/untrained_validation.json",
+      "source_sha256": "07f15e58a43943b0c6c5a2705d84263600174b15bf906365e28b40329ca7fba8",
+      "packaged": "experiments/generator_seed_replications/reference/chart_seed20261211/untrained_validation.json",
+      "packaged_sha256": "07f15e58a43943b0c6c5a2705d84263600174b15bf906365e28b40329ca7fba8",
+      "bytes": 644,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/analysis/test_summary.json",
+      "source_sha256": "fc85d2300f63ff20ca9fa3c96f29b153a4a6e5667edf6871a06d526eb031b9cd",
+      "packaged": "experiments/generator_seed_replications/analysis/test_summary.json",
+      "packaged_sha256": "fc85d2300f63ff20ca9fa3c96f29b153a4a6e5667edf6871a06d526eb031b9cd",
+      "bytes": 22020,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/analysis/test_summary.md",
+      "source_sha256": "96b508adb34cf56833fce472bb841e426d6573c08fa3af48ab4324be06c883ea",
+      "packaged": "experiments/generator_seed_replications/analysis/test_summary.md",
+      "packaged_sha256": "96b508adb34cf56833fce472bb841e426d6573c08fa3af48ab4324be06c883ea",
+      "bytes": 1330,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/analysis/val_summary.json",
+      "source_sha256": "3fb22d27fe454d7b644c5da1c0b9bf4ded6c094ba1e2c20593ab8b05a12b1109",
+      "packaged": "experiments/generator_seed_replications/analysis/val_summary.json",
+      "packaged_sha256": "3fb22d27fe454d7b644c5da1c0b9bf4ded6c094ba1e2c20593ab8b05a12b1109",
+      "bytes": 21994,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/analysis/val_summary.md",
+      "source_sha256": "66bb6f8c284e4de685b17508f5f6bb3fb311b13f9c8d4472f60a6f0b2ca2e652",
+      "packaged": "experiments/generator_seed_replications/analysis/val_summary.md",
+      "packaged_sha256": "66bb6f8c284e4de685b17508f5f6bb3fb311b13f9c8d4472f60a6f0b2ca2e652",
+      "bytes": 1329,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/analysis_protocol.json",
+      "source_sha256": "100cc511ab26d0eb44742204f770775188b8163af95ae1b05a11df6d2d5ded6f",
+      "packaged": "experiments/generator_seed_replications/analysis_protocol.json",
+      "packaged_sha256": "6b58950ad41d0ac94c040e455064773cba3fb63d498256720367f5917c461d1e",
+      "bytes": 9889,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/references/chart/files/best.pt/path",
+        "/references/chart/files/config.json/path",
+        "/references/chart/files/dataset_manifest.json/path",
+        "/references/chart/files/summary.json/path",
+        "/references/chart/files/test.json/path",
+        "/references/music/files/best.pt/path",
+        "/references/music/files/config.json/path",
+        "/references/music/files/dataset_manifest.json/path",
+        "/references/music/files/summary.json/path",
+        "/references/music/files/test.json/path"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/best.pt",
+      "source_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/best.pt",
+      "packaged_sha256": "bf37d9c0a7a4f5d0979760357e9e124b55dcdea44618fb28dfc86a03bb003150",
+      "bytes": 6855033,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/config.json",
+      "source_sha256": "ccfd44f66f20edab3c0a54ad4305259fcb3dc93e8dc5ba8a43a523287c0799d4",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/config.json",
+      "packaged_sha256": "a4a3623805762e53d1478eb218b1cb4a71d794d7fecbaadc0cf891cdb40f96a5",
+      "bytes": 1097,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/finite_checkpoint_audit.json",
+      "source_sha256": "472c11f391887522da2d79d395a3524f75de70bc86e282316620eee39a4ac305",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/finite_checkpoint_audit.json",
+      "packaged_sha256": "472c11f391887522da2d79d395a3524f75de70bc86e282316620eee39a4ac305",
+      "bytes": 753,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/history.jsonl",
+      "source_sha256": "8aca9508113a6f65fe1e69e8f02215670606bd69caf0898ecc46f726f11f5e86",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/history.jsonl",
+      "packaged_sha256": "8aca9508113a6f65fe1e69e8f02215670606bd69caf0898ecc46f726f11f5e86",
+      "bytes": 9803,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/invocation.json",
+      "source_sha256": "e60debdf6a3349303c39f74142a149396497014fee4a9d0ffb29e28e0eb5da98",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/invocation.json",
+      "packaged_sha256": "e60debdf6a3349303c39f74142a149396497014fee4a9d0ffb29e28e0eb5da98",
+      "bytes": 268,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/replication_audit.json",
+      "source_sha256": "1bb5cdb230888ea35308ca7151437acdd7cf552a2bc9a0a8583670b150d69338",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/replication_audit.json",
+      "packaged_sha256": "1bb5cdb230888ea35308ca7151437acdd7cf552a2bc9a0a8583670b150d69338",
+      "bytes": 628,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/status.json",
+      "source_sha256": "36fcc7bb6292535c9a8b06dcbb9c4916e1efc54fa6b1a59474a9ce1e478f594b",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/status.json",
+      "packaged_sha256": "2c82b29175bb44441dfdc155bd5b1762c011dc2df7212a69e213e55b31b53c9c",
+      "bytes": 2219,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/summary.json",
+      "source_sha256": "36fcc7bb6292535c9a8b06dcbb9c4916e1efc54fa6b1a59474a9ce1e478f594b",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/summary.json",
+      "packaged_sha256": "2c82b29175bb44441dfdc155bd5b1762c011dc2df7212a69e213e55b31b53c9c",
+      "bytes": 2219,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/test.json",
+      "source_sha256": "5360f647977abd5bd6f41ff77bbe853295f47470af056e1c199c2ec594281f28",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/test.json",
+      "packaged_sha256": "9a1fb891e2c4c24a7f64a0c47ced688507b6cc57ff41c78573f479970a793ed7",
+      "bytes": 1384,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/untrained_validation.json",
+      "source_sha256": "7221278ee9d189711883171f58643d2f8c5c505d83af702bfd8999e8dfc2adec",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/untrained_validation.json",
+      "packaged_sha256": "7221278ee9d189711883171f58643d2f8c5c505d83af702bfd8999e8dfc2adec",
+      "bytes": 645,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed114514/val.json",
+      "source_sha256": "be1461f5f851d6ebdbe33650dda89c9ef896673e9f52fb62c37948a5843704b4",
+      "packaged": "experiments/generator_seed_replications/chart_seed114514/val.json",
+      "packaged_sha256": "7465bf4785a0e1c3dc3afd0fd263bafabb558f7f1104781e389a6d3b016aa0e5",
+      "bytes": 1378,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/best.pt",
+      "source_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/best.pt",
+      "packaged_sha256": "c5eae2c3c9d376ccaecf601d113889d55fe38bc1799ef6cd6a5de63fedc4a998",
+      "bytes": 6855097,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/config.json",
+      "source_sha256": "e55541e18b108d62e75ce0c0a2eeac0c78c6ff3e1d6e924910aa2eace4def23a",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/config.json",
+      "packaged_sha256": "4e27b8e3037d4ace2e24d4138eb1589a8fe2779ac9364c57a55d51dc06011237",
+      "bytes": 1099,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/finite_checkpoint_audit.json",
+      "source_sha256": "c20b5dfc0888ceebd3ebbe43bcb1f2bd3ec70416a74f2554f4f07b445fcd1860",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/finite_checkpoint_audit.json",
+      "packaged_sha256": "c20b5dfc0888ceebd3ebbe43bcb1f2bd3ec70416a74f2554f4f07b445fcd1860",
+      "bytes": 753,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/history.jsonl",
+      "source_sha256": "66095f378cdde6853a1bf424c5da58a36a4dc3ae425e6e7453b5b749ac369935",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/history.jsonl",
+      "packaged_sha256": "66095f378cdde6853a1bf424c5da58a36a4dc3ae425e6e7453b5b749ac369935",
+      "bytes": 9802,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/invocation.json",
+      "source_sha256": "4525f760025fb68c4fa050480198cc7449c75010a8b32f19fe2c370e95e0d746",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/invocation.json",
+      "packaged_sha256": "4525f760025fb68c4fa050480198cc7449c75010a8b32f19fe2c370e95e0d746",
+      "bytes": 269,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/replication_audit.json",
+      "source_sha256": "eef618eab0231e8b7f69bec8d0c474ed512928e723fe983d5c5f2100240023e9",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/replication_audit.json",
+      "packaged_sha256": "eef618eab0231e8b7f69bec8d0c474ed512928e723fe983d5c5f2100240023e9",
+      "bytes": 629,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/status.json",
+      "source_sha256": "983896c7cc781bc0d72fd35ca0cae8fdc2a6d4738ba09df65e143c960a316bb7",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/status.json",
+      "packaged_sha256": "24754385e47973e2d8a18a2c7d159158212b9479114b42c79a05f2f14a83a937",
+      "bytes": 2226,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/summary.json",
+      "source_sha256": "983896c7cc781bc0d72fd35ca0cae8fdc2a6d4738ba09df65e143c960a316bb7",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/summary.json",
+      "packaged_sha256": "24754385e47973e2d8a18a2c7d159158212b9479114b42c79a05f2f14a83a937",
+      "bytes": 2226,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/test.json",
+      "source_sha256": "e6d27e254dc2b51cc417b14a812ebeafe748f0d5d185e4301ddc028a4d893c4f",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/test.json",
+      "packaged_sha256": "68c7c191646cc3d1790f85fd88709e19e9d817453cf99a3ea0199aabbf7ccd15",
+      "bytes": 1387,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/untrained_validation.json",
+      "source_sha256": "5324947d583b91bd95c678e692c636f31153ea4ea59b191480f7210f70b56e78",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/untrained_validation.json",
+      "packaged_sha256": "5324947d583b91bd95c678e692c636f31153ea4ea59b191480f7210f70b56e78",
+      "bytes": 646,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed1919810/val.json",
+      "source_sha256": "2b2f7c361cfec7f2b8e5e659dadf04940078ffda39da1de34eaa6b21deea9482",
+      "packaged": "experiments/generator_seed_replications/chart_seed1919810/val.json",
+      "packaged_sha256": "9ee82f8d0aa5096a75d91edcbd9b9bd495a00e510bced06c37e7f1ecc20b31fa",
+      "bytes": 1385,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed20261211/test.json",
+      "source_sha256": "c6239aab0744970593371a17c899d490fefc1166e940bd4b102967cda5c80c8c",
+      "packaged": "experiments/generator_seed_replications/chart_seed20261211/test.json",
+      "packaged_sha256": "94c2fcea00968a091b5920fde5f134dcff3edb12260bcced21256d01dba8b5ec",
+      "bytes": 1702,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint",
+        "/source_report"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/chart_seed20261211/val.json",
+      "source_sha256": "79b64798ca92496dc6ff4c360fb2fecdd2326d946d28ada9541dbee22cef79cc",
+      "packaged": "experiments/generator_seed_replications/chart_seed20261211/val.json",
+      "packaged_sha256": "9319e3a633320ccf9c8cf0db639817983bbc2b727725b032c8d44767501b0c5c",
+      "bytes": 1711,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint",
+        "/source_report"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/execution_audit.json",
+      "source_sha256": "f887b5263179f13d5d35fb8b52d7acec4f326b973c6deffe6b13fd1430d377d7",
+      "packaged": "experiments/generator_seed_replications/execution_audit.json",
+      "packaged_sha256": "f887b5263179f13d5d35fb8b52d7acec4f326b973c6deffe6b13fd1430d377d7",
+      "bytes": 528,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/independent_numerical_audit.py",
+      "source_sha256": "93c868461b8ccebb2c9af04755d47aebb905672002750cf6a5723f265f8b4610",
+      "packaged": "experiments/generator_seed_replications/independent_numerical_audit.py",
+      "packaged_sha256": "93c868461b8ccebb2c9af04755d47aebb905672002750cf6a5723f265f8b4610",
+      "bytes": 13777,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/independent_test_audit.json",
+      "source_sha256": "9aa21b0bd302635bcb026137c527235ce1444d96938307497613618c6def6a1c",
+      "packaged": "experiments/generator_seed_replications/independent_test_audit.json",
+      "packaged_sha256": "d6b5d7db1f69870cde240d50aa172a087165c6a4726d3376e1439156390f6400",
+      "bytes": 10800,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/sources_and_reports/0/path",
+        "/sources_and_reports/1/path",
+        "/sources_and_reports/16/path",
+        "/sources_and_reports/17/path",
+        "/sources_and_reports/18/path",
+        "/sources_and_reports/19/path",
+        "/sources_and_reports/20/path",
+        "/sources_and_reports/21/path",
+        "/sources_and_reports/22/path",
+        "/sources_and_reports/23/path",
+        "/sources_and_reports/24/path",
+        "/sources_and_reports/25/path",
+        "/sources_and_reports/26/path",
+        "/sources_and_reports/27/path",
+        "/sources_and_reports/28/path",
+        "/sources_and_reports/29/path",
+        "/sources_and_reports/30/path",
+        "/sources_and_reports/31/path",
+        "/sources_and_reports/32/path",
+        "/sources_and_reports/33/path",
+        "/sources_and_reports/34/path",
+        "/sources_and_reports/35/path",
+        "/sources_and_reports/36/path",
+        "/sources_and_reports/37/path",
+        "/sources_and_reports/38/path",
+        "/sources_and_reports/39/path",
+        "/sources_and_reports/40/path",
+        "/sources_and_reports/41/path",
+        "/sources_and_reports/42/path",
+        "/sources_and_reports/43/path",
+        "/sources_and_reports/44/path",
+        "/sources_and_reports/45/path",
+        "/sources_and_reports/46/path",
+        "/sources_and_reports/47/path",
+        "/sources_and_reports/48/path",
+        "/sources_and_reports/49/path",
+        "/sources_and_reports/50/path",
+        "/sources_and_reports/51/path",
+        "/sources_and_reports/52/path",
+        "/sources_and_reports/53/path",
+        "/sources_and_reports/54/path",
+        "/sources_and_reports/55/path",
+        "/sources_and_reports/56/path",
+        "/sources_and_reports/57/path"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/independent_val_audit.json",
+      "source_sha256": "4ee5519b3ee1c26b1ab0eb6899b5b6c06003f024b2a22aa7767318df67ece155",
+      "packaged": "experiments/generator_seed_replications/independent_val_audit.json",
+      "packaged_sha256": "85f4aea65d3c329735d007425c5503b9642e5b38d7d59981b970825b1c7248fb",
+      "bytes": 10792,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/sources_and_reports/0/path",
+        "/sources_and_reports/1/path",
+        "/sources_and_reports/16/path",
+        "/sources_and_reports/17/path",
+        "/sources_and_reports/18/path",
+        "/sources_and_reports/19/path",
+        "/sources_and_reports/20/path",
+        "/sources_and_reports/21/path",
+        "/sources_and_reports/22/path",
+        "/sources_and_reports/23/path",
+        "/sources_and_reports/24/path",
+        "/sources_and_reports/25/path",
+        "/sources_and_reports/26/path",
+        "/sources_and_reports/27/path",
+        "/sources_and_reports/28/path",
+        "/sources_and_reports/29/path",
+        "/sources_and_reports/30/path",
+        "/sources_and_reports/31/path",
+        "/sources_and_reports/32/path",
+        "/sources_and_reports/33/path",
+        "/sources_and_reports/34/path",
+        "/sources_and_reports/35/path",
+        "/sources_and_reports/36/path",
+        "/sources_and_reports/37/path",
+        "/sources_and_reports/38/path",
+        "/sources_and_reports/39/path",
+        "/sources_and_reports/40/path",
+        "/sources_and_reports/41/path",
+        "/sources_and_reports/42/path",
+        "/sources_and_reports/43/path",
+        "/sources_and_reports/44/path",
+        "/sources_and_reports/45/path",
+        "/sources_and_reports/46/path",
+        "/sources_and_reports/47/path",
+        "/sources_and_reports/48/path",
+        "/sources_and_reports/49/path",
+        "/sources_and_reports/50/path",
+        "/sources_and_reports/51/path",
+        "/sources_and_reports/52/path",
+        "/sources_and_reports/53/path",
+        "/sources_and_reports/54/path",
+        "/sources_and_reports/55/path",
+        "/sources_and_reports/56/path",
+        "/sources_and_reports/57/path"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/independent_validation_audit.json",
+      "source_sha256": "e18212d1b8bafda9c86cc2ea0d2474ed7fee6b0b5c7dfcdfd25608512ccd668e",
+      "packaged": "experiments/generator_seed_replications/independent_validation_audit.json",
+      "packaged_sha256": "e18212d1b8bafda9c86cc2ea0d2474ed7fee6b0b5c7dfcdfd25608512ccd668e",
+      "bytes": 577,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/best.pt",
+      "source_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/best.pt",
+      "packaged_sha256": "daef5019193f777abe7ada72d27e095a244ca88910de4518e5d9ac3e4d04d524",
+      "bytes": 8632257,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/config.json",
+      "source_sha256": "62909a7036f1089f827fc056a199efb0c6580c1394b643fc1dcf005faf728be7",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/config.json",
+      "packaged_sha256": "7dc6405052f306e5699c5ac3339fa17967b352039467888d8f164be213d8fb4a",
+      "bytes": 1202,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/finite_checkpoint_audit.json",
+      "source_sha256": "7ea23fc41b2dd34c1726f575cf9a39416e41d7cbc005c3f9b2fc00ace63ab576",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/finite_checkpoint_audit.json",
+      "packaged_sha256": "7ea23fc41b2dd34c1726f575cf9a39416e41d7cbc005c3f9b2fc00ace63ab576",
+      "bytes": 753,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/history.jsonl",
+      "source_sha256": "00136c4202392c10a4e1ba5f200984096ad4af55646d85c3b68bb52063c0daea",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/history.jsonl",
+      "packaged_sha256": "00136c4202392c10a4e1ba5f200984096ad4af55646d85c3b68bb52063c0daea",
+      "bytes": 47789,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/invocation.json",
+      "source_sha256": "517cd1cb246bfa7dce66371709530d2c4562a6a8eedfc2bc334661d3533e74b8",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/invocation.json",
+      "packaged_sha256": "517cd1cb246bfa7dce66371709530d2c4562a6a8eedfc2bc334661d3533e74b8",
+      "bytes": 268,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/replication_audit.json",
+      "source_sha256": "308810ef811b203e899e8681060145f78fa9bef2da053d0314b7c6704b270bb2",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/replication_audit.json",
+      "packaged_sha256": "308810ef811b203e899e8681060145f78fa9bef2da053d0314b7c6704b270bb2",
+      "bytes": 628,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/status.json",
+      "source_sha256": "3a4a168a7cab77d0664cd0215916c7465c818fa561fc8720fc8f96054806cca0",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/status.json",
+      "packaged_sha256": "3553fee29121dcde76826a0694f7d123ca3c7620eb27c7811c1bcd92163b8186",
+      "bytes": 6005,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/summary.json",
+      "source_sha256": "3a4a168a7cab77d0664cd0215916c7465c818fa561fc8720fc8f96054806cca0",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/summary.json",
+      "packaged_sha256": "3553fee29121dcde76826a0694f7d123ca3c7620eb27c7811c1bcd92163b8186",
+      "bytes": 6005,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/test.json",
+      "source_sha256": "17baa7b9bb015145004e9ec5955316508d5661755a154f5ae58906d173f7f980",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/test.json",
+      "packaged_sha256": "383d6a97a8ce58d43e620dad24726c55d2e5dea304e2ba2602045c502e1e69e0",
+      "bytes": 3273,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/untrained_validation.json",
+      "source_sha256": "24ebae7b79367740cbd2a9d48e450ce1899e86ee59f0c4f505487e53b6d0656d",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/untrained_validation.json",
+      "packaged_sha256": "24ebae7b79367740cbd2a9d48e450ce1899e86ee59f0c4f505487e53b6d0656d",
+      "bytes": 2484,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed114514/val.json",
+      "source_sha256": "920110785d6c3a5b615a3a9da0e22a8bf87f4e5229946412bee3d434bb0c1e5f",
+      "packaged": "experiments/generator_seed_replications/music_seed114514/val.json",
+      "packaged_sha256": "f442fdb44c0a5b8bfd0b4037624ccc5ed79d73a0894d80d62f367ede48f47a85",
+      "bytes": 3272,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/best.pt",
+      "source_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/best.pt",
+      "packaged_sha256": "48767163d7b65efca4d8ef3eb2d7e649de572f6cf5219aabb91db43fa546b6f2",
+      "bytes": 8632257,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/config.json",
+      "source_sha256": "9382516e3598bdeb9016cdac554a37bb680d7f4c7f337ddba7e5ace88ab9ec22",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/config.json",
+      "packaged_sha256": "5e6654a361003d196ea04b72103b1c5c44adb7679534157c21f23c0903154ca7",
+      "bytes": 1204,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/finite_checkpoint_audit.json",
+      "source_sha256": "73002c5523459bb2d8fca2eff7de6ac9ed4a929f91c173622f05c21e627d45ab",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/finite_checkpoint_audit.json",
+      "packaged_sha256": "73002c5523459bb2d8fca2eff7de6ac9ed4a929f91c173622f05c21e627d45ab",
+      "bytes": 753,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/history.jsonl",
+      "source_sha256": "b8cb18227c029ed8d97109a0be6fbc98a2d33fee5c9670787350741b0f18f9ca",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/history.jsonl",
+      "packaged_sha256": "b8cb18227c029ed8d97109a0be6fbc98a2d33fee5c9670787350741b0f18f9ca",
+      "bytes": 47788,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/invocation.json",
+      "source_sha256": "2f515b781e5c7c87fe9e4410f6bbda6dd2e72e0abffe09eccb0071eefb6f4a3b",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/invocation.json",
+      "packaged_sha256": "2f515b781e5c7c87fe9e4410f6bbda6dd2e72e0abffe09eccb0071eefb6f4a3b",
+      "bytes": 269,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/replication_audit.json",
+      "source_sha256": "efc8ea8e31344202f5938bdc9bbb101e9ad35dfb457ab5a9a53d82392f9f2f89",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/replication_audit.json",
+      "packaged_sha256": "efc8ea8e31344202f5938bdc9bbb101e9ad35dfb457ab5a9a53d82392f9f2f89",
+      "bytes": 629,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/status.json",
+      "source_sha256": "34bfb50109a227d5cbb00f3ec62f3ef96cd32a4291601c6408ac3bb80f0842ec",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/status.json",
+      "packaged_sha256": "f319ae620d2546d671f92411289478f51528ef59ee2c629359b25e0047b23bd5",
+      "bytes": 5993,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/summary.json",
+      "source_sha256": "34bfb50109a227d5cbb00f3ec62f3ef96cd32a4291601c6408ac3bb80f0842ec",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/summary.json",
+      "packaged_sha256": "f319ae620d2546d671f92411289478f51528ef59ee2c629359b25e0047b23bd5",
+      "bytes": 5993,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/test.json",
+      "source_sha256": "9cf1b7291fa79e9248aef0a99566676296f4901f5e52406831150fc5e0e4ceec",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/test.json",
+      "packaged_sha256": "b5f266386cb3f1d282c2daceda659cbfe8e8d11150dcecd6793d7489a16716b2",
+      "bytes": 3272,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/untrained_validation.json",
+      "source_sha256": "19b9c9d481883236323c8fb5f1245bfa18a6a0d5644976f39ffdde7c9facc6a7",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/untrained_validation.json",
+      "packaged_sha256": "19b9c9d481883236323c8fb5f1245bfa18a6a0d5644976f39ffdde7c9facc6a7",
+      "bytes": 2475,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed1919810/val.json",
+      "source_sha256": "14ba2741aecafae0da7b0ad7a94ba4e3b949e485212034a7984fae83b347b202",
+      "packaged": "experiments/generator_seed_replications/music_seed1919810/val.json",
+      "packaged_sha256": "920eeb5be32608dece505b55f74b3db199311ad2070480b46ace069a98848d95",
+      "bytes": 3272,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed20261211/test.json",
+      "source_sha256": "ae70d625975ddae06ec0cfade42c4693a088c993dd16528911b1caeb16709b99",
+      "packaged": "experiments/generator_seed_replications/music_seed20261211/test.json",
+      "packaged_sha256": "2ce85351ff9d46bd9bf2b408cada4b81f6d1c1953cfef0045866c08a7d3665e5",
+      "bytes": 3585,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint",
+        "/source_report"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/music_seed20261211/val.json",
+      "source_sha256": "c8e3ec56bc492d8fd8f813a67bf22ab3a03d2c6a7d8dcc1fb2ef5bb466cfc15b",
+      "packaged": "experiments/generator_seed_replications/music_seed20261211/val.json",
+      "packaged_sha256": "0d90b2c7aa9c0c29a37126c766f5b7c77344906f2abb5fecffafa8dce4991be5",
+      "bytes": 3590,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint",
+        "/source_report"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/protocol.json",
+      "source_sha256": "3f8692269ecec336a6696b7a6ee2f5e551e039dddb4ae1f7df59c85ac426fa3c",
+      "packaged": "experiments/generator_seed_replications/protocol.json",
+      "packaged_sha256": "6eb3258c890470da8c8654f1d891ae98b4b37eed70047fd82b06228d44dff1c9",
+      "bytes": 7206,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/references/chart/checkpoint/path",
+        "/references/chart/config/path",
+        "/references/chart/dataset/path",
+        "/references/chart/settings/data",
+        "/references/chart/settings/output",
+        "/references/chart/summary/path",
+        "/references/music/checkpoint/path",
+        "/references/music/config/path",
+        "/references/music/dataset/path",
+        "/references/music/settings/data",
+        "/references/music/settings/output",
+        "/references/music/summary/path",
+        "/source_files/src/infinite_chart/__init__.py/path",
+        "/source_files/src/infinite_chart/chart_model.py/path",
+        "/source_files/src/infinite_chart/generator_seed_replication.py/path",
+        "/source_files/src/infinite_chart/music_model.py/path",
+        "/source_files/src/infinite_chart/music_schema.py/path",
+        "/source_files/src/infinite_chart/train_chart.py/path",
+        "/source_files/src/infinite_chart/train_music.py/path",
+        "/source_files/tests/test_generator_seed_replication.py/path"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/selected_before_test.json",
+      "source_sha256": "a1bc59e5572212d381477f553a9f03470ddf6a2671cb1e0bfbb47cc96a3c2085",
+      "packaged": "experiments/generator_seed_replications/selected_before_test.json",
+      "packaged_sha256": "e9b4e930710586b2d9e47d803105de394b15ae413abc3aedcf1b126753024bec",
+      "bytes": 6125,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/models/chart/runs/0/checkpoint",
+        "/models/chart/runs/0/config_path",
+        "/models/chart/runs/0/summary_path",
+        "/models/chart/runs/1/checkpoint",
+        "/models/chart/runs/1/config_path",
+        "/models/chart/runs/1/summary_path",
+        "/models/chart/runs/2/checkpoint",
+        "/models/chart/runs/2/config_path",
+        "/models/chart/runs/2/summary_path",
+        "/models/music/runs/0/checkpoint",
+        "/models/music/runs/0/config_path",
+        "/models/music/runs/0/summary_path",
+        "/models/music/runs/1/checkpoint",
+        "/models/music/runs/1/config_path",
+        "/models/music/runs/1/summary_path",
+        "/models/music/runs/2/checkpoint",
+        "/models/music/runs/2/config_path",
+        "/models/music/runs/2/summary_path"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/selected_finite_audit.json",
+      "source_sha256": "645443ea410d15f5d5b6ec284dcfb2a85798390f8238e1be90c7312fd9fddda8",
+      "packaged": "experiments/generator_seed_replications/selected_finite_audit.json",
+      "packaged_sha256": "645443ea410d15f5d5b6ec284dcfb2a85798390f8238e1be90c7312fd9fddda8",
+      "bytes": 2145,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/smoke_chart.log",
+      "source_sha256": "7b4cf1bea3057769ec485c485fa8f60f74f8a14130d9caf39ff0fc8068187049",
+      "packaged": "experiments/generator_seed_replications/smoke_chart.txt",
+      "packaged_sha256": "7f979b68641fa8bff0d9ae7397fc32dc15da5263e6ed95201bdc1aa245477ee2",
+      "bytes": 3464,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/smoke_music.log",
+      "source_sha256": "22f8d712f4a5919bb378eacdcd7c12aeb2856ef1d1398813feff6371f2fa4077",
+      "packaged": "experiments/generator_seed_replications/smoke_music.txt",
+      "packaged_sha256": "7f727382a974f0954c0e3382ccbc7daa680b435599bcdf488bfaaf89c0de4203",
+      "bytes": 9729,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/__init__.py",
+      "source_sha256": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/__init__.py",
+      "packaged_sha256": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf",
+      "bytes": 96,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/chart_model.py",
+      "source_sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/chart_model.py",
+      "packaged_sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+      "bytes": 10869,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/generator_seed_replication.py",
+      "source_sha256": "768e5fad80091a151142e25d10241298bd52bb31173ae35089ace0b8f00303cc",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/generator_seed_replication.py",
+      "packaged_sha256": "768e5fad80091a151142e25d10241298bd52bb31173ae35089ace0b8f00303cc",
+      "bytes": 16505,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/music_model.py",
+      "source_sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/music_model.py",
+      "packaged_sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+      "bytes": 16902,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/music_schema.py",
+      "source_sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/music_schema.py",
+      "packaged_sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+      "bytes": 1289,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/train_chart.py",
+      "source_sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/train_chart.py",
+      "packaged_sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+      "bytes": 21187,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/src/infinite_chart/train_music.py",
+      "source_sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/src/infinite_chart/train_music.py",
+      "packaged_sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+      "bytes": 24442,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/source_snapshot/tests/test_generator_seed_replication.py",
+      "source_sha256": "c2f00184c9aeaaa3adb756f5db24ac06ef153d8b9fa7e329c9f01e88def2ec5b",
+      "packaged": "experiments/generator_seed_replications/source_snapshot/tests/test_generator_seed_replication.py",
+      "packaged_sha256": "c2f00184c9aeaaa3adb756f5db24ac06ef153d8b9fa7e329c9f01e88def2ec5b",
+      "bytes": 6359,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/test.log",
+      "source_sha256": "a1e1daf801e000adff8171867a842feff62c46ab6211f786f53d5eca102f18b8",
+      "packaged": "experiments/generator_seed_replications/test.txt",
+      "packaged_sha256": "9a939f259ec2922e9cd19db4667a22bbccb05d6fae92927827c89a6a1a8e8223",
+      "bytes": 8399,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/training_suite.log",
+      "source_sha256": "78aacb1398c2d68f4569dc42a302dedbb056cdd442f3aef6590ab5289f639a8a",
+      "packaged": "experiments/generator_seed_replications/training_suite.txt",
+      "packaged_sha256": "c9de6a1ff5cc44f7ce4e7bc4bc2272d555fd323d25a9a038c9cb4ada28515bd3",
+      "bytes": 135337,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/generator_seed_replication_20261211/validation.log",
+      "source_sha256": "e3dd3eb556affdc36cbe3b3dd3d1bbc421c47ac2d5e5ac278f0e85495062a0a5",
+      "packaged": "experiments/generator_seed_replications/validation.txt",
+      "packaged_sha256": "cb1c704a4b55675e4e393f081a085918d138b95b3d2e7b7c41eec8b310c667df",
+      "bytes": 8379,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/config.json",
+      "source_sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211",
+      "packaged": "artifacts/music_training/run_seed20261211/config.json",
+      "packaged_sha256": "34eabb23a6b987b275c9ff93eeba544186c372d81186388251095547fb137db1",
+      "bytes": 1216,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/config.json",
+      "source_sha256": "86ac9ea70fd76c6d98ccef420c524c8f12597a0f8debb67ea1d47afea05c3211",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/config.json",
+      "packaged_sha256": "34eabb23a6b987b275c9ff93eeba544186c372d81186388251095547fb137db1",
+      "bytes": 1216,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/data",
+        "/output"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/history.jsonl",
+      "source_sha256": "c5b86a0d39105a23cf95e7da753ccdeda524aaaa593461adea31578c33a3d763",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/history.jsonl",
+      "packaged_sha256": "c5b86a0d39105a23cf95e7da753ccdeda524aaaa593461adea31578c33a3d763",
+      "bytes": 47795,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/status.json",
+      "source_sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/status.json",
+      "packaged_sha256": "b47cfbbe36a66462161175cb208a88f46cbb7bdef9a5b9fdad8a93b99102c771",
+      "bytes": 6012,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/summary.json",
+      "source_sha256": "8e95555e417729942c4fb026f8217f5dcddc73a92530cfd5c1fe424d74323745",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/summary.json",
+      "packaged_sha256": "b47cfbbe36a66462161175cb208a88f46cbb7bdef9a5b9fdad8a93b99102c771",
+      "bytes": 6012,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/starting_manifest_snapshot"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/test.json",
+      "source_sha256": "f174e3f08ba002484727367bccfd27300631825686f00f70fe7f4615051b7230",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/test.json",
+      "packaged_sha256": "22c02872ab250b226ed373a9c6fe68b19de043ebdc502837307b3526a126f080",
+      "bytes": 2959,
+      "changes": "paths or log references normalized",
+      "normalized_fields": [
+        "/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/untrained_validation.json",
+      "source_sha256": "1d89e3e31b0a170c777f47855e3751792f577f67a176d5e80b87986ccd04375e",
+      "packaged": "experiments/generator_seed_replications/reference/music_seed20261211/untrained_validation.json",
+      "packaged_sha256": "1d89e3e31b0a170c777f47855e3751792f577f67a176d5e80b87986ccd04375e",
+      "bytes": 2487,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/chart_training/run_seed20261211_v2/best.pt",
+      "source_sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "packaged": "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt",
+      "packaged_sha256": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+      "bytes": 6855161,
+      "changes": "none",
+      "normalized_fields": [],
+      "existing_checkpoint_reused": true
+    },
+    {
+      "source": "artifacts/music_training/run_seed20261211/best.pt",
+      "source_sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "packaged": "artifacts/music_training/deployed/music_transformer_seed20261211.pt",
+      "packaged_sha256": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3",
+      "bytes": 8632321,
+      "changes": "none",
+      "normalized_fields": [],
+      "existing_checkpoint_reused": true
+    }
+  ],
+  "source_sha256": {
+    "src/infinite_chart/__init__.py": "27f6b68b022e1ac8ebdb986f59a3bf8d789553882c31082ece43779fa2e0afdf",
+    "src/infinite_chart/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "src/infinite_chart/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "src/infinite_chart/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "src/infinite_chart/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "src/infinite_chart/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "src/infinite_chart/generator_seed_replication.py": "768e5fad80091a151142e25d10241298bd52bb31173ae35089ace0b8f00303cc",
+    "tests/test_generator_seed_replication.py": "c2f00184c9aeaaa3adb756f5db24ac06ef153d8b9fa7e329c9f01e88def2ec5b",
+    "src/infinite_chart/generator_seed_analysis.py": "de90f3e374883a3f2084daa20b1c114193982c89c6cbc6ef33a41db93348386c",
+    "tests/test_generator_seed_analysis.py": "408437aea7d63031240dbf70076cc345d0a958b794fcd210e1ac8adbb4fdf81c",
+    "scripts/replay_generator_seed_replication.py": "956d95c595427f95243f7e907f894aedc1283f10430e6143e9c5f137f4510bda",
+    "tests/test_generator_seed_replay.py": "346b45cc619e6f6f1b25f35385f411c47cd38a0f2b384f32361434125da3f484"
+  },
+  "preserved_files_sha256": {
+    "experiments/music_comparisons/package_provenance.json": "a8267efa32f48ea7b913118dd5f58b6245c858be4ea3c686efc2961e8955408d",
+    "experiments/music_comparisons/analysis_protocol.json": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c",
+    "experiments/music_comparisons/evaluation_test_status.json": "a064129dff72175caf3ad3094e2d6cca1dbf6f94e6fd58ee7e2d83e35bf21c30",
+    "experiments/music_comparisons/evaluation_val_status.json": "7d76f3830639f43251468ba47dd18bee4728b89cdd9e076b795a79f1a6a6525a",
+    "experiments/music_comparisons/historical_roles_test.json": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e",
+    "experiments/music_comparisons/historical_roles_val.json": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365",
+    "experiments/music_comparisons/independent_audit.json": "9bfeb20e82aa937f63462c35a60e3e4944982d2ccd636e3efbec7b7a555cf0d4",
+    "experiments/music_comparisons/neural_validation_summary.json": "527c917b0ced33924d585bd7d23521ef603b9adbdabb3d111affff06811267e5",
+    "experiments/music_comparisons/protocol.json": "ce17693030fdacab7dff3e60acbb05e59071d9ef238ef68840fae6c4a6ab2b5a",
+    "experiments/music_comparisons/selected_before_test.json": "56f062a590075ff77a10b0d2cae4da848d231e410cca792108c56fd3c3906707",
+    "experiments/music_comparisons/test_summary.json": "b80a3932ebcfc5110e17aacaa1403e8439b998fe15ca2ac2804f5efd254be6c6",
+    "experiments/music_comparisons/training_suite.json": "4f18b25f4e10136cc6b26ea8121e6a2b5177643464fffa746eb8a1e468b4cbe0",
+    "experiments/music_comparisons/test_logs/pytest_initial.txt": "b9544a7bf120cb3a32795d1097d002cd8477646039eb605d54f0de59c6b1b09b",
+    "experiments/music_comparisons/test_logs/pytest_retry.txt": "260b0fd71776497547bcbe26303759d96820c1832b57e609b3029f13aee8d40d",
+    "experiments/music_comparisons/test_logs/pytest_initial.xml": "e2be5c027c7f16a59786c55002bd3304e27a2d5ff8e40508ba8424aedecf41f1",
+    "experiments/music_comparisons/test_logs/pytest_retry.xml": "5fdc5069384957f38bd5784e261b7189480138ee1affc69723645009a1ac51d4",
+    "experiments/music_comparisons/chart_structure_seed20261211/config.json": "6a6fde4fa17e5aec68fd42cda71391f02df1705747195a8a69591cde01b5de03",
+    "experiments/music_comparisons/chart_structure_seed20261211/history.jsonl": "713319f9345010d3ecc560643f7d393ffc19ff6a9dc86bf7b04a8c4ef3ef8c01",
+    "experiments/music_comparisons/chart_structure_seed20261211/summary.json": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+    "experiments/music_comparisons/chart_structure_seed20261211/status.json": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+    "experiments/music_comparisons/chart_structure_seed20261211/best_validation.json": "95799cd28000ab8def6152870a6f09c8c5877643853b676737e5a8c42766821f",
+    "experiments/music_comparisons/chart_structure_seed20261211/untrained_validation.json": "678bee98a8b21ed6c64f4e0b373d23f8a994f448675d4354cc0c5d47c5ba09e0",
+    "experiments/music_comparisons/chart_structure_seed20261211/val.json": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c",
+    "experiments/music_comparisons/chart_structure_seed20261211/test.json": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9",
+    "experiments/music_comparisons/chart_structure_seed20261211/best.pt": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+    "experiments/music_comparisons/chart_structure_seed114514/config.json": "879ecc609d24efa2c7f35fd5795030ece1b38339eea559b534bc0a08b6855f52",
+    "experiments/music_comparisons/chart_structure_seed114514/history.jsonl": "5720c6541386b28e5a04882773865c469bc3de156cac4722883ca84c4a13f626",
+    "experiments/music_comparisons/chart_structure_seed114514/summary.json": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+    "experiments/music_comparisons/chart_structure_seed114514/status.json": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+    "experiments/music_comparisons/chart_structure_seed114514/best_validation.json": "86cce3c752d01c8bbfccffd2595c8313bbb6a9445e389f273dbe3c4fd6adaa29",
+    "experiments/music_comparisons/chart_structure_seed114514/untrained_validation.json": "503e929418ddddc916a0873d30c80041ab9cbb8fd3956080c4ceb692109a8f6b",
+    "experiments/music_comparisons/chart_structure_seed114514/val.json": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd",
+    "experiments/music_comparisons/chart_structure_seed114514/test.json": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5",
+    "experiments/music_comparisons/chart_structure_seed114514/best.pt": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+    "experiments/music_comparisons/chart_structure_seed1919810/config.json": "c7e5082cf7a1d96ac31f5ea5fda346bb690d3efc139b2b57f88eb6e91416181a",
+    "experiments/music_comparisons/chart_structure_seed1919810/history.jsonl": "956bd63809c699edab2276671416cf3f80daf016bb107f90b4ca9dc52955792e",
+    "experiments/music_comparisons/chart_structure_seed1919810/summary.json": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+    "experiments/music_comparisons/chart_structure_seed1919810/status.json": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+    "experiments/music_comparisons/chart_structure_seed1919810/best_validation.json": "be76b938b1bcebfa6a8b2a5e228da723bc65b2a6865305042d93ddd8e10b0dea",
+    "experiments/music_comparisons/chart_structure_seed1919810/untrained_validation.json": "fcbe6fbd69c7a4179069a6927d75db02212f657c661289dce0124a5d555134ed",
+    "experiments/music_comparisons/chart_structure_seed1919810/val.json": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1",
+    "experiments/music_comparisons/chart_structure_seed1919810/test.json": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0",
+    "experiments/music_comparisons/chart_structure_seed1919810/best.pt": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+    "experiments/music_comparisons/music_history_seed20261211/config.json": "55de2bd58265171b38ad1ac0c6c4356562aeb2770716c2b99f493ca1ae127031",
+    "experiments/music_comparisons/music_history_seed20261211/history.jsonl": "7d9f974fd4afbee880bc80a7f52e7c73048eb19dbbe09b68a5a2d5543717ba53",
+    "experiments/music_comparisons/music_history_seed20261211/summary.json": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+    "experiments/music_comparisons/music_history_seed20261211/status.json": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+    "experiments/music_comparisons/music_history_seed20261211/best_validation.json": "b0bf7eceddfd16f9aec1307c536b0f9d311859a6adbcc6d832361b6d2ae87c47",
+    "experiments/music_comparisons/music_history_seed20261211/untrained_validation.json": "c0a9129f59430d3970d09a17651e31284f51e594f147cb4e91cf9811f5fe078f",
+    "experiments/music_comparisons/music_history_seed20261211/val.json": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989",
+    "experiments/music_comparisons/music_history_seed20261211/test.json": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1",
+    "experiments/music_comparisons/music_history_seed20261211/best.pt": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+    "experiments/music_comparisons/music_history_seed114514/config.json": "dd0fc54bb8390bc6d3e2c938860195c2d053d3eecff8a6c1e61bc31915bac2f0",
+    "experiments/music_comparisons/music_history_seed114514/history.jsonl": "c5251a64d3a0a209399db7c509af086f471b6fbf0efeba2a7a3097361bf4cdfb",
+    "experiments/music_comparisons/music_history_seed114514/summary.json": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+    "experiments/music_comparisons/music_history_seed114514/status.json": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+    "experiments/music_comparisons/music_history_seed114514/best_validation.json": "cd87544960ef198e60dbe98b5fed4c53ec3cddc2ffb8d3ca7b59b970ca932660",
+    "experiments/music_comparisons/music_history_seed114514/untrained_validation.json": "55c536bc2da54a44f12823014d41be316856ec32863fcb9f4afe753c14d1ef66",
+    "experiments/music_comparisons/music_history_seed114514/val.json": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227",
+    "experiments/music_comparisons/music_history_seed114514/test.json": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd",
+    "experiments/music_comparisons/music_history_seed114514/best.pt": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+    "experiments/music_comparisons/music_history_seed1919810/config.json": "9a14c8111062fd27233743cf53b9f20787779513bacfe8694998de679b47d02d",
+    "experiments/music_comparisons/music_history_seed1919810/history.jsonl": "ac20ffc6e3f7cfac53efcd5b4238e3100970b73bb1953579c778ace072986169",
+    "experiments/music_comparisons/music_history_seed1919810/summary.json": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+    "experiments/music_comparisons/music_history_seed1919810/status.json": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+    "experiments/music_comparisons/music_history_seed1919810/best_validation.json": "834da76efbaf982ce56d3e8c20603315c0cdcc1bc69695eaa0905391674b0e61",
+    "experiments/music_comparisons/music_history_seed1919810/untrained_validation.json": "700e81db2f3bf5b127f835a86982e7443c92598b51a79269ddf591ece2d63873",
+    "experiments/music_comparisons/music_history_seed1919810/val.json": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00",
+    "experiments/music_comparisons/music_history_seed1919810/test.json": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911",
+    "experiments/music_comparisons/music_history_seed1919810/best.pt": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+    "experiments/music_comparisons/empirical_verified/calibration.json": "227994a4aab586f6955172a013d4b4c1e446752c27b9748cfc5b2135828464e8",
+    "experiments/music_comparisons/empirical_verified/calibration_protocol.json": "baeabda0b542b78b0f496e71fd28c34fa99a54f54c15177c13591e0eff353af8",
+    "experiments/music_comparisons/empirical_verified/chart_structure.pt": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+    "experiments/music_comparisons/empirical_verified/chart_structure_calibrated.pt": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+    "experiments/music_comparisons/empirical_verified/chart_structure_calibrated_test.json": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598",
+    "experiments/music_comparisons/empirical_verified/chart_structure_calibrated_val.json": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615",
+    "experiments/music_comparisons/empirical_verified/chart_structure_test.json": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578",
+    "experiments/music_comparisons/empirical_verified/chart_structure_val.json": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c",
+    "experiments/music_comparisons/empirical_verified/historical_roles.pt": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+    "experiments/music_comparisons/empirical_verified/historical_roles_test.json": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2",
+    "experiments/music_comparisons/empirical_verified/historical_roles_val.json": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6",
+    "experiments/music_comparisons/empirical_verified/protocol.json": "2b59dc2b91435dea9938cac31b35d3e5462dd149bb3f264d2e33689b07ecadb6",
+    "experiments/music_comparisons/empirical_verified/selection.json": "401df7071e6e45e504312a769ea3ba2d41abc7331e4f55d6617b074f0a9daf01",
+    "experiments/music_comparisons/empirical_verified/unconditional.pt": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+    "experiments/music_comparisons/empirical_verified/unconditional_test.json": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086",
+    "experiments/music_comparisons/empirical_verified/unconditional_val.json": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "experiments/music_comparisons/empirical_verified/source_snapshot/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "experiments/music_comparisons/analysis/test_comparison.json": "39c0692773baa82c086a09a446d665724c2279ffce6ba90f76a6b4dc48b5f470",
+    "experiments/music_comparisons/analysis/test_comparison.md": "0f8fdf0d60fd93c7b6edc1f5ba8dc260729a9c5064cd033e7df402659feda1cc",
+    "experiments/music_comparisons/analysis/val_comparison.json": "4d7bc86a276f5b10751dd27a1ed6a5d5fe8972398dd9d579f720fedf23b3b9ef",
+    "experiments/music_comparisons/analysis/val_comparison.md": "bd75a6ce054b26407efcd9bb79067a951d3a08479ca7367ea46b3d18318b92f3",
+    "experiments/rules_only_comparison/protocol.json": "c2f935f86fb5dd7792998988185929221d26c598c70ea249944dcbd9ccf6c95a",
+    "experiments/rules_only_comparison/report.json": "7805073f108bfc3120a90daa1ecb031ab2784ff8249a256f9637d7fb2abbf828",
+    "experiments/rules_only_comparison/independent_export_check.json": "ab1580a611f992a360514a15a502b69c8fed2a0424ffc737bd7732751e218ce8",
+    "src/infinite_chart/calibrate_empirical_music.py": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0",
+    "src/infinite_chart/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "src/infinite_chart/compare_rules_only.py": "7d006a00a962b7d801bef2d53c9dc892012bd71858782c1bb51877fc8fa03376",
+    "src/infinite_chart/conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "src/infinite_chart/empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "src/infinite_chart/evaluate_music_comparisons.py": "abf92ab27c2354635504397a4f5b8e59f101ea80bc95c50d9bf0ed2b97c866fe",
+    "src/infinite_chart/music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "src/infinite_chart/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "src/infinite_chart/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "src/infinite_chart/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "src/infinite_chart/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "tests/test_empirical_music.py": "c82336106681676e085564877164c54e7ca2baa81babf3d4cd589fafff2b029d",
+    "tests/test_empirical_calibration.py": "5ef5b26cde142a2d7b38d1cb80347526386c7e5d49d54cc68616b7ad24f7f902",
+    "tests/test_conditioning_comparison.py": "edd557e561f9e9a5793f1a87b9f1b1dfaee437ec52d44506512b3d1995e9ddf5",
+    "tests/test_music_comparison_analysis.py": "d4e4f9ebc1f51451de01fd4975dc0d4ec978d5ce3b1770385e6adca4c710898c",
+    "tests/test_comparison_evaluation_gate.py": "88c725d045e9b89e4a9741561b40f446b3bf5738ff7514db9dfe162348b54495",
+    "tests/test_rules_only.py": "e6f16ab51e9bbb58f298c82481d21e24a7a6f4cf7d3806b9d51bb47103224a4a",
+    "scripts/replay_music_comparisons.py": "9371de15704fa629e404eb1db539c312f49ef94fe3d00b33ad87a983b34a71c1",
+    "scripts/evaluate_fresh_empirical.py": "d9a9ba1659d2246f0d26d7718636c4a6cec533e1d5dd8dc719af679746a3b6f9",
+    "experiments/lstm_comparisons/package_provenance.json": "061d5f74d36a5ee41fc38ce41a3ae4d58e873b6af6bb368355c9247e106828cb",
+    "experiments/lstm_comparisons/analysis_protocol.json": "398c3c2fbf20b355d8cab38f3ba456615cd7e52fd94048baa34273a7594ddba3",
+    "experiments/lstm_comparisons/evaluation_test_status.json": "9c62b3604911db5b06945e7e60293242f688bb4877f9cebce47ab056f5f1319b",
+    "experiments/lstm_comparisons/evaluation_val_status.json": "030a39f0d88544bdd4c2f991b1e9eba1e5580524d3f2cc8814bd638263a21a37",
+    "experiments/lstm_comparisons/gradient_smoke_audit.json": "198cb8debcfc3a8be26a4ad4be5cedafe09d72d4221b4aa55b0ef0086aed0b43",
+    "experiments/lstm_comparisons/independent_test_audit.json": "89b44ae9190f3329f1e2ed558a2a2a938210074f66dd5d36f03e6f25fbf52387",
+    "experiments/lstm_comparisons/independent_validation_replay.json": "92e61328f75b8da39d7676fbadea59a225d5a9d227ede9d96c9ab2e1abd0d594",
+    "experiments/lstm_comparisons/independent_val_audit.json": "3a9c84e31e56ea2f20b3964af75ae2cab0edd2b76cfa0f3336c7d3c64b1cfe52",
+    "experiments/lstm_comparisons/process_exit_audit.json": "ee873df68ec24dba1e5239c9ffa827afe0635abf9bab22b71914a812abea222b",
+    "experiments/lstm_comparisons/protocol.json": "d7f291b528633fd4ac428a69658687b1ba4ab01a7153e98d1b651231bb0ce7cf",
+    "experiments/lstm_comparisons/selected_before_test.json": "f64a51f6ddbcd9e71dd4a4b416e0c9a4a80ee87d606ece0a923951cb45a04d21",
+    "experiments/lstm_comparisons/selected_tensor_audit.json": "f7a84938c624478bdeec5e32d9540edd501e2d82bc1bc8964238a912b9a88097",
+    "experiments/lstm_comparisons/test_execution_audit.json": "8ef9daf3105acfead1192dc688a70d9868f1bf996a0abb64132801996967d0e2",
+    "experiments/lstm_comparisons/training_match_audit.json": "b97bc7590d63507caf0226711352f81add3fcb802d84bca14c345b6ce268c031",
+    "experiments/lstm_comparisons/training_suite.json": "52e852b711b87269a5ffe32fffe61a8ade75b7402943b1f03e0a627c23d26a79",
+    "experiments/lstm_comparisons/audit_sources/audit_training_match.py": "c7f462ae385fb76fa6e5bf270133a254e28d4e3920e25d75c7a5a6aa92967d8d",
+    "experiments/lstm_comparisons/audit_sources/independent_numerical_audit.py": "e381ac9b3585f96f2db2a1192776550248b8d02511737df715e611df901435c5",
+    "experiments/lstm_comparisons/logs/pytest_full.txt": "62064c9f570ae6cd1a99df9e9aadb661f3ea34ccacc3892af186cb71fc34be9b",
+    "experiments/lstm_comparisons/logs/pytest_full.xml": "4c5f4c727a87112e0977b2b5d573de3ea617cb265d1e947a1fd810dc60542408",
+    "experiments/lstm_comparisons/logs/training.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/lstm_comparisons/logs/training.stdout.txt": "f889230302c3868a57936cd77d8e6b84a8a75737e21292f9acd2949163248f51",
+    "experiments/lstm_comparisons/lstm_seed20261211/config.json": "2a053c467935c0d8d4005979a9ebab9e3ec99b3d64721fcf3d85812c4bbee468",
+    "experiments/lstm_comparisons/lstm_seed20261211/history.jsonl": "831700f9b9644565f2ae024804ac03c04203dba14598ca19604937f803af23c7",
+    "experiments/lstm_comparisons/lstm_seed20261211/summary.json": "60feef89dbb5f17c15f9b3ac40597165ed5d2cc3bcd24af0ca60005c5a1c5019",
+    "experiments/lstm_comparisons/lstm_seed20261211/status.json": "60feef89dbb5f17c15f9b3ac40597165ed5d2cc3bcd24af0ca60005c5a1c5019",
+    "experiments/lstm_comparisons/lstm_seed20261211/best_validation.json": "264190c1f8c1e31547ed88f5ed0de36f7861f068ee3e468dc4c0b2f0ba6af221",
+    "experiments/lstm_comparisons/lstm_seed20261211/untrained_validation.json": "cf1236e731fea738cf61e2f3c8cd58e3f7a8d76873b8039ba3cb613e854ac147",
+    "experiments/lstm_comparisons/lstm_seed20261211/val.json": "3a8b590f1e67baa0147cffdd3becd58161ab1ed8f4b5d4a09d701308ad4f1bd1",
+    "experiments/lstm_comparisons/lstm_seed20261211/test.json": "676c54feef049e4812d8ba2184b41b93bce3962161336d32e29b94d2333ed3c3",
+    "experiments/lstm_comparisons/lstm_seed20261211/best.pt": "17320efc80204ee95b6a06d5e6c013ffa81d3c7740d466798b10732b5fc53ded",
+    "experiments/lstm_comparisons/lstm_seed114514/config.json": "30d710596b1ec2638a407c4c49cefe47e9734ce2d7f7e4f8f6e159e048a3b46a",
+    "experiments/lstm_comparisons/lstm_seed114514/history.jsonl": "d61e7c84e4774cb51d0d6b4ef4dd4420bba418f20f642757d1477c2ebe9fe2cb",
+    "experiments/lstm_comparisons/lstm_seed114514/summary.json": "06a9e703bddf4218caa7adafcc5b932cdc08dabf8901175939c1917a8de16a80",
+    "experiments/lstm_comparisons/lstm_seed114514/status.json": "06a9e703bddf4218caa7adafcc5b932cdc08dabf8901175939c1917a8de16a80",
+    "experiments/lstm_comparisons/lstm_seed114514/best_validation.json": "457f78fcfe09f10a153ee4b3302b763762f185aa8a1497c6a8bc46c81090a718",
+    "experiments/lstm_comparisons/lstm_seed114514/untrained_validation.json": "bd5678d9085368f5d1230f1caadaeda602b53a241ce7d5279e4286484fa71a4b",
+    "experiments/lstm_comparisons/lstm_seed114514/val.json": "82c1e88e6d7531a9dd0170306243ca70d0089a6db9435217744a9ecc95532f26",
+    "experiments/lstm_comparisons/lstm_seed114514/test.json": "9f22937adc81339a1b0af9544aeeb3d7e02066dc6c357f4bcc13c64ca185ed29",
+    "experiments/lstm_comparisons/lstm_seed114514/best.pt": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+    "experiments/lstm_comparisons/lstm_seed1919810/config.json": "df5fbfeee9abd6b1ddf277e277aad5f011b01b1d46c27e2c76e2b1127516e016",
+    "experiments/lstm_comparisons/lstm_seed1919810/history.jsonl": "23106de3c8f3e076f5956d70cac4f29fce4c582826acf6632f411eb03f13ce37",
+    "experiments/lstm_comparisons/lstm_seed1919810/summary.json": "e9768e6e5f99b78c27cce4dc661df2f922a7ca9925c16402563740290156d026",
+    "experiments/lstm_comparisons/lstm_seed1919810/status.json": "e9768e6e5f99b78c27cce4dc661df2f922a7ca9925c16402563740290156d026",
+    "experiments/lstm_comparisons/lstm_seed1919810/best_validation.json": "b99e21ce70c6e10ad2bf80c916ed39a08cd65d1f98b305bf9d1adb883850877c",
+    "experiments/lstm_comparisons/lstm_seed1919810/untrained_validation.json": "453a798504aedbe1e050fa5d2355f14de4324181be3ed892006091f1ce42c55a",
+    "experiments/lstm_comparisons/lstm_seed1919810/val.json": "92aa5785d9d404a33a000baa524d9be528fa83ef75e3e6e5a11d72c9ceb549be",
+    "experiments/lstm_comparisons/lstm_seed1919810/test.json": "e048b61c11a555256bf608fe3cb862e43c2c909ee4fecbb6e6455299872a5f07",
+    "experiments/lstm_comparisons/lstm_seed1919810/best.pt": "008294b46682bac3ec7f09e1301bbfb0aed5463743f0b58886f27abbce60b09c",
+    "experiments/lstm_comparisons/source_snapshot/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "experiments/lstm_comparisons/source_snapshot/conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "experiments/lstm_comparisons/source_snapshot/lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "experiments/lstm_comparisons/source_snapshot/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "experiments/lstm_comparisons/source_snapshot/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "experiments/lstm_comparisons/source_snapshot/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "experiments/lstm_comparisons/source_snapshot/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "experiments/lstm_comparisons/analysis/test_comparison.json": "2e48ae24f8756c8eb873a937b8710e4639d8169b5093387e27515233220ba5f1",
+    "experiments/lstm_comparisons/analysis/test_comparison.md": "6c2acd9f1bceb55e7ae2968e48d15bb6fbb9dcf3dd7a5fcb08232e74ec626063",
+    "experiments/lstm_comparisons/analysis/val_comparison.json": "b56c6cd5c7ff8075225eb40bcc83ba5c0c0d9a80ec743658fb6dfed1e4d9194b",
+    "experiments/lstm_comparisons/analysis/val_comparison.md": "45c9dd1ba1ab1b8fe46b0f1f6c89879616cb3e1a079d2e18929ac40412539ca5",
+    "src/infinite_chart/lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "src/infinite_chart/lstm_comparison_analysis.py": "1305cb4898e2fd385600c521453b9dc160a80edb11fe836ede64cfade34322ea",
+    "tests/test_lstm_music_comparison.py": "0d4e67b87c8aaeaf61022c58ba86c021fc2170e589b36e9d2fe730216dc26ee8",
+    "tests/test_lstm_comparison_analysis.py": "105e3f50620d6afbf9e0efc89629fc5d2842efcb27f53fdd5aa22d916572fb36",
+    "scripts/replay_lstm_comparison.py": "d0a3f7969c31c9d372ff2bfe427f7e944d3196d8754317b0f0164872755f70f6",
+    "scripts/run_lstm_comparison.py": "daf681001ee649d4eecd954c13e1e19b457f60ba7e4969f0fa1f62ae0278cb1f",
+    "tests/test_lstm_runner.py": "3ed7871cf3f2eb8e1fcce4fd1933d8f3f37c44d7c273103ce71a9e8882ceffdc",
+    "artifacts/chart_training/deployed/chart_transformer_seed20261211_v2.pt": "8699c981d72ab789e5bbbb60924e7e41b09f1747062dec3755fb117d8a04f3eb",
+    "artifacts/music_training/deployed/music_transformer_seed20261211.pt": "52d299e4096ab3ea876771d9b99f9fc3f421786b2dc592a8bb0629151fa3d8f3"
+  },
+  "prior_records_preserved": true,
+  "normalization": "Listed path fields and log references are portable. Numerical values and original frozen identity hashes are preserved.",
+  "checkpoint_policy": "Four new selected checkpoints retain their bytes. The two selected seed 20261211 checkpoints reuse the existing local-player files without duplication.",
+  "compatibility_metadata": "Two normalized reference configuration copies at their established artifact paths keep the frozen trainer tests runnable without changing their source.",
+  "audit_sources": "The independent audit script is preserved for inspection and use with the original experiment layout. Its completed reports are included. Portable replay verifies the normalized package separately.",
+  "omitted": [
+    "latest checkpoint copies",
+    "dataset manifest copies",
+    "smoke checkpoints and records",
+    "source arrays",
+    "raw media"
+  ],
+  "replay": "scripts/replay_generator_seed_replication.py verifies packaged files and original frozen identities, then recomputes arithmetic means and sample SDs from saved reports."
+}

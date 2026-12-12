@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "condition": "music_history",
+      "checkpoint_sha256": "6ed698983f7df45c74119ab14dbab370d2c658ea2849883085cc8de948b7b06a",
+      "checkpoint_settings_precision": "bfloat16",
+      "matches_frozen_runtime_evidence": true
+    },
+    {
+      "condition": "chart_structure",
+      "checkpoint_sha256": "458d3b3c3bb2c394b26155ccb08d3fb04cf0937636c2dfbe8497ee132b17e698",
+      "checkpoint_settings_precision": "bfloat16",
+      "matches_frozen_runtime_evidence": true
+    }
+  ]
+}

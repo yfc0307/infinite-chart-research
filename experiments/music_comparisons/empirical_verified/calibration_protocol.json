@@ -1,0 +1,27 @@
+{
+  "kind": "validation_count_calibration",
+  "created_utc": "2026-12-11T18:57:52.316036+00:00",
+  "base_checkpoint_sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "candidate_nonzero_count_logit_biases": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "selection": "maximum validation accompaniment pitch-onset F1, then smallest bias",
+  "reason": "The earlier validation MAP reference selected count zero at all observed contexts",
+  "smoothing": "Already selected by validation weighted NLL. No additional smoothing search",
+  "test_used_for_selection": false,
+  "source_sha256": {
+    "calibrate_empirical_music.py": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0",
+    "empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3"
+  }
+}

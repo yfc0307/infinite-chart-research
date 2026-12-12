@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "scope": "Supplementary music-prediction and rules-only comparison records",
+  "files": [
+    {
+      "source": "artifacts/conditioning_comparison_20261211/analysis_protocol.json",
+      "source_sha256": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c",
+      "packaged": "experiments/music_comparisons/analysis_protocol.json",
+      "packaged_sha256": "c0111e46c479adda2853c78aaacb1c7efe85b2b5a04e89efbadf63db226faf3c",
+      "bytes": 4289,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/evaluation_test_status.json",
+      "source_sha256": "a064129dff72175caf3ad3094e2d6cca1dbf6f94e6fd58ee7e2d83e35bf21c30",
+      "packaged": "experiments/music_comparisons/evaluation_test_status.json",
+      "packaged_sha256": "a064129dff72175caf3ad3094e2d6cca1dbf6f94e6fd58ee7e2d83e35bf21c30",
+      "bytes": 1679,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/evaluation_val_status.json",
+      "source_sha256": "7d76f3830639f43251468ba47dd18bee4728b89cdd9e076b795a79f1a6a6525a",
+      "packaged": "experiments/music_comparisons/evaluation_val_status.json",
+      "packaged_sha256": "7d76f3830639f43251468ba47dd18bee4728b89cdd9e076b795a79f1a6a6525a",
+      "bytes": 1668,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/historical_roles_test.json",
+      "source_sha256": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e",
+      "packaged": "experiments/music_comparisons/historical_roles_test.json",
+      "packaged_sha256": "91da85fc5622bd5f1cb9280251ee69334d4d764dd46f6dcf0ca3287e71930e6e",
+      "bytes": 107098,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/historical_roles_val.json",
+      "source_sha256": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365",
+      "packaged": "experiments/music_comparisons/historical_roles_val.json",
+      "packaged_sha256": "a57fb0cddeae788ce793cd47671ea298b1dff1a7835cbedca4c988c795fc1365",
+      "bytes": 111089,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/independent_audit.json",
+      "source_sha256": "9bfeb20e82aa937f63462c35a60e3e4944982d2ccd636e3efbec7b7a555cf0d4",
+      "packaged": "experiments/music_comparisons/independent_audit.json",
+      "packaged_sha256": "9bfeb20e82aa937f63462c35a60e3e4944982d2ccd636e3efbec7b7a555cf0d4",
+      "bytes": 28888,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/neural_validation_summary.json",
+      "source_sha256": "527c917b0ced33924d585bd7d23521ef603b9adbdabb3d111affff06811267e5",
+      "packaged": "experiments/music_comparisons/neural_validation_summary.json",
+      "packaged_sha256": "527c917b0ced33924d585bd7d23521ef603b9adbdabb3d111affff06811267e5",
+      "bytes": 3724,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/protocol.json",
+      "source_sha256": "942719787d69983dfc9cbe59f1529fa417c6a149a7aa493a2503d189d246909a",
+      "packaged": "experiments/music_comparisons/protocol.json",
+      "packaged_sha256": "ce17693030fdacab7dff3e60acbb05e59071d9ef238ef68840fae6c4a6ab2b5a",
+      "bytes": 2067,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "/data"
+      ]
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/selected_before_test.json",
+      "source_sha256": "20ee5788e9dafc8a49c1c6a9183c67d2d7197b5cf8d9915d5b01c88e3c70245a",
+      "packaged": "experiments/music_comparisons/selected_before_test.json",
+      "packaged_sha256": "56f062a590075ff77a10b0d2cae4da848d231e410cca792108c56fd3c3906707",
+      "bytes": 9597,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "/selected/10/checkpoint"
+      ]
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/test_summary.json",
+      "source_sha256": "2f87e966fe3d50aff6155f61f2516de43d9d6087f581bfd994972e20cc5e4f51",
+      "packaged": "experiments/music_comparisons/test_summary.json",
+      "packaged_sha256": "b80a3932ebcfc5110e17aacaa1403e8439b998fe15ca2ac2804f5efd254be6c6",
+      "bytes": 664,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "/junit_files",
+        "/logs"
+      ]
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/training_suite.json",
+      "source_sha256": "4f18b25f4e10136cc6b26ea8121e6a2b5177643464fffa746eb8a1e468b4cbe0",
+      "packaged": "experiments/music_comparisons/training_suite.json",
+      "packaged_sha256": "4f18b25f4e10136cc6b26ea8121e6a2b5177643464fffa746eb8a1e468b4cbe0",
+      "bytes": 23760,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/pytest.log",
+      "source_sha256": "b8f73e21f0a448feaca4b44c5ff3a9969149aed1c5f9a32dec5e8754a3b42888",
+      "packaged": "experiments/music_comparisons/test_logs/pytest_initial.txt",
+      "packaged_sha256": "b9544a7bf120cb3a32795d1097d002cd8477646039eb605d54f0de59c6b1b09b",
+      "bytes": 176079,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/pytest_retry.log",
+      "source_sha256": "260b0fd71776497547bcbe26303759d96820c1832b57e609b3029f13aee8d40d",
+      "packaged": "experiments/music_comparisons/test_logs/pytest_retry.txt",
+      "packaged_sha256": "260b0fd71776497547bcbe26303759d96820c1832b57e609b3029f13aee8d40d",
+      "bytes": 126,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/pytest.xml",
+      "source_sha256": "efaca25aa811c3f4bd475760593a0389746771d896f182fb7af3a3a3b085cf72",
+      "packaged": "experiments/music_comparisons/test_logs/pytest_initial.xml",
+      "packaged_sha256": "e2be5c027c7f16a59786c55002bd3304e27a2d5ff8e40508ba8424aedecf41f1",
+      "bytes": 210008,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "text: local path prefix replaced"
+      ]
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/pytest_retry.xml",
+      "source_sha256": "5fdc5069384957f38bd5784e261b7189480138ee1affc69723645009a1ac51d4",
+      "packaged": "experiments/music_comparisons/test_logs/pytest_retry.xml",
+      "packaged_sha256": "5fdc5069384957f38bd5784e261b7189480138ee1affc69723645009a1ac51d4",
+      "bytes": 2302,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/config.json",
+      "source_sha256": "6a6fde4fa17e5aec68fd42cda71391f02df1705747195a8a69591cde01b5de03",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/config.json",
+      "packaged_sha256": "6a6fde4fa17e5aec68fd42cda71391f02df1705747195a8a69591cde01b5de03",
+      "bytes": 1771,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/history.jsonl",
+      "source_sha256": "713319f9345010d3ecc560643f7d393ffc19ff6a9dc86bf7b04a8c4ef3ef8c01",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/history.jsonl",
+      "packaged_sha256": "713319f9345010d3ecc560643f7d393ffc19ff6a9dc86bf7b04a8c4ef3ef8c01",
+      "bytes": 49017,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/summary.json",
+      "source_sha256": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/summary.json",
+      "packaged_sha256": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+      "bytes": 3571,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/status.json",
+      "source_sha256": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/status.json",
+      "packaged_sha256": "c6a957828b366317ccca1888f27891ad2392dfc72fda5e2a89aead3fab0736dd",
+      "bytes": 3571,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/best_validation.json",
+      "source_sha256": "95799cd28000ab8def6152870a6f09c8c5877643853b676737e5a8c42766821f",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/best_validation.json",
+      "packaged_sha256": "95799cd28000ab8def6152870a6f09c8c5877643853b676737e5a8c42766821f",
+      "bytes": 105017,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/untrained_validation.json",
+      "source_sha256": "678bee98a8b21ed6c64f4e0b373d23f8a994f448675d4354cc0c5d47c5ba09e0",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/untrained_validation.json",
+      "packaged_sha256": "678bee98a8b21ed6c64f4e0b373d23f8a994f448675d4354cc0c5d47c5ba09e0",
+      "bytes": 100881,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/val.json",
+      "source_sha256": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/val.json",
+      "packaged_sha256": "7857bd614b125fdce392f9413282c89c4bdf2f97e60b3f6f67495ec61b892a9c",
+      "bytes": 111008,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/test.json",
+      "source_sha256": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/test.json",
+      "packaged_sha256": "e9248f4dbaa30f6027cfbe240a1572a971d9cebb970722b65c478d53b3f802b9",
+      "bytes": 106951,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed20261211/best.pt",
+      "source_sha256": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+      "packaged": "experiments/music_comparisons/chart_structure_seed20261211/best.pt",
+      "packaged_sha256": "c0251a1ec30fcf9d90ec13d851fad5cf15dbba761a1269ab1d8e558bb8b40a50",
+      "bytes": 7865735,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/config.json",
+      "source_sha256": "879ecc609d24efa2c7f35fd5795030ece1b38339eea559b534bc0a08b6855f52",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/config.json",
+      "packaged_sha256": "879ecc609d24efa2c7f35fd5795030ece1b38339eea559b534bc0a08b6855f52",
+      "bytes": 1769,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/history.jsonl",
+      "source_sha256": "5720c6541386b28e5a04882773865c469bc3de156cac4722883ca84c4a13f626",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/history.jsonl",
+      "packaged_sha256": "5720c6541386b28e5a04882773865c469bc3de156cac4722883ca84c4a13f626",
+      "bytes": 49027,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/summary.json",
+      "source_sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/summary.json",
+      "packaged_sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+      "bytes": 3563,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/status.json",
+      "source_sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/status.json",
+      "packaged_sha256": "400b1901769a3b8fc80feccba0771ef965df474f02a93d66f556ef6b07b72674",
+      "bytes": 3563,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/best_validation.json",
+      "source_sha256": "86cce3c752d01c8bbfccffd2595c8313bbb6a9445e389f273dbe3c4fd6adaa29",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/best_validation.json",
+      "packaged_sha256": "86cce3c752d01c8bbfccffd2595c8313bbb6a9445e389f273dbe3c4fd6adaa29",
+      "bytes": 105010,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/untrained_validation.json",
+      "source_sha256": "503e929418ddddc916a0873d30c80041ab9cbb8fd3956080c4ceb692109a8f6b",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/untrained_validation.json",
+      "packaged_sha256": "503e929418ddddc916a0873d30c80041ab9cbb8fd3956080c4ceb692109a8f6b",
+      "bytes": 101251,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/val.json",
+      "source_sha256": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/val.json",
+      "packaged_sha256": "402795771f4fe8fa2e9e8a646067d2a8d5720cdb7b1b1a90caa6c462c84581cd",
+      "bytes": 110998,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/test.json",
+      "source_sha256": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/test.json",
+      "packaged_sha256": "841238c39f9a1224a8ead871e6f5311f5496559900c9bb187d647d740aaedbc5",
+      "bytes": 106948,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed114514/best.pt",
+      "source_sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "packaged": "experiments/music_comparisons/chart_structure_seed114514/best.pt",
+      "packaged_sha256": "afda579d68b5e0306523aed8e920e054e457433cf5abed5f36448d09d11326c5",
+      "bytes": 7865735,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/config.json",
+      "source_sha256": "c7e5082cf7a1d96ac31f5ea5fda346bb690d3efc139b2b57f88eb6e91416181a",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/config.json",
+      "packaged_sha256": "c7e5082cf7a1d96ac31f5ea5fda346bb690d3efc139b2b57f88eb6e91416181a",
+      "bytes": 1770,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/history.jsonl",
+      "source_sha256": "956bd63809c699edab2276671416cf3f80daf016bb107f90b4ca9dc52955792e",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/history.jsonl",
+      "packaged_sha256": "956bd63809c699edab2276671416cf3f80daf016bb107f90b4ca9dc52955792e",
+      "bytes": 49028,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/summary.json",
+      "source_sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/summary.json",
+      "packaged_sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+      "bytes": 3562,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/status.json",
+      "source_sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/status.json",
+      "packaged_sha256": "00a0043bfa16e8006360b1d54344d0ccb5060d776b7fed868b18ce527aeee161",
+      "bytes": 3562,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/best_validation.json",
+      "source_sha256": "be76b938b1bcebfa6a8b2a5e228da723bc65b2a6865305042d93ddd8e10b0dea",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/best_validation.json",
+      "packaged_sha256": "be76b938b1bcebfa6a8b2a5e228da723bc65b2a6865305042d93ddd8e10b0dea",
+      "bytes": 105006,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/untrained_validation.json",
+      "source_sha256": "fcbe6fbd69c7a4179069a6927d75db02212f657c661289dce0124a5d555134ed",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/untrained_validation.json",
+      "packaged_sha256": "fcbe6fbd69c7a4179069a6927d75db02212f657c661289dce0124a5d555134ed",
+      "bytes": 100921,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/val.json",
+      "source_sha256": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/val.json",
+      "packaged_sha256": "4df73d64b2dde216f259ebf1a50dbc1834d9ae0448fcffc92eb013e3eeae03e1",
+      "bytes": 110996,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/test.json",
+      "source_sha256": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/test.json",
+      "packaged_sha256": "fe87ccb5f1b6332b2dbea677df61e43228f0d90ade650a1225777336434cbca0",
+      "bytes": 106979,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/chart_structure_seed1919810/best.pt",
+      "source_sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "packaged": "experiments/music_comparisons/chart_structure_seed1919810/best.pt",
+      "packaged_sha256": "22d2966d66a6e33f720c3fda0306655e4d24eb13fb9b6ef0252744dbacbedc07",
+      "bytes": 7865735,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/config.json",
+      "source_sha256": "55de2bd58265171b38ad1ac0c6c4356562aeb2770716c2b99f493ca1ae127031",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/config.json",
+      "packaged_sha256": "55de2bd58265171b38ad1ac0c6c4356562aeb2770716c2b99f493ca1ae127031",
+      "bytes": 1769,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/history.jsonl",
+      "source_sha256": "7d9f974fd4afbee880bc80a7f52e7c73048eb19dbbe09b68a5a2d5543717ba53",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/history.jsonl",
+      "packaged_sha256": "7d9f974fd4afbee880bc80a7f52e7c73048eb19dbbe09b68a5a2d5543717ba53",
+      "bytes": 48777,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/summary.json",
+      "source_sha256": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/summary.json",
+      "packaged_sha256": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+      "bytes": 3549,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/status.json",
+      "source_sha256": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/status.json",
+      "packaged_sha256": "14a1285df261a41316dd24caf5b85550b7c6c6b5608164521e3eb26ac42c16de",
+      "bytes": 3549,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/best_validation.json",
+      "source_sha256": "b0bf7eceddfd16f9aec1307c536b0f9d311859a6adbcc6d832361b6d2ae87c47",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/best_validation.json",
+      "packaged_sha256": "b0bf7eceddfd16f9aec1307c536b0f9d311859a6adbcc6d832361b6d2ae87c47",
+      "bytes": 104713,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/untrained_validation.json",
+      "source_sha256": "c0a9129f59430d3970d09a17651e31284f51e594f147cb4e91cf9811f5fe078f",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/untrained_validation.json",
+      "packaged_sha256": "c0a9129f59430d3970d09a17651e31284f51e594f147cb4e91cf9811f5fe078f",
+      "bytes": 100778,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/val.json",
+      "source_sha256": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/val.json",
+      "packaged_sha256": "c439dfba40e51c18b4d397b8a98ee1f00bc75e522f20dfce4714ce3a6884a989",
+      "bytes": 110700,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/test.json",
+      "source_sha256": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/test.json",
+      "packaged_sha256": "5697b6ba5a33ec78008d456d2e407a612e753d32c054ec57acfafcd108392bd1",
+      "bytes": 106709,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed20261211/best.pt",
+      "source_sha256": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+      "packaged": "experiments/music_comparisons/music_history_seed20261211/best.pt",
+      "packaged_sha256": "eef4197c2211c5cb66404f775606f8f553f120fa2a6fd27123ec4a727d0f0341",
+      "bytes": 7865671,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/config.json",
+      "source_sha256": "dd0fc54bb8390bc6d3e2c938860195c2d053d3eecff8a6c1e61bc31915bac2f0",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/config.json",
+      "packaged_sha256": "dd0fc54bb8390bc6d3e2c938860195c2d053d3eecff8a6c1e61bc31915bac2f0",
+      "bytes": 1767,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/history.jsonl",
+      "source_sha256": "c5251a64d3a0a209399db7c509af086f471b6fbf0efeba2a7a3097361bf4cdfb",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/history.jsonl",
+      "packaged_sha256": "c5251a64d3a0a209399db7c509af086f471b6fbf0efeba2a7a3097361bf4cdfb",
+      "bytes": 48768,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/summary.json",
+      "source_sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/summary.json",
+      "packaged_sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+      "bytes": 3552,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/status.json",
+      "source_sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/status.json",
+      "packaged_sha256": "79f4ee6b3c20825a3df1cb6b8a308e048f70fc6d86e7002f2ae08d096b18383a",
+      "bytes": 3552,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/best_validation.json",
+      "source_sha256": "cd87544960ef198e60dbe98b5fed4c53ec3cddc2ffb8d3ca7b59b970ca932660",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/best_validation.json",
+      "packaged_sha256": "cd87544960ef198e60dbe98b5fed4c53ec3cddc2ffb8d3ca7b59b970ca932660",
+      "bytes": 104718,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/untrained_validation.json",
+      "source_sha256": "55c536bc2da54a44f12823014d41be316856ec32863fcb9f4afe753c14d1ef66",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/untrained_validation.json",
+      "packaged_sha256": "55c536bc2da54a44f12823014d41be316856ec32863fcb9f4afe753c14d1ef66",
+      "bytes": 101172,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/val.json",
+      "source_sha256": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/val.json",
+      "packaged_sha256": "abe6d6ff665202b6a1cb571804a7a7777b73035501e58fff67c6379a0af4d227",
+      "bytes": 110702,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/test.json",
+      "source_sha256": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/test.json",
+      "packaged_sha256": "d5156e03bf0d414d3cd99ac8a3f398eba96400873f3d6d8b77b5b04d76f458fd",
+      "bytes": 106682,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed114514/best.pt",
+      "source_sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "packaged": "experiments/music_comparisons/music_history_seed114514/best.pt",
+      "packaged_sha256": "9be04804386ae659634370dc4a927e8d5c61963d01fe3bfb615e5c9e294c8e86",
+      "bytes": 7865671,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/config.json",
+      "source_sha256": "9a14c8111062fd27233743cf53b9f20787779513bacfe8694998de679b47d02d",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/config.json",
+      "packaged_sha256": "9a14c8111062fd27233743cf53b9f20787779513bacfe8694998de679b47d02d",
+      "bytes": 1768,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/history.jsonl",
+      "source_sha256": "ac20ffc6e3f7cfac53efcd5b4238e3100970b73bb1953579c778ace072986169",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/history.jsonl",
+      "packaged_sha256": "ac20ffc6e3f7cfac53efcd5b4238e3100970b73bb1953579c778ace072986169",
+      "bytes": 48787,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/summary.json",
+      "source_sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/summary.json",
+      "packaged_sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+      "bytes": 3551,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/status.json",
+      "source_sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/status.json",
+      "packaged_sha256": "2221490556a7457ecbb0886555c38f6e0bb2dc0c882680899758e1928f91eec4",
+      "bytes": 3551,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/best_validation.json",
+      "source_sha256": "834da76efbaf982ce56d3e8c20603315c0cdcc1bc69695eaa0905391674b0e61",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/best_validation.json",
+      "packaged_sha256": "834da76efbaf982ce56d3e8c20603315c0cdcc1bc69695eaa0905391674b0e61",
+      "bytes": 104701,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/untrained_validation.json",
+      "source_sha256": "700e81db2f3bf5b127f835a86982e7443c92598b51a79269ddf591ece2d63873",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/untrained_validation.json",
+      "packaged_sha256": "700e81db2f3bf5b127f835a86982e7443c92598b51a79269ddf591ece2d63873",
+      "bytes": 100805,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/val.json",
+      "source_sha256": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/val.json",
+      "packaged_sha256": "d6904f8476b5cc63150cbb7a0e171740000a49d28615ab7e0cccfbe21afa9d00",
+      "bytes": 110688,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/test.json",
+      "source_sha256": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/test.json",
+      "packaged_sha256": "5fd35e0c2b9f1f6a78ffe2eed2c0210a3a110a507ec0b5d2d2bc4697cb7f5911",
+      "bytes": 106723,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/music_history_seed1919810/best.pt",
+      "source_sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "packaged": "experiments/music_comparisons/music_history_seed1919810/best.pt",
+      "packaged_sha256": "ed89900138703be8803ff16fa8f396c59ff65326adff270c2695e7bd8e2e6848",
+      "bytes": 7865671,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/calibration.json",
+      "source_sha256": "227994a4aab586f6955172a013d4b4c1e446752c27b9748cfc5b2135828464e8",
+      "packaged": "experiments/music_comparisons/empirical_verified/calibration.json",
+      "packaged_sha256": "227994a4aab586f6955172a013d4b4c1e446752c27b9748cfc5b2135828464e8",
+      "bytes": 606428,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/calibration_protocol.json",
+      "source_sha256": "baeabda0b542b78b0f496e71fd28c34fa99a54f54c15177c13591e0eff353af8",
+      "packaged": "experiments/music_comparisons/empirical_verified/calibration_protocol.json",
+      "packaged_sha256": "baeabda0b542b78b0f496e71fd28c34fa99a54f54c15177c13591e0eff353af8",
+      "bytes": 1491,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure.pt",
+      "source_sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure.pt",
+      "packaged_sha256": "b05b776c50630a57547277ea373c25fdedf39a07461a38bea658ec3db936670e",
+      "bytes": 1697721,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure_calibrated.pt",
+      "source_sha256": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure_calibrated.pt",
+      "packaged_sha256": "095cab4790d122cfe097cb56f3b165c95eb66725960691cc4f005959db06c64e",
+      "bytes": 1697928,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure_calibrated_test.json",
+      "source_sha256": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure_calibrated_test.json",
+      "packaged_sha256": "074b038678aa702d5cf86d2a5cafc69eef0cf7ccae5339007968e02b6f3bf598",
+      "bytes": 106895,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure_calibrated_val.json",
+      "source_sha256": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure_calibrated_val.json",
+      "packaged_sha256": "410d25c75aa1a201a0bda7fd3e04b9f889e9a6d76b8f24ff260c0b01af248615",
+      "bytes": 110939,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure_test.json",
+      "source_sha256": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure_test.json",
+      "packaged_sha256": "a06ab30330756701211e352d3cb7d43e3f69db812e40a67bd04e60020216c578",
+      "bytes": 106062,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/chart_structure_val.json",
+      "source_sha256": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c",
+      "packaged": "experiments/music_comparisons/empirical_verified/chart_structure_val.json",
+      "packaged_sha256": "dc0f9b384656168b6e4cf9735f6ce68dfc7bf27242589a2b41484c2863458f4c",
+      "bytes": 110107,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/historical_roles.pt",
+      "source_sha256": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+      "packaged": "experiments/music_comparisons/empirical_verified/historical_roles.pt",
+      "packaged_sha256": "15b4e330d20ebf4a9cf59504316ef217f14f3ff1a83c2aabf592835daff48a0f",
+      "bytes": 1945030,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/historical_roles_test.json",
+      "source_sha256": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2",
+      "packaged": "experiments/music_comparisons/empirical_verified/historical_roles_test.json",
+      "packaged_sha256": "9f3c8e4a538cbab05633697b5fb6b58d61a0b1bcd2534d480b54961281efe5b2",
+      "bytes": 106128,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/historical_roles_val.json",
+      "source_sha256": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6",
+      "packaged": "experiments/music_comparisons/empirical_verified/historical_roles_val.json",
+      "packaged_sha256": "422996de5ad3048d4f80874ddd34fcaa672ada2be4c28a2d5fa1d480e076f9d6",
+      "bytes": 110184,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/protocol.json",
+      "source_sha256": "2b59dc2b91435dea9938cac31b35d3e5462dd149bb3f264d2e33689b07ecadb6",
+      "packaged": "experiments/music_comparisons/empirical_verified/protocol.json",
+      "packaged_sha256": "2b59dc2b91435dea9938cac31b35d3e5462dd149bb3f264d2e33689b07ecadb6",
+      "bytes": 1605,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/selection.json",
+      "source_sha256": "401df7071e6e45e504312a769ea3ba2d41abc7331e4f55d6617b074f0a9daf01",
+      "packaged": "experiments/music_comparisons/empirical_verified/selection.json",
+      "packaged_sha256": "401df7071e6e45e504312a769ea3ba2d41abc7331e4f55d6617b074f0a9daf01",
+      "bytes": 923405,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/unconditional.pt",
+      "source_sha256": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+      "packaged": "experiments/music_comparisons/empirical_verified/unconditional.pt",
+      "packaged_sha256": "bd55ade07eba252d52a5a57b2acf5932d578cd70def2a45dfaf3fa21f6f50368",
+      "bytes": 4895,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/unconditional_test.json",
+      "source_sha256": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086",
+      "packaged": "experiments/music_comparisons/empirical_verified/unconditional_test.json",
+      "packaged_sha256": "0b4df27b8d3e4d1f9a97c652a6743d092564743eacc484a006236779ca69e086",
+      "bytes": 106047,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/unconditional_val.json",
+      "source_sha256": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53",
+      "packaged": "experiments/music_comparisons/empirical_verified/unconditional_val.json",
+      "packaged_sha256": "f6ca6c79467bd3bf793f8616835fc86b9c6e4815366cc816949b8f688d5abf53",
+      "bytes": 110103,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/chart_model.py",
+      "source_sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/chart_model.py",
+      "packaged_sha256": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+      "bytes": 10869,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/conditioning_comparison.py",
+      "source_sha256": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/conditioning_comparison.py",
+      "packaged_sha256": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+      "bytes": 26356,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/empirical_music.py",
+      "source_sha256": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/empirical_music.py",
+      "packaged_sha256": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+      "bytes": 12413,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/music_model.py",
+      "source_sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/music_model.py",
+      "packaged_sha256": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+      "bytes": 16902,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/music_schema.py",
+      "source_sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/music_schema.py",
+      "packaged_sha256": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+      "bytes": 1289,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/train_chart.py",
+      "source_sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/train_chart.py",
+      "packaged_sha256": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+      "bytes": 21187,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/empirical_verified/source_snapshot/train_music.py",
+      "source_sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+      "packaged": "experiments/music_comparisons/empirical_verified/source_snapshot/train_music.py",
+      "packaged_sha256": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+      "bytes": 24442,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/analysis/test_comparison.json",
+      "source_sha256": "39c0692773baa82c086a09a446d665724c2279ffce6ba90f76a6b4dc48b5f470",
+      "packaged": "experiments/music_comparisons/analysis/test_comparison.json",
+      "packaged_sha256": "39c0692773baa82c086a09a446d665724c2279ffce6ba90f76a6b4dc48b5f470",
+      "bytes": 20910,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/analysis/test_comparison.md",
+      "source_sha256": "0f8fdf0d60fd93c7b6edc1f5ba8dc260729a9c5064cd033e7df402659feda1cc",
+      "packaged": "experiments/music_comparisons/analysis/test_comparison.md",
+      "packaged_sha256": "0f8fdf0d60fd93c7b6edc1f5ba8dc260729a9c5064cd033e7df402659feda1cc",
+      "bytes": 3284,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/analysis/val_comparison.json",
+      "source_sha256": "4d7bc86a276f5b10751dd27a1ed6a5d5fe8972398dd9d579f720fedf23b3b9ef",
+      "packaged": "experiments/music_comparisons/analysis/val_comparison.json",
+      "packaged_sha256": "4d7bc86a276f5b10751dd27a1ed6a5d5fe8972398dd9d579f720fedf23b3b9ef",
+      "bytes": 21006,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/conditioning_comparison_20261211/analysis/val_comparison.md",
+      "source_sha256": "bd75a6ce054b26407efcd9bb79067a951d3a08479ca7367ea46b3d18318b92f3",
+      "packaged": "experiments/music_comparisons/analysis/val_comparison.md",
+      "packaged_sha256": "bd75a6ce054b26407efcd9bb79067a951d3a08479ca7367ea46b3d18318b92f3",
+      "bytes": 3281,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/rules_only_comparison_20261211/protocol.json",
+      "source_sha256": "c2f935f86fb5dd7792998988185929221d26c598c70ea249944dcbd9ccf6c95a",
+      "packaged": "experiments/rules_only_comparison/protocol.json",
+      "packaged_sha256": "c2f935f86fb5dd7792998988185929221d26c598c70ea249944dcbd9ccf6c95a",
+      "bytes": 5407,
+      "changes": "none",
+      "normalized_fields": []
+    },
+    {
+      "source": "artifacts/rules_only_comparison_20261211/report.json",
+      "source_sha256": "b934fc146c24cb136ac54957afb3615e586bb7b8a9137580f9b31cc5118ecd15",
+      "packaged": "experiments/rules_only_comparison/report.json",
+      "packaged_sha256": "7805073f108bfc3120a90daa1ecb031ab2784ff8249a256f9637d7fb2abbf828",
+      "bytes": 89858,
+      "changes": "local paths or package references normalized",
+      "normalized_fields": [
+        "/conditions/0/arms/learned/provenance/checkpoint_path",
+        "/conditions/1/arms/learned/provenance/checkpoint_path",
+        "/conditions/2/arms/learned/provenance/checkpoint_path",
+        "/conditions/3/arms/learned/provenance/checkpoint_path"
+      ]
+    },
+    {
+      "source": "artifacts/rules_only_comparison_20261211/independent_export_check.json",
+      "source_sha256": "ab1580a611f992a360514a15a502b69c8fed2a0424ffc737bd7732751e218ce8",
+      "packaged": "experiments/rules_only_comparison/independent_export_check.json",
+      "packaged_sha256": "ab1580a611f992a360514a15a502b69c8fed2a0424ffc737bd7732751e218ce8",
+      "bytes": 3164,
+      "changes": "none",
+      "normalized_fields": []
+    }
+  ],
+  "source_sha256": {
+    "src/infinite_chart/calibrate_empirical_music.py": "b37bf2585f0e34a6621037648033e55efcda55212d361c6e2aa06eba24e51bf0",
+    "src/infinite_chart/chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "src/infinite_chart/compare_rules_only.py": "7d006a00a962b7d801bef2d53c9dc892012bd71858782c1bb51877fc8fa03376",
+    "src/infinite_chart/conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "src/infinite_chart/empirical_music.py": "786d721eaf2bc5bac6dbfb478407293259f62676416e0036a4e880f7fc5c3ae3",
+    "src/infinite_chart/evaluate_music_comparisons.py": "abf92ab27c2354635504397a4f5b8e59f101ea80bc95c50d9bf0ed2b97c866fe",
+    "src/infinite_chart/music_comparison_analysis.py": "9aca601cb8d51010e304b5e1d7d8b6471442fbedd415d366fd9c7c446171b599",
+    "src/infinite_chart/music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "src/infinite_chart/music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "src/infinite_chart/train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "src/infinite_chart/train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "tests/test_empirical_music.py": "c82336106681676e085564877164c54e7ca2baa81babf3d4cd589fafff2b029d",
+    "tests/test_empirical_calibration.py": "5ef5b26cde142a2d7b38d1cb80347526386c7e5d49d54cc68616b7ad24f7f902",
+    "tests/test_conditioning_comparison.py": "edd557e561f9e9a5793f1a87b9f1b1dfaee437ec52d44506512b3d1995e9ddf5",
+    "tests/test_music_comparison_analysis.py": "d4e4f9ebc1f51451de01fd4975dc0d4ec978d5ce3b1770385e6adca4c710898c",
+    "tests/test_comparison_evaluation_gate.py": "88c725d045e9b89e4a9741561b40f446b3bf5738ff7514db9dfe162348b54495",
+    "tests/test_rules_only.py": "e6f16ab51e9bbb58f298c82481d21e24a7a6f4cf7d3806b9d51bb47103224a4a",
+    "scripts/replay_music_comparisons.py": "9371de15704fa629e404eb1db539c312f49ef94fe3d00b33ad87a983b34a71c1",
+    "scripts/evaluate_fresh_empirical.py": "d9a9ba1659d2246f0d26d7718636c4a6cec533e1d5dd8dc719af679746a3b6f9"
+  },
+  "normalization": "Listed JSON path fields and log-file references are made portable. Local path prefixes in test logs are redacted. Numerical values and frozen identity hashes retain their original values.",
+  "checkpoint_policy": "Six selected neural checkpoints and four empirical checkpoints retain their original bytes. No supplementary model replaces a deployed checkpoint.",
+  "omitted": [
+    "latest optimizer copies",
+    "repeated dataset-manifest snapshots",
+    "source arrays",
+    "audio",
+    "generated charts",
+    "generated event sessions"
+  ],
+  "replay": "scripts/replay_music_comparisons.py verifies packaged hashes and original frozen references before replaying saved statistics. Original prediction and selection gates remain unchanged."
+}

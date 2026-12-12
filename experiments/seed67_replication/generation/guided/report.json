@@ -1,0 +1,1930 @@
+{
+  "protocol_version": "matched_rules_only_music_v1",
+  "protocol_sha256": "2f3784269ed5fa2627a9147afed5a3a054785c81dba7aad4929720ef4ad49a17",
+  "protocol_unchanged": true,
+  "checkpoint_sha256": {
+    "chart": "c00ca4f582aa9237b3bcba256203377c50c121ac937375f64b9ec178b012ccc4",
+    "music": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981"
+  },
+  "checkpoints_unchanged": true,
+  "source_sha256": {
+    "compare_rules_only.py": "7d006a00a962b7d801bef2d53c9dc892012bd71858782c1bb51877fc8fa03376",
+    "compare_arrangements.py": "13bffa4b09077cc7351d327f0bca33eac064479234e0de2c1fb3ea9b192b14d5",
+    "learned_music.py": "c5c006a3a7669f81352e74d451f8821e7022e1133f3ce3b4f20ad8b2c51cf01d",
+    "arrangement_policy.py": "dfd4ab2c31c73453de085b6d6b3ceec123f3bbf9a4c0108d63038b1a2192f33a",
+    "music_styles.py": "9944b8f373b5219f085b92aa74d51e46ae749bc9f865e4f2289b95d0b6e3fc97",
+    "drum_patterns.py": "b2d0d302d9237f5bf043c4eff7b3ac4a430a1addcbbfa27e4a8c91cd2641addc",
+    "drum_synthesis.py": "88d33a027a2385ce002d3f88ea47cf75a1b0af090a5d8a1066b5fbe3f7473a70",
+    "core.py": "6e6e8d14b144bf5ba6f98a0ae6ef0eeeea3b40600b07e4fd0563a1c795ba9a34",
+    "learned.py": "0f1d90ec83ec9e34980904a33087ac44556ae20440e73e32c39bd71e9c0ba250",
+    "export.py": "6621760ea62301f21d5d78631be6876bdb220cb127eef720ae01c81786bee902"
+  },
+  "sources_unchanged": true,
+  "profile_unchanged": true,
+  "conditions": [
+    {
+      "id": "seed67",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 67,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "source_chart_sha256": "b04ec382723bc67b99a72db91ce964cbe91af5d7746c5e4c5add7832006c9579",
+      "chart_audit": {
+        "status": "passed",
+        "errors": [],
+        "bars": 64,
+        "notes": 515,
+        "duration_seconds": 102.4,
+        "loops_represented": 1,
+        "lane_counts": [
+          134,
+          132,
+          134,
+          115
+        ],
+        "left_onset_share": 0.516504854368932,
+        "hold_fraction": 0.1203883495145631,
+        "chord_onset_fraction": 0.18937644341801385,
+        "maximum_jack_run": 2,
+        "section_note_rate_hz": {
+          "intro": 3.046875,
+          "buildup": 4.921875,
+          "chorus": 7.1484375,
+          "outro": 5.0
+        },
+        "rejected_note_proposals": 0,
+        "scope": "Integer grid and explicit structural constraints, without human quality validation"
+      },
+      "matched_chart_and_style": true,
+      "arms": {
+        "rules_only": {
+          "provenance": {
+            "backend": "rules_only_music",
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "is_trained": false,
+            "training_performed": false,
+            "optimizer_steps": 0,
+            "rules_policy_version": "uniform_scores_fixed_optional_counts_v1",
+            "prediction_scores": "Uniform zero logits for pitch, duration and instrument family. No music model is loaded or called by this policy.",
+            "optional_count_rule": "One proposed event at phases 3 and 11 in chorus, zero elsewhere. Shared arrangement rules still supply their mandatory events and capacity limits.",
+            "history_usage": "The shared arranger records accepted music. This fixed score provider does not read its musical content.",
+            "context_steps": 128,
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "The same phrase_guided_v2 harmony, motif, groove, style, dynamics and voice constraints with uniform attribute scores and fixed optional-count proposals.",
+            "learned_outputs": "None for the music component",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained.",
+            "matched_shared_arranger": "LearnedArranger phrase_guided_v2",
+            "music_model_calls": 0
+          },
+          "music_policy_is_trained": false,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "b04ec382723bc67b99a72db91ce964cbe91af5d7746c5e4c5add7832006c9579",
+          "chart_events_sha256": "67402a32998e67f5434f91a74a5865320645efc52970c9e6ee1b2fcc21e592ad",
+          "music_events_sha256": "29c0f098975bb67fe5316bc97601dfd61c9945f8079518eaaea0b28707242d7c",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 515,
+              "backbone_events": 515,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1055,
+            "background_events": 540,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 22,
+            "role_counts": {
+              "bass": 200,
+              "kick": 160,
+              "hat": 160,
+              "snare": 132,
+              "pad": 128,
+              "lead": 248,
+              "accent": 26,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 0.27186709991656244,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1055,
+            "pre_limiter_peak": 0.8157387971878052,
+            "output_peak": 0.6727439165115356,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.55525,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 576,
+            "melodic_backbone_events": 201,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 479,
+            "percussion_encoded_events": 479,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 479,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 395,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 104,
+              "pitch_min": 62,
+              "pitch_max": 74,
+              "successive_intervals": 103,
+              "median_absolute_interval_semitones": 3,
+              "mean_absolute_interval_semitones": 3.116504854368932,
+              "octave_or_larger_intervals": 0,
+              "octave_or_larger_fraction": 0.0,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 84,
+              "positions_present_in_both_bars": 20,
+              "matching_pitch_classes": 2,
+              "common_position_coverage": 0.23809523809523808,
+              "pitch_class_match_fraction": 0.1,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 540,
+            "background_events_per_second": 5.2734375,
+            "background_role_counts": {
+              "kick": 61,
+              "bass": 109,
+              "pad": 128,
+              "lead": 138,
+              "hat": 70,
+              "snare": 33,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 576,
+              "melodic_events_per_second": 5.625,
+              "distinct_melodic_pitches": 22,
+              "pitch_class_entropy_bits": 2.5587641612907164,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.5777777777777775
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3,
+            "lead_mean_interval_semitones": 3.116504854368932,
+            "lead_octave_jump_fraction": 0.0,
+            "two_bar_pitch_class_recurrence": 0.1,
+            "background_events_per_second": 5.2734375,
+            "background_duration_mean_steps": 5.5777777777777775,
+            "melodic_events_per_second": 5.625,
+            "distinct_melodic_pitches": 22,
+            "pitch_class_entropy_bits": 2.5587641612907164,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed67/rules_only/preview.wav",
+            "midi": "seed67/rules_only/arrangement.mid",
+            "chart": "seed67/rules_only/chart.osu",
+            "session": "seed67/rules_only/session.json"
+          },
+          "file_sha256": {
+            "wav": "bad86c9af294281f8e2579b3a44329c86a20e3c91e6e22ba1d5a760517202798",
+            "midi": "eac227a9a1d2db0f1eee6a859166249a6de8d1d343f913aef2eca8c0ba6518e2",
+            "chart": "cf564dd825c742941de270a8fd5a9fabfa5e3ae89f11eb79f85403b1cbd00718",
+            "session": "2d5d2283dd2392b645c6d32ba90837e7fe14604f42021b722a93fed70332daa7"
+          },
+          "music_model_predict_calls": 0,
+          "music_model_decode_calls": 0,
+          "rules_provider_calls": 1024,
+          "passed": true
+        },
+        "learned": {
+          "provenance": {
+            "backend": "learned",
+            "checkpoint_path": "experiments/seed67_replication/music_seed67/best.pt",
+            "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+            "training_performed": true,
+            "is_trained": true,
+            "optimizer_steps": 5100,
+            "epoch": 20,
+            "training_seed": 67,
+            "prepared_dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+            "model_config": {
+              "d_model": 128,
+              "n_layers": 3,
+              "n_heads": 4,
+              "feedforward": 384,
+              "dropout": 0.1,
+              "context_steps": 128
+            },
+            "inference_device": "cpu",
+            "context_alignment": "bar boundary with previous accepted music",
+            "chart_roles": "preserved procedural roles",
+            "learned_outputs": "Frozen-model pitch scores, sampled bounded bass/lead accompaniment durations and optional accompaniment counts. Background rhythm, roles, sustained pad durations, harmony, motif guidance and dynamics are procedural.",
+            "instrument_policy": "three planned melodic programs per loop, fixed backbone percussion assignments",
+            "timing_scope": "Exact symbolic chart onsets and hold releases. Acoustic attacks are measured separately.",
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "Handcrafted eight-bar harmony, two-bar motif memory, voice-leading and metrical accompaniment. Frozen model scores guide accepted pitches, durations and optional accompaniment counts. Section-aware drum grooves and per-loop music palettes are procedural.",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained."
+          },
+          "music_policy_is_trained": true,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "b04ec382723bc67b99a72db91ce964cbe91af5d7746c5e4c5add7832006c9579",
+          "chart_events_sha256": "67402a32998e67f5434f91a74a5865320645efc52970c9e6ee1b2fcc21e592ad",
+          "music_events_sha256": "c42678b9e68522dac3dd8593c7aa1cf3a3472cf924265bd9b9250d81cf4fe5ac",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 515,
+              "backbone_events": 515,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1055,
+            "background_events": 540,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 21,
+            "role_counts": {
+              "bass": 200,
+              "kick": 160,
+              "hat": 160,
+              "snare": 132,
+              "pad": 128,
+              "lead": 248,
+              "accent": 26,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 3.7942681999411434,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1055,
+            "pre_limiter_peak": 0.8182999491691589,
+            "output_peak": 0.6741435527801514,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.55525,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 576,
+            "melodic_backbone_events": 201,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 479,
+            "percussion_encoded_events": 479,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 479,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 395,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 104,
+              "pitch_min": 60,
+              "pitch_max": 74,
+              "successive_intervals": 103,
+              "median_absolute_interval_semitones": 3,
+              "mean_absolute_interval_semitones": 2.8058252427184467,
+              "octave_or_larger_intervals": 0,
+              "octave_or_larger_fraction": 0.0,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 84,
+              "positions_present_in_both_bars": 20,
+              "matching_pitch_classes": 3,
+              "common_position_coverage": 0.23809523809523808,
+              "pitch_class_match_fraction": 0.15,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 540,
+            "background_events_per_second": 5.2734375,
+            "background_role_counts": {
+              "kick": 61,
+              "bass": 109,
+              "pad": 128,
+              "lead": 138,
+              "hat": 70,
+              "snare": 33,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 576,
+              "melodic_events_per_second": 5.625,
+              "distinct_melodic_pitches": 21,
+              "pitch_class_entropy_bits": 2.3065099620188576,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.448148148148148
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3,
+            "lead_mean_interval_semitones": 2.8058252427184467,
+            "lead_octave_jump_fraction": 0.0,
+            "two_bar_pitch_class_recurrence": 0.15,
+            "background_events_per_second": 5.2734375,
+            "background_duration_mean_steps": 5.448148148148148,
+            "melodic_events_per_second": 5.625,
+            "distinct_melodic_pitches": 21,
+            "pitch_class_entropy_bits": 2.3065099620188576,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed67/learned/preview.wav",
+            "midi": "seed67/learned/arrangement.mid",
+            "chart": "seed67/learned/chart.osu",
+            "session": "seed67/learned/session.json"
+          },
+          "file_sha256": {
+            "wav": "aa713bc969cee0df78f953f2c41c2097749b1ca73b946294f0ad44bb3748ff22",
+            "midi": "7109279d654e0a9cc3db681c31ac97454962827727c34d8842d99bcbcfa4d7e6",
+            "chart": "cf564dd825c742941de270a8fd5a9fabfa5e3ae89f11eb79f85403b1cbd00718",
+            "session": "409a3a2053781c3f7753ec13c08691e1b1cae8a307e6647481e2965448f8a34d"
+          },
+          "music_model_predict_calls": 1024,
+          "music_model_decode_calls": 1024,
+          "rules_provider_calls": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "seed114514",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 114514,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "source_chart_sha256": "d9d2f356ebbec360adabd7d0649de1ee6dc78fd31bd277f5b2c85a9917e65ff7",
+      "chart_audit": {
+        "status": "passed",
+        "errors": [],
+        "bars": 64,
+        "notes": 511,
+        "duration_seconds": 102.4,
+        "loops_represented": 1,
+        "lane_counts": [
+          124,
+          130,
+          132,
+          125
+        ],
+        "left_onset_share": 0.49706457925636005,
+        "hold_fraction": 0.09784735812133072,
+        "chord_onset_fraction": 0.1774193548387097,
+        "maximum_jack_run": 2,
+        "section_note_rate_hz": {
+          "intro": 3.0078125,
+          "buildup": 4.84375,
+          "chorus": 7.0703125,
+          "outro": 5.0390625
+        },
+        "rejected_note_proposals": 0,
+        "scope": "Integer grid and explicit structural constraints, without human quality validation"
+      },
+      "matched_chart_and_style": true,
+      "arms": {
+        "rules_only": {
+          "provenance": {
+            "backend": "rules_only_music",
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "is_trained": false,
+            "training_performed": false,
+            "optimizer_steps": 0,
+            "rules_policy_version": "uniform_scores_fixed_optional_counts_v1",
+            "prediction_scores": "Uniform zero logits for pitch, duration and instrument family. No music model is loaded or called by this policy.",
+            "optional_count_rule": "One proposed event at phases 3 and 11 in chorus, zero elsewhere. Shared arrangement rules still supply their mandatory events and capacity limits.",
+            "history_usage": "The shared arranger records accepted music. This fixed score provider does not read its musical content.",
+            "context_steps": 128,
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "The same phrase_guided_v2 harmony, motif, groove, style, dynamics and voice constraints with uniform attribute scores and fixed optional-count proposals.",
+            "learned_outputs": "None for the music component",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained.",
+            "matched_shared_arranger": "LearnedArranger phrase_guided_v2",
+            "music_model_calls": 0
+          },
+          "music_policy_is_trained": false,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "d9d2f356ebbec360adabd7d0649de1ee6dc78fd31bd277f5b2c85a9917e65ff7",
+          "chart_events_sha256": "2c107c6a455483e78eb2a83f2fcb66a97b86491c66fc957d92a72de6e98920ce",
+          "music_events_sha256": "1b2576cc63036ac1592c8095bb3e987507e5bcbae942fcc3e33946dd06cf1352",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 511,
+              "backbone_events": 511,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1045,
+            "background_events": 534,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 21,
+            "role_counts": {
+              "kick": 165,
+              "accent": 24,
+              "hat": 166,
+              "snare": 127,
+              "bass": 206,
+              "pad": 128,
+              "lead": 228,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 0.2641978000756353,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1045,
+            "pre_limiter_peak": 0.8656368851661682,
+            "output_peak": 0.699150562286377,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.568375,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 562,
+            "melodic_backbone_events": 180,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 483,
+            "percussion_encoded_events": 483,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 483,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 399,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 83,
+              "pitch_min": 65,
+              "pitch_max": 79,
+              "successive_intervals": 82,
+              "median_absolute_interval_semitones": 3.0,
+              "mean_absolute_interval_semitones": 3.524390243902439,
+              "octave_or_larger_intervals": 0,
+              "octave_or_larger_fraction": 0.0,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 69,
+              "positions_present_in_both_bars": 14,
+              "matching_pitch_classes": 4,
+              "common_position_coverage": 0.2028985507246377,
+              "pitch_class_match_fraction": 0.2857142857142857,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 534,
+            "background_events_per_second": 5.21484375,
+            "background_role_counts": {
+              "bass": 111,
+              "pad": 128,
+              "lead": 143,
+              "hat": 75,
+              "snare": 26,
+              "kick": 50,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 562,
+              "melodic_events_per_second": 5.48828125,
+              "distinct_melodic_pitches": 21,
+              "pitch_class_entropy_bits": 2.551208413253164,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.687265917602996
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3.0,
+            "lead_mean_interval_semitones": 3.524390243902439,
+            "lead_octave_jump_fraction": 0.0,
+            "two_bar_pitch_class_recurrence": 0.2857142857142857,
+            "background_events_per_second": 5.21484375,
+            "background_duration_mean_steps": 5.687265917602996,
+            "melodic_events_per_second": 5.48828125,
+            "distinct_melodic_pitches": 21,
+            "pitch_class_entropy_bits": 2.551208413253164,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed114514/rules_only/preview.wav",
+            "midi": "seed114514/rules_only/arrangement.mid",
+            "chart": "seed114514/rules_only/chart.osu",
+            "session": "seed114514/rules_only/session.json"
+          },
+          "file_sha256": {
+            "wav": "60cedc705bc821476fbcfbf3e09374652d40cbb2b0087e9bfd74c488c9210f74",
+            "midi": "a5936ecdd2fd746494bcab6beb38b7e606492d048d013f59a4e7d6210095a95e",
+            "chart": "b954539d498b267280ea1d0e152ac4b9ce3a60952862c6102c130f6993d5f359",
+            "session": "bb44ac7d813e01a79cbdb7d9048d1e34391cd267639e6a72d12f9d6dc9490ad6"
+          },
+          "music_model_predict_calls": 0,
+          "music_model_decode_calls": 0,
+          "rules_provider_calls": 1024,
+          "passed": true
+        },
+        "learned": {
+          "provenance": {
+            "backend": "learned",
+            "checkpoint_path": "experiments/seed67_replication/music_seed67/best.pt",
+            "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+            "training_performed": true,
+            "is_trained": true,
+            "optimizer_steps": 5100,
+            "epoch": 20,
+            "training_seed": 67,
+            "prepared_dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+            "model_config": {
+              "d_model": 128,
+              "n_layers": 3,
+              "n_heads": 4,
+              "feedforward": 384,
+              "dropout": 0.1,
+              "context_steps": 128
+            },
+            "inference_device": "cpu",
+            "context_alignment": "bar boundary with previous accepted music",
+            "chart_roles": "preserved procedural roles",
+            "learned_outputs": "Frozen-model pitch scores, sampled bounded bass/lead accompaniment durations and optional accompaniment counts. Background rhythm, roles, sustained pad durations, harmony, motif guidance and dynamics are procedural.",
+            "instrument_policy": "three planned melodic programs per loop, fixed backbone percussion assignments",
+            "timing_scope": "Exact symbolic chart onsets and hold releases. Acoustic attacks are measured separately.",
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "Handcrafted eight-bar harmony, two-bar motif memory, voice-leading and metrical accompaniment. Frozen model scores guide accepted pitches, durations and optional accompaniment counts. Section-aware drum grooves and per-loop music palettes are procedural.",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained."
+          },
+          "music_policy_is_trained": true,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "d9d2f356ebbec360adabd7d0649de1ee6dc78fd31bd277f5b2c85a9917e65ff7",
+          "chart_events_sha256": "2c107c6a455483e78eb2a83f2fcb66a97b86491c66fc957d92a72de6e98920ce",
+          "music_events_sha256": "24444c76160dfcbd76fa3d71655591f50728a7421348e8170e3050107c3739af",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 511,
+              "backbone_events": 511,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1045,
+            "background_events": 534,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 22,
+            "role_counts": {
+              "kick": 165,
+              "accent": 24,
+              "hat": 166,
+              "snare": 127,
+              "bass": 206,
+              "pad": 128,
+              "lead": 228,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 3.910777899902314,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1045,
+            "pre_limiter_peak": 0.8926587700843811,
+            "output_peak": 0.7127044200897217,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.568375,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 562,
+            "melodic_backbone_events": 180,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 483,
+            "percussion_encoded_events": 483,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 483,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 399,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 83,
+              "pitch_min": 65,
+              "pitch_max": 79,
+              "successive_intervals": 82,
+              "median_absolute_interval_semitones": 3.0,
+              "mean_absolute_interval_semitones": 3.231707317073171,
+              "octave_or_larger_intervals": 2,
+              "octave_or_larger_fraction": 0.024390243902439025,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 69,
+              "positions_present_in_both_bars": 14,
+              "matching_pitch_classes": 3,
+              "common_position_coverage": 0.2028985507246377,
+              "pitch_class_match_fraction": 0.21428571428571427,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 534,
+            "background_events_per_second": 5.21484375,
+            "background_role_counts": {
+              "bass": 111,
+              "pad": 128,
+              "lead": 143,
+              "hat": 75,
+              "snare": 26,
+              "kick": 50,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 562,
+              "melodic_events_per_second": 5.48828125,
+              "distinct_melodic_pitches": 22,
+              "pitch_class_entropy_bits": 2.4591444130060256,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.573033707865169
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3.0,
+            "lead_mean_interval_semitones": 3.231707317073171,
+            "lead_octave_jump_fraction": 0.024390243902439025,
+            "two_bar_pitch_class_recurrence": 0.21428571428571427,
+            "background_events_per_second": 5.21484375,
+            "background_duration_mean_steps": 5.573033707865169,
+            "melodic_events_per_second": 5.48828125,
+            "distinct_melodic_pitches": 22,
+            "pitch_class_entropy_bits": 2.4591444130060256,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed114514/learned/preview.wav",
+            "midi": "seed114514/learned/arrangement.mid",
+            "chart": "seed114514/learned/chart.osu",
+            "session": "seed114514/learned/session.json"
+          },
+          "file_sha256": {
+            "wav": "4458eb3691f9794595121418601c4694f9d7dd9e6a27b092f66e3bfe5c15c96d",
+            "midi": "bb50fff842fad607a859303f0a1956b07e01664a36b4196f6e85fda592a48d38",
+            "chart": "b954539d498b267280ea1d0e152ac4b9ce3a60952862c6102c130f6993d5f359",
+            "session": "6c98b3d331e28ff583f3263f5fcf380fd138ac472eeb6133f0e2672e028a17c0"
+          },
+          "music_model_predict_calls": 1024,
+          "music_model_decode_calls": 1024,
+          "rules_provider_calls": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "seed1919810",
+      "primary_comparison": true,
+      "bars": 64,
+      "config": {
+        "seed": 1919810,
+        "bpm": 150,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 5,
+        "hold_mode": "rice_hybrid",
+        "game_mode": "normal",
+        "music_style": "auto"
+      },
+      "source_chart_sha256": "4dba14a74596e9842d40b4b0027c4dd34c38aa4081e7999631df06f693686ad9",
+      "chart_audit": {
+        "status": "passed",
+        "errors": [],
+        "bars": 64,
+        "notes": 512,
+        "duration_seconds": 102.4,
+        "loops_represented": 1,
+        "lane_counts": [
+          124,
+          133,
+          133,
+          122
+        ],
+        "left_onset_share": 0.501953125,
+        "hold_fraction": 0.107421875,
+        "chord_onset_fraction": 0.18518518518518517,
+        "maximum_jack_run": 2,
+        "section_note_rate_hz": {
+          "intro": 2.9296875,
+          "buildup": 4.8046875,
+          "chorus": 7.34375,
+          "outro": 4.921875
+        },
+        "rejected_note_proposals": 0,
+        "scope": "Integer grid and explicit structural constraints, without human quality validation"
+      },
+      "matched_chart_and_style": true,
+      "arms": {
+        "rules_only": {
+          "provenance": {
+            "backend": "rules_only_music",
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "is_trained": false,
+            "training_performed": false,
+            "optimizer_steps": 0,
+            "rules_policy_version": "uniform_scores_fixed_optional_counts_v1",
+            "prediction_scores": "Uniform zero logits for pitch, duration and instrument family. No music model is loaded or called by this policy.",
+            "optional_count_rule": "One proposed event at phases 3 and 11 in chorus, zero elsewhere. Shared arrangement rules still supply their mandatory events and capacity limits.",
+            "history_usage": "The shared arranger records accepted music. This fixed score provider does not read its musical content.",
+            "context_steps": 128,
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "The same phrase_guided_v2 harmony, motif, groove, style, dynamics and voice constraints with uniform attribute scores and fixed optional-count proposals.",
+            "learned_outputs": "None for the music component",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained.",
+            "matched_shared_arranger": "LearnedArranger phrase_guided_v2",
+            "music_model_calls": 0
+          },
+          "music_policy_is_trained": false,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "4dba14a74596e9842d40b4b0027c4dd34c38aa4081e7999631df06f693686ad9",
+          "chart_events_sha256": "b423ccd3d9188bf6dd18f10a874be8fb7972b3d45fd5fb2180ae90e70e82e6dd",
+          "music_events_sha256": "be2db6d0af73ddbe5e469eb49be370b835dc4930039f5bc8ed9d8bf29201861d",
+          "music_plan_sha256": "a24660fda023cd90e711ae14d3c04f4c993b3b11bbbddc9c275aafcf08b18802",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 512,
+              "backbone_events": 512,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1053,
+            "background_events": 541,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 22,
+            "role_counts": {
+              "kick": 131,
+              "hat": 170,
+              "snare": 141,
+              "lead": 248,
+              "bass": 205,
+              "pad": 128,
+              "accent": 29,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 0.3127989999484271,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1053,
+            "pre_limiter_peak": 0.8051161766052246,
+            "output_peak": 0.6668873429298401,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.90875,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 581,
+            "melodic_backbone_events": 200,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 472,
+            "percussion_encoded_events": 472,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 472,
+            "percussion_drum_styles": [
+              "jazz_brushes"
+            ],
+            "percussion_velocity_adjustments": 390,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 105,
+              "pitch_min": 57,
+              "pitch_max": 71,
+              "successive_intervals": 104,
+              "median_absolute_interval_semitones": 4.0,
+              "mean_absolute_interval_semitones": 3.798076923076923,
+              "octave_or_larger_intervals": 2,
+              "octave_or_larger_fraction": 0.019230769230769232,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 91,
+              "positions_present_in_both_bars": 14,
+              "matching_pitch_classes": 1,
+              "common_position_coverage": 0.15384615384615385,
+              "pitch_class_match_fraction": 0.07142857142857142,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 541,
+            "background_events_per_second": 5.283203125,
+            "background_role_counts": {
+              "bass": 111,
+              "pad": 128,
+              "lead": 142,
+              "kick": 24,
+              "hat": 88,
+              "snare": 47,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 581,
+              "melodic_events_per_second": 5.673828125,
+              "distinct_melodic_pitches": 22,
+              "pitch_class_entropy_bits": 2.6401856474359366,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.576709796672828
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 4.0,
+            "lead_mean_interval_semitones": 3.798076923076923,
+            "lead_octave_jump_fraction": 0.019230769230769232,
+            "two_bar_pitch_class_recurrence": 0.07142857142857142,
+            "background_events_per_second": 5.283203125,
+            "background_duration_mean_steps": 5.576709796672828,
+            "melodic_events_per_second": 5.673828125,
+            "distinct_melodic_pitches": 22,
+            "pitch_class_entropy_bits": 2.6401856474359366,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed1919810/rules_only/preview.wav",
+            "midi": "seed1919810/rules_only/arrangement.mid",
+            "chart": "seed1919810/rules_only/chart.osu",
+            "session": "seed1919810/rules_only/session.json"
+          },
+          "file_sha256": {
+            "wav": "415a74bfb282f36fd2cf2c3e212b132203ea831bab1e664ef8d6afc310987bd7",
+            "midi": "cd3eef7f99e6352cf6b18242dcb09f5bad702ecdcfe3261282f48b8b329b173b",
+            "chart": "d53dc3be36f946243f8d543e9e84272ad88a13a08310d6495758eb5a30467e5c",
+            "session": "dec030731850a061781e3d6f59804233154bb721db8d0cc334c2460a744881a3"
+          },
+          "music_model_predict_calls": 0,
+          "music_model_decode_calls": 0,
+          "rules_provider_calls": 1024,
+          "passed": true
+        },
+        "learned": {
+          "provenance": {
+            "backend": "learned",
+            "checkpoint_path": "experiments/seed67_replication/music_seed67/best.pt",
+            "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+            "training_performed": true,
+            "is_trained": true,
+            "optimizer_steps": 5100,
+            "epoch": 20,
+            "training_seed": 67,
+            "prepared_dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+            "model_config": {
+              "d_model": 128,
+              "n_layers": 3,
+              "n_heads": 4,
+              "feedforward": 384,
+              "dropout": 0.1,
+              "context_steps": 128
+            },
+            "inference_device": "cpu",
+            "context_alignment": "bar boundary with previous accepted music",
+            "chart_roles": "preserved procedural roles",
+            "learned_outputs": "Frozen-model pitch scores, sampled bounded bass/lead accompaniment durations and optional accompaniment counts. Background rhythm, roles, sustained pad durations, harmony, motif guidance and dynamics are procedural.",
+            "instrument_policy": "three planned melodic programs per loop, fixed backbone percussion assignments",
+            "timing_scope": "Exact symbolic chart onsets and hold releases. Acoustic attacks are measured separately.",
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "Handcrafted eight-bar harmony, two-bar motif memory, voice-leading and metrical accompaniment. Frozen model scores guide accepted pitches, durations and optional accompaniment counts. Section-aware drum grooves and per-loop music palettes are procedural.",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained."
+          },
+          "music_policy_is_trained": true,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "4dba14a74596e9842d40b4b0027c4dd34c38aa4081e7999631df06f693686ad9",
+          "chart_events_sha256": "b423ccd3d9188bf6dd18f10a874be8fb7972b3d45fd5fb2180ae90e70e82e6dd",
+          "music_events_sha256": "ab095ddc22457d3a5e4aa0e743745169b4193fffaa781e4432abc66926398dcb",
+          "music_plan_sha256": "a24660fda023cd90e711ae14d3c04f4c993b3b11bbbddc9c275aafcf08b18802",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 512,
+              "backbone_events": 512,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1053,
+            "background_events": 541,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 7,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 21,
+            "role_counts": {
+              "kick": 131,
+              "hat": 170,
+              "snare": 141,
+              "lead": 248,
+              "bass": 205,
+              "pad": 128,
+              "accent": 29,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 3.7912630999926478,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 103.4,
+            "events": 1053,
+            "pre_limiter_peak": 0.703967273235321,
+            "output_peak": 0.6068799495697021,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 102.90875,
+            "maximum_scheduling_rounding_error_ms": 0.0,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 400000,
+            "encoded_bpm": 150.0,
+            "requested_bpm": 150,
+            "bpm_quantization_error": 0.0,
+            "melodic_source_events": 581,
+            "melodic_backbone_events": 200,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 472,
+            "percussion_encoded_events": 472,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 472,
+            "percussion_drum_styles": [
+              "jazz_brushes"
+            ],
+            "percussion_velocity_adjustments": 390,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 105,
+              "pitch_min": 57,
+              "pitch_max": 71,
+              "successive_intervals": 104,
+              "median_absolute_interval_semitones": 3.0,
+              "mean_absolute_interval_semitones": 3.1153846153846154,
+              "octave_or_larger_intervals": 1,
+              "octave_or_larger_fraction": 0.009615384615384616,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 91,
+              "positions_present_in_both_bars": 14,
+              "matching_pitch_classes": 4,
+              "common_position_coverage": 0.15384615384615385,
+              "pitch_class_match_fraction": 0.2857142857142857,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 541,
+            "background_events_per_second": 5.283203125,
+            "background_role_counts": {
+              "bass": 111,
+              "pad": 128,
+              "lead": 142,
+              "kick": 24,
+              "hat": 88,
+              "snare": 47,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 581,
+              "melodic_events_per_second": 5.673828125,
+              "distinct_melodic_pitches": 21,
+              "pitch_class_entropy_bits": 2.4889684671047334,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 5.432532347504621
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3.0,
+            "lead_mean_interval_semitones": 3.1153846153846154,
+            "lead_octave_jump_fraction": 0.009615384615384616,
+            "two_bar_pitch_class_recurrence": 0.2857142857142857,
+            "background_events_per_second": 5.283203125,
+            "background_duration_mean_steps": 5.432532347504621,
+            "melodic_events_per_second": 5.673828125,
+            "distinct_melodic_pitches": 21,
+            "pitch_class_entropy_bits": 2.4889684671047334,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "seed1919810/learned/preview.wav",
+            "midi": "seed1919810/learned/arrangement.mid",
+            "chart": "seed1919810/learned/chart.osu",
+            "session": "seed1919810/learned/session.json"
+          },
+          "file_sha256": {
+            "wav": "abcb8d28b32b428737788f0097afe4697a9adf2c216fccc0660527ff53dd0a98",
+            "midi": "0505007f6cba7ed3791e361b08c27595c1c94d9c859d210baa8745c88c4729c0",
+            "chart": "d53dc3be36f946243f8d543e9e84272ad88a13a08310d6495758eb5a30467e5c",
+            "session": "7c2c6a66a8725ffb43275e74873339ff74bfc90da7aaca23e3b1b40f1ee1950b"
+          },
+          "music_model_predict_calls": 1024,
+          "music_model_decode_calls": 1024,
+          "rules_provider_calls": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "stamina_boundary",
+      "primary_comparison": false,
+      "bars": 64,
+      "config": {
+        "seed": 114514,
+        "bpm": 280,
+        "ticks_per_beat": 480,
+        "beats_per_bar": 4,
+        "bars_per_section": 16,
+        "max_chord": 2,
+        "subdivisions_per_beat": 4,
+        "min_lane_interval_ms": 120,
+        "max_jack_run": 2,
+        "history_beats": 16,
+        "max_hold_beats": 2,
+        "difficulty": 10,
+        "hold_mode": "ln_hybrid",
+        "game_mode": "stamina",
+        "music_style": "auto"
+      },
+      "source_chart_sha256": "2c42886ab1a5db619e0ec53307ed0b0ba32e73ee3e0d53a33ad22028f3fc0664",
+      "chart_audit": {
+        "status": "passed",
+        "errors": [],
+        "bars": 64,
+        "notes": 490,
+        "duration_seconds": 54.857142857142854,
+        "loops_represented": 1,
+        "lane_counts": [
+          117,
+          122,
+          126,
+          125
+        ],
+        "left_onset_share": 0.48775510204081635,
+        "hold_fraction": 0.6,
+        "chord_onset_fraction": 0.30319148936170215,
+        "maximum_jack_run": 2,
+        "section_note_rate_hz": {
+          "intro": 4.447916666666667,
+          "buildup": 7.4375,
+          "chorus": 11.921875
+        },
+        "rejected_note_proposals": 0,
+        "scope": "Integer grid and explicit structural constraints, without human quality validation"
+      },
+      "matched_chart_and_style": true,
+      "arms": {
+        "rules_only": {
+          "provenance": {
+            "backend": "rules_only_music",
+            "checkpoint_path": null,
+            "checkpoint_sha256": null,
+            "is_trained": false,
+            "training_performed": false,
+            "optimizer_steps": 0,
+            "rules_policy_version": "uniform_scores_fixed_optional_counts_v1",
+            "prediction_scores": "Uniform zero logits for pitch, duration and instrument family. No music model is loaded or called by this policy.",
+            "optional_count_rule": "One proposed event at phases 3 and 11 in chorus, zero elsewhere. Shared arrangement rules still supply their mandatory events and capacity limits.",
+            "history_usage": "The shared arranger records accepted music. This fixed score provider does not read its musical content.",
+            "context_steps": 128,
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "The same phrase_guided_v2 harmony, motif, groove, style, dynamics and voice constraints with uniform attribute scores and fixed optional-count proposals.",
+            "learned_outputs": "None for the music component",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained.",
+            "matched_shared_arranger": "LearnedArranger phrase_guided_v2",
+            "music_model_calls": 0
+          },
+          "music_policy_is_trained": false,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "2c42886ab1a5db619e0ec53307ed0b0ba32e73ee3e0d53a33ad22028f3fc0664",
+          "chart_events_sha256": "ad179f55632bfadad41c3e64f8afa89b5f7f0a3f5e6bbc819427e97d0c94d6be",
+          "music_events_sha256": "f11435427259a656034ab1cdd3432009d5f4effb61e900e1b1e1efe521a5e92d",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 490,
+              "backbone_events": 490,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1185,
+            "background_events": 695,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 8,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 22,
+            "role_counts": {
+              "lead": 328,
+              "bass": 265,
+              "snare": 113,
+              "kick": 157,
+              "pad": 128,
+              "hat": 177,
+              "accent": 16,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 0.34309370000846684,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 55.857125,
+            "events": 1185,
+            "pre_limiter_peak": 1.0288670063018799,
+            "output_peak": 0.7734535336494446,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 55.37195833333333,
+            "maximum_scheduling_rounding_error_ms": 0.017857142857735653,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 214286,
+            "encoded_bpm": 279.9996266671644,
+            "requested_bpm": 280,
+            "bpm_quantization_error": -0.00037333283557927643,
+            "melodic_source_events": 721,
+            "melodic_backbone_events": 357,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 464,
+            "percussion_encoded_events": 464,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 464,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 296,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 156,
+              "pitch_min": 65,
+              "pitch_max": 79,
+              "successive_intervals": 155,
+              "median_absolute_interval_semitones": 3,
+              "mean_absolute_interval_semitones": 3.0903225806451613,
+              "octave_or_larger_intervals": 0,
+              "octave_or_larger_fraction": 0.0,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 126,
+              "positions_present_in_both_bars": 30,
+              "matching_pitch_classes": 4,
+              "common_position_coverage": 0.23809523809523808,
+              "pitch_class_match_fraction": 0.13333333333333333,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 695,
+            "background_events_per_second": 12.669270833333334,
+            "background_role_counts": {
+              "kick": 122,
+              "bass": 78,
+              "pad": 128,
+              "lead": 158,
+              "hat": 132,
+              "snare": 76,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 721,
+              "melodic_events_per_second": 13.143229166666668,
+              "distinct_melodic_pitches": 22,
+              "pitch_class_entropy_bits": 2.576803461632957,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 4.474820143884892
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 3,
+            "lead_mean_interval_semitones": 3.0903225806451613,
+            "lead_octave_jump_fraction": 0.0,
+            "two_bar_pitch_class_recurrence": 0.13333333333333333,
+            "background_events_per_second": 12.669270833333334,
+            "background_duration_mean_steps": 4.474820143884892,
+            "melodic_events_per_second": 13.143229166666668,
+            "distinct_melodic_pitches": 22,
+            "pitch_class_entropy_bits": 2.576803461632957,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "stamina_boundary/rules_only/preview.wav",
+            "midi": "stamina_boundary/rules_only/arrangement.mid",
+            "chart": "stamina_boundary/rules_only/chart.osu",
+            "session": "stamina_boundary/rules_only/session.json"
+          },
+          "file_sha256": {
+            "wav": "3593c9e0aae76ef7abc720582091f8625db3605bd24d1d5a3d7d7cac0352bbc9",
+            "midi": "d3396faf1bbb4bbaf6bc06f5170c54a17a4abc22cc3c7fc02c76a2fe1eaa7560",
+            "chart": "3b6a7df3e916807fc0545328de43ead58f37c580340dba2389a8e275d2075bf9",
+            "session": "74feb335b069d95eab532c8fb04bbc9cdd877d43225d22752719a4e021cfc0df"
+          },
+          "music_model_predict_calls": 0,
+          "music_model_decode_calls": 0,
+          "rules_provider_calls": 1024,
+          "passed": true
+        },
+        "learned": {
+          "provenance": {
+            "backend": "learned",
+            "checkpoint_path": "experiments/seed67_replication/music_seed67/best.pt",
+            "checkpoint_sha256": "c70467a5d3f3e7ff2eff62db22ed62b7dcac4f37ec5c88d9a606db476b255981",
+            "training_performed": true,
+            "is_trained": true,
+            "optimizer_steps": 5100,
+            "epoch": 20,
+            "training_seed": 67,
+            "prepared_dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+            "model_config": {
+              "d_model": 128,
+              "n_layers": 3,
+              "n_heads": 4,
+              "feedforward": 384,
+              "dropout": 0.1,
+              "context_steps": 128
+            },
+            "inference_device": "cpu",
+            "context_alignment": "bar boundary with previous accepted music",
+            "chart_roles": "preserved procedural roles",
+            "learned_outputs": "Frozen-model pitch scores, sampled bounded bass/lead accompaniment durations and optional accompaniment counts. Background rhythm, roles, sustained pad durations, harmony, motif guidance and dynamics are procedural.",
+            "instrument_policy": "three planned melodic programs per loop, fixed backbone percussion assignments",
+            "timing_scope": "Exact symbolic chart onsets and hold releases. Acoustic attacks are measured separately.",
+            "arrangement_policy": "phrase_guided",
+            "arrangement_policy_version": "phrase_guided_v2",
+            "arrangement_policy_training": false,
+            "arrangement_policy_description": "Handcrafted eight-bar harmony, two-bar motif memory, voice-leading and metrical accompaniment. Frozen model scores guide accepted pitches, durations and optional accompaniment counts. Section-aware drum grooves and per-loop music palettes are procedural.",
+            "drum_policy": "Section-aware prominent grooves and positive-gain supporting chart percussion. The loop music style selects a matching drum kit and groove family. All chart-linked drum onsets, releases, roles and source velocities are retained."
+          },
+          "music_policy_is_trained": true,
+          "music_training_performed_during_comparison": false,
+          "source_chart_sha256": "2c42886ab1a5db619e0ec53307ed0b0ba32e73ee3e0d53a33ad22028f3fc0664",
+          "chart_events_sha256": "ad179f55632bfadad41c3e64f8afa89b5f7f0a3f5e6bbc819427e97d0c94d6be",
+          "music_events_sha256": "7ed9b4999cd1611a14462cc8a6614c6d943e4377fa4352bc9fd0aacdcd12abc9",
+          "music_plan_sha256": "1934c813793b2b570f6df6c798acb0707059de98e347db4e181eeec5cc112c0d",
+          "music_audit": {
+            "passed": true,
+            "errors": [],
+            "backbone": {
+              "passed": true,
+              "chart_notes": 490,
+              "backbone_events": 490,
+              "errors": [],
+              "missing": [],
+              "scope": "Symbolic scheduling identity only. Acoustic onset accuracy is a separate measurement."
+            },
+            "music_events": 1185,
+            "background_events": 695,
+            "duplicate_background_events": 0,
+            "peak_symbolic_voices": 8,
+            "peak_background_voices": 6,
+            "distinct_melodic_pitches": 22,
+            "role_counts": {
+              "lead": 328,
+              "bass": 265,
+              "snare": 113,
+              "kick": 157,
+              "pad": 128,
+              "hat": 177,
+              "accent": 16,
+              "crash": 1
+            },
+            "chart_events_unchanged": true,
+            "maximum_anchor_onset_error_ms": 0.0,
+            "hold_end_alignment_exact": true,
+            "scope": "Exact symbolic event correspondence. Audible attacks are measured separately."
+          },
+          "generation_seconds": 3.8224106999114156,
+          "audio": {
+            "sample_rate": 24000,
+            "seconds": 55.857125,
+            "events": 1185,
+            "pre_limiter_peak": 1.0267646312713623,
+            "output_peak": 0.7726075053215027,
+            "clipped_pcm_samples": 0,
+            "truncated_voice_samples": 0,
+            "latest_voice_end_seconds": 55.37195833333333,
+            "maximum_scheduling_rounding_error_ms": 0.017857142857735653,
+            "timing_scope": "Scheduling quantization, not detected or perceived attack accuracy",
+            "renderer": "procedural additive and noise synthesizer"
+          },
+          "midi": {
+            "tracks": 13,
+            "tempo_microseconds_per_beat": 214286,
+            "encoded_bpm": 279.9996266671644,
+            "requested_bpm": 280,
+            "bpm_quantization_error": -0.00037333283557927643,
+            "melodic_source_events": 721,
+            "melodic_backbone_events": 357,
+            "melodic_events_preserved": true,
+            "melodic_preservation_scope": "Every symbolic melodic onset, pitch, velocity and duration is preserved",
+            "channels_used_zero_based": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "percussion_source_events": 464,
+            "percussion_encoded_events": 464,
+            "percussion_simultaneous_events_merged": 0,
+            "percussion_note_durations_shortened": 0,
+            "percussion_kit_events": 464,
+            "percussion_drum_styles": [
+              "lofi"
+            ],
+            "percussion_velocity_adjustments": 296,
+            "percussion_velocity_clamps": 0,
+            "percussion_kit_policy": "Kit-event drum_gain is encoded into MIDI velocity, bounded to 1 through 127. Custom procedural kit timbres are available in WAV and browser playback. Standard MIDI uses the playback device's General MIDI percussion sounds.",
+            "percussion_policy": "Channel 9 merges equal-pitch simultaneous triggers and ends an overlapping equal-pitch drum note at its next trigger. Distinct percussion onset times are preserved. JSON and WAV retain every source event."
+          },
+          "structure": {
+            "lead_contour": {
+              "onset_groups": 156,
+              "pitch_min": 65,
+              "pitch_max": 79,
+              "successive_intervals": 155,
+              "median_absolute_interval_semitones": 2,
+              "mean_absolute_interval_semitones": 2.1870967741935483,
+              "octave_or_larger_intervals": 1,
+              "octave_or_larger_fraction": 0.0064516129032258064,
+              "definition": "Highest backbone lead pitch at each onset, with consecutive intervals within the same loop palette"
+            },
+            "two_bar_recurrence": {
+              "bar_pairs": 32,
+              "positions_present_in_either_bar": 126,
+              "positions_present_in_both_bars": 30,
+              "matching_pitch_classes": 5,
+              "common_position_coverage": 0.23809523809523808,
+              "pitch_class_match_fraction": 0.16666666666666666,
+              "definition": "Compare bars 1 with 3 and 2 with 4 in each four-bar group within a section and palette, using the highest backbone lead pitch at shared onset positions",
+              "interpretation": "Exact pitch-class recurrence is descriptive. Chord-relative motif variations can change pitch class, and repeated notes alone do not establish coherent phrasing."
+            },
+            "background_events": 695,
+            "background_events_per_second": 12.669270833333334,
+            "background_role_counts": {
+              "kick": 122,
+              "bass": 78,
+              "pad": 128,
+              "lead": 158,
+              "hat": 132,
+              "snare": 76,
+              "crash": 1
+            },
+            "scope": "Structural diagnostics of these generated streams. They do not measure musical enjoyment or generalize to unseen seeds.",
+            "diversity": {
+              "melodic_events": 721,
+              "melodic_events_per_second": 13.143229166666668,
+              "distinct_melodic_pitches": 22,
+              "pitch_class_entropy_bits": 2.467651372604826,
+              "unique_melodic_bar_signatures": 64,
+              "unique_melodic_bar_fraction": 1.0,
+              "definition": "Melodic event pitch-class entropy and exact per-bar signatures of relative onset, duration, role and pitch. These measures describe variety, not quality."
+            },
+            "background_duration_mean_steps": 4.405755395683453
+          },
+          "metrics": {
+            "lead_median_interval_semitones": 2,
+            "lead_mean_interval_semitones": 2.1870967741935483,
+            "lead_octave_jump_fraction": 0.0064516129032258064,
+            "two_bar_pitch_class_recurrence": 0.16666666666666666,
+            "background_events_per_second": 12.669270833333334,
+            "background_duration_mean_steps": 4.405755395683453,
+            "melodic_events_per_second": 13.143229166666668,
+            "distinct_melodic_pitches": 22,
+            "pitch_class_entropy_bits": 2.467651372604826,
+            "unique_melodic_bar_fraction": 1.0
+          },
+          "files": {
+            "wav": "stamina_boundary/learned/preview.wav",
+            "midi": "stamina_boundary/learned/arrangement.mid",
+            "chart": "stamina_boundary/learned/chart.osu",
+            "session": "stamina_boundary/learned/session.json"
+          },
+          "file_sha256": {
+            "wav": "1c44fa220d4c11df2a4f4c8b4d44717fbcdba711d44fa9407db98db96feda8a9",
+            "midi": "875fbff51f6ab43c7f1b2a4fe2adba093eb8c49f27210f5150ac0dd69245234e",
+            "chart": "3b6a7df3e916807fc0545328de43ead58f37c580340dba2389a8e275d2075bf9",
+            "session": "d28d21ca82fcf4aa4b7119ad1cbc7bd206942e43ebfe4e7eabbb857638519b3f"
+          },
+          "music_model_predict_calls": 1024,
+          "music_model_decode_calls": 1024,
+          "rules_provider_calls": 0,
+          "passed": true
+        }
+      },
+      "passed": true
+    }
+  ],
+  "primary_summary": {
+    "lead_median_interval_semitones": {
+      "rules_only": {
+        "n": 3,
+        "mean": 3.3333333333333335,
+        "sample_standard_deviation": 0.5773502691896257
+      },
+      "learned": {
+        "n": 3,
+        "mean": 3.0,
+        "sample_standard_deviation": 0.0
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": -0.3333333333333333,
+        "sample_standard_deviation": 0.5773502691896257
+      }
+    },
+    "lead_mean_interval_semitones": {
+      "rules_only": {
+        "n": 3,
+        "mean": 3.4796573404494313,
+        "sample_standard_deviation": 0.34298089698877493
+      },
+      "learned": {
+        "n": 3,
+        "mean": 3.050972391725411,
+        "sample_standard_deviation": 0.22012629609320475
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": -0.4286849487240203,
+        "sample_standard_deviation": 0.22016079118151757
+      }
+    },
+    "lead_octave_jump_fraction": {
+      "rules_only": {
+        "n": 3,
+        "mean": 0.006410256410256411,
+        "sample_standard_deviation": 0.011102889792108188
+      },
+      "learned": {
+        "n": 3,
+        "mean": 0.011335209505941213,
+        "sample_standard_deviation": 0.012285737570278373
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": 0.004924953095684803,
+        "sample_standard_deviation": 0.01752960538543514
+      }
+    },
+    "two_bar_pitch_class_recurrence": {
+      "rules_only": {
+        "n": 3,
+        "mean": 0.15238095238095237,
+        "sample_standard_deviation": 0.11635039736067253
+      },
+      "learned": {
+        "n": 3,
+        "mean": 0.21666666666666665,
+        "sample_standard_deviation": 0.06788846394944406
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": 0.06428571428571428,
+        "sample_standard_deviation": 0.14339185642774807
+      }
+    },
+    "background_events_per_second": {
+      "rules_only": {
+        "n": 3,
+        "mean": 5.257161458333333,
+        "sample_standard_deviation": 0.03697205954297053
+      },
+      "learned": {
+        "n": 3,
+        "mean": 5.257161458333333,
+        "sample_standard_deviation": 0.03697205954297053
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": 0.0,
+        "sample_standard_deviation": 0.0
+      }
+    },
+    "background_duration_mean_steps": {
+      "rules_only": {
+        "n": 3,
+        "mean": 5.613917830684534,
+        "sample_standard_deviation": 0.06352355104100252
+      },
+      "learned": {
+        "n": 3,
+        "mean": 5.484571401172646,
+        "sample_standard_deviation": 0.07700745474599262
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": -0.12934642951188824,
+        "sample_standard_deviation": 0.014974628304759824
+      }
+    },
+    "melodic_events_per_second": {
+      "rules_only": {
+        "n": 3,
+        "mean": 5.595703125,
+        "sample_standard_deviation": 0.09618025197066508
+      },
+      "learned": {
+        "n": 3,
+        "mean": 5.595703125,
+        "sample_standard_deviation": 0.09618025197066508
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": 0.0,
+        "sample_standard_deviation": 0.0
+      }
+    },
+    "distinct_melodic_pitches": {
+      "rules_only": {
+        "n": 3,
+        "mean": 21.666666666666668,
+        "sample_standard_deviation": 0.5773502691896257
+      },
+      "learned": {
+        "n": 3,
+        "mean": 21.333333333333332,
+        "sample_standard_deviation": 0.5773502691896257
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": -0.3333333333333333,
+        "sample_standard_deviation": 1.1547005383792515
+      }
+    },
+    "pitch_class_entropy_bits": {
+      "rules_only": {
+        "n": 3,
+        "mean": 2.5833860739932724,
+        "sample_standard_deviation": 0.049334734108467684
+      },
+      "learned": {
+        "n": 3,
+        "mean": 2.4182076140432054,
+        "sample_standard_deviation": 0.0978756489201216
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": -0.16517845995006683,
+        "sample_standard_deviation": 0.08100254911014806
+      }
+    },
+    "unique_melodic_bar_fraction": {
+      "rules_only": {
+        "n": 3,
+        "mean": 1.0,
+        "sample_standard_deviation": 0.0
+      },
+      "learned": {
+        "n": 3,
+        "mean": 1.0,
+        "sample_standard_deviation": 0.0
+      },
+      "paired_learned_minus_rules": {
+        "n": 3,
+        "mean": 0.0,
+        "sample_standard_deviation": 0.0
+      }
+    }
+  },
+  "primary_seed_count": 3,
+  "human_evaluation_performed": false,
+  "listening_quality_measured": false,
+  "scope": "Automatic structural measurements under matched charts and shared arrangement rules. Differences cannot establish musical preference or generator superiority.",
+  "passed": true
+}

@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-12-11T19:59:58.791812+00:00",
+  "all_finite": true,
+  "checkpoints": [
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed20261211\\best.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    },
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed20261211\\latest.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    },
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed114514\\best.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    },
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed114514\\latest.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    },
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed1919810\\best.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    },
+    {
+      "checkpoint": "artifacts\\lstm_comparison_20261211\\lstm_seed1919810\\latest.pt",
+      "model_tensors": 57,
+      "optimizer_tensors": 171,
+      "all_finite": true,
+      "epoch": 20,
+      "steps": 5100
+    }
+  ],
+  "training_process_exit": -1073740791,
+  "exit_scope": "Native process exit occurred after all three training summaries and checkpoint reload checks were written. Independent validation replay follows."
+}

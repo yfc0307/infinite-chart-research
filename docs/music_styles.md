@@ -38,7 +38,7 @@ The kits are style-inspired synthesizers. They are not recordings of acoustic ki
 
 Choose **Music style** before starting a player session. Stop to change the selection. The active loop style appears with the current musical palette in Debug view.
 
-`phrase_guided` now selects policy version `phrase_guided_v2`. The prior melodic arrangement is available as `phrase_guided_v1`, and `model_only` retains the original learned sampling. No checkpoint is retrained by changing the policy.
+`phrase_guided` now selects policy version `phrase_guided_v2`. The prior melodic arrangement is available as `phrase_guided_v1`, and `model_only` uses scale-constrained model sampling. No checkpoint is retrained by changing the policy.
 
 ```bash
 python -m infinite_chart.cli serve --arrangement-policy phrase_guided
@@ -63,6 +63,6 @@ The runtime audit covers 432 bars across eleven conditions. It checks all nine n
 
 Across the nine named-style runtime cases, realized prominent drum hits average 1.0 to 1.25 per intro bar, 5.25 to 6.125 during buildup, 9.125 to 16.125 during chorus and 3.125 during outro. Outro activity tapers within the section. These counts exclude quiet supporting anchors and describe the tested seed and configurations.
 
-The prior `phrase_guided_v1` path reproduces all 933 music events in its 64-bar reference and the previous WAV byte-for-byte. Frozen checkpoint hashes remain unchanged. Historical training and prediction results are preserved separately from these procedural arrangement checks.
+The prior `phrase_guided_v1` path reproduces all 933 music events in its 64-bar reference and the previous WAV byte-for-byte. Frozen checkpoint hashes remain unchanged. Recorded training and prediction results are preserved separately from these procedural arrangement checks.
 
 The [portable validation report](../experiments/drum_style_validation.json) contains the recorded checks and ten-version preview comparison. Preview media are generated locally and are not bundled in the repository.

@@ -1,0 +1,126 @@
+{
+  "split": "validation",
+  "training_complete": true,
+  "test_evaluated": false,
+  "protocol_sha256": "942719787d69983dfc9cbe59f1529fa417c6a149a7aa493a2503d189d246909a",
+  "runs": [
+    {
+      "variant": "chart_structure",
+      "seed": 20261211,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.347900461069571,
+      "song_macro_loss": 5.377448299581952,
+      "background_f1": 0.46417828685258966,
+      "anchor_pitch_accuracy": 0.5260913510131395,
+      "seconds": 150.66676989989355,
+      "checkpoint_reload_verified": true
+    },
+    {
+      "variant": "music_history",
+      "seed": 20261211,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.874784679384455,
+      "song_macro_loss": 5.914502768683298,
+      "background_f1": 0.447224813666777,
+      "anchor_pitch_accuracy": 0.4359050873562112,
+      "seconds": 140.55182250007056,
+      "checkpoint_reload_verified": true
+    },
+    {
+      "variant": "chart_structure",
+      "seed": 114514,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.3812295884493535,
+      "song_macro_loss": 5.419285333249541,
+      "background_f1": 0.45738274955474517,
+      "anchor_pitch_accuracy": 0.5234441930981374,
+      "seconds": 142.15674800006673,
+      "checkpoint_reload_verified": true
+    },
+    {
+      "variant": "music_history",
+      "seed": 114514,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.9067420738608005,
+      "song_macro_loss": 5.951768229398977,
+      "background_f1": 0.444466740746129,
+      "anchor_pitch_accuracy": 0.4334023198729364,
+      "seconds": 142.92232560017146,
+      "checkpoint_reload_verified": true
+    },
+    {
+      "variant": "chart_structure",
+      "seed": 1919810,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.351353321109487,
+      "song_macro_loss": 5.382591558325193,
+      "background_f1": 0.46052159807720366,
+      "anchor_pitch_accuracy": 0.5265726524522308,
+      "seconds": 142.5395043999888,
+      "checkpoint_reload_verified": true
+    },
+    {
+      "variant": "music_history",
+      "seed": 1919810,
+      "selected_epoch": 20,
+      "steps": 5100,
+      "loss": 5.8842588958927795,
+      "song_macro_loss": 5.928271057853353,
+      "background_f1": 0.44431904061095423,
+      "anchor_pitch_accuracy": 0.43319054723973627,
+      "seconds": 146.8232466999907,
+      "checkpoint_reload_verified": true
+    }
+  ],
+  "mean_and_sample_sd": {
+    "chart_structure": {
+      "loss": {
+        "mean": 5.360161123542804,
+        "sample_sd": 0.018327321701566146
+      },
+      "song_macro_loss": {
+        "mean": 5.393108397052229,
+        "sample_sd": 0.022815285865699836
+      },
+      "background_f1": {
+        "mean": 0.4606942114948462,
+        "sample_sd": 0.0034010554737553995
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.5253693988545026,
+        "sample_sd": 0.0016845550368195478
+      },
+      "seconds": {
+        "mean": 145.12100743331635,
+        "sample_sd": 4.806582633971103
+      }
+    },
+    "music_history": {
+      "loss": {
+        "mean": 5.888595216379345,
+        "sample_sd": 0.01641406476016348
+      },
+      "song_macro_loss": {
+        "mean": 5.931514018645209,
+        "sample_sd": 0.01884320133658515
+      },
+      "background_f1": {
+        "mean": 0.44533686500795344,
+        "sample_sd": 0.001636678476747351
+      },
+      "anchor_pitch_accuracy": {
+        "mean": 0.4341659848229613,
+        "sample_sd": 0.0015098245354710248
+      },
+      "seconds": {
+        "mean": 143.4324649334109,
+        "sample_sd": 3.166681540402272
+      }
+    }
+  }
+}

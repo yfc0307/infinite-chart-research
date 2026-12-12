@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-12-11T21:41:09.867606+00:00",
+  "unit_tests_passed": 13,
+  "combined_smoke_outer_exit_code": 1,
+  "combined_smoke_training_checks_passed": true,
+  "smoke_replay": {
+    "native_exit_code": 0,
+    "finished_utc": "2026-12-11T21:28:40.3809181Z"
+  },
+  "training": {
+    "chart": {
+      "finished_utc": "2026-12-11T21:29:38.9753733Z",
+      "native_exit_code": 0,
+      "condition": "chart"
+    },
+    "music": {
+      "condition": "music",
+      "native_exit_code": 0,
+      "finished_utc": "2026-12-11T21:32:14.2044493Z"
+    },
+    "music_history": {
+      "native_exit_code": 0,
+      "condition": "music_history",
+      "finished_utc": "2026-12-11T21:34:52.7814611Z"
+    },
+    "chart_structure": {
+      "condition": "chart_structure",
+      "finished_utc": "2026-12-11T21:37:27.6811624Z",
+      "native_exit_code": 0
+    },
+    "lstm": {
+      "finished_utc": "2026-12-11T21:40:35.3435397Z",
+      "condition": "lstm",
+      "native_exit_code": -1073740791
+    }
+  },
+  "selected_checkpoint_finite_audit_passed": true,
+  "new_test_evaluated": true,
+  "shutdown_interpretation": "All five training completion records and finite audits were saved. The LSTM process then returned a native shutdown failure. Independent validation is evaluated separately.",
+  "independent_validation": {
+    "finished_utc": "2026-12-11T21:41:36.7962175Z",
+    "native_exit_code": 0
+  },
+  "independent_validation_metrics_match_exactly": true,
+  "test_authorized_after_validation_audit": true,
+  "test_evaluation": {
+    "finished_utc": "2026-12-11T21:48:21.0939354Z",
+    "native_exit_code": 0
+  },
+  "test_metadata_enrichment": {
+    "native_exit_code": 0,
+    "finished_utc": "2026-12-11T21:48:33.9233060Z"
+  },
+  "post_test_tuning": false
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "lstm_selected_before_test",
+  "created_utc": "2026-12-11T19:59:58.899881+00:00",
+  "training_protocol_sha256": "d7f291b528633fd4ac428a69658687b1ba4ab01a7153e98d1b651231bb0ce7cf",
+  "analysis_protocol_sha256": "398c3c2fbf20b355d8cab38f3ba456615cd7e52fd94048baa34273a7594ddba3",
+  "dataset_sha256": "a26a6a737ce485dff3bb31f922bd1c4b925a819f203099ce2efc2755b166436e",
+  "source_sha256": {
+    "lstm_music_comparison.py": "5331daff3ed23e187166b7f21ee0ed39ab7ecef93c64fac2e0d8bd70a10e0346",
+    "conditioning_comparison.py": "db820f44611f1432ef5ab42761f669e4146c203dabd1802a58ce09a341c76c06",
+    "music_model.py": "f469b8116821657e3a3d3051ac5da5902989de7fcb345381450fdde453fee15f",
+    "music_schema.py": "b412cec57314c575973e5b10465e32d1991ff73d807e2a9c504db5a1dcfc40c3",
+    "train_music.py": "a3005ace1955bd1665ece1017076610a78c343e6c504f19295946265bc31a270",
+    "train_chart.py": "fdfc61ef81b2814f5f4cf89364590e3f85b43ed38d2aa211dc83b851623353d3",
+    "chart_model.py": "37e90c6cc168309d5f76c884be0f8cac7bee4efe068ee004c51e01f32abb96ef",
+    "lstm_comparison_analysis.py": "1305cb4898e2fd385600c521453b9dc160a80edb11fe836ede64cfade34322ea"
+  },
+  "selected": [
+    {
+      "name": "lstm_seed20261211",
+      "kind": "lstm",
+      "seed": 20261211,
+      "variant": "chart_structure",
+      "checkpoint": "lstm_seed20261211/best.pt",
+      "sha256": "17320efc80204ee95b6a06d5e6c013ffa81d3c7740d466798b10732b5fc53ded",
+      "selected_epoch": 20
+    },
+    {
+      "name": "lstm_seed114514",
+      "kind": "lstm",
+      "seed": 114514,
+      "variant": "chart_structure",
+      "checkpoint": "lstm_seed114514/best.pt",
+      "sha256": "540ea9504206e2f4844efa21de5b8120fabaed9d816fa8917f7e0ad5e6ee4682",
+      "selected_epoch": 20
+    },
+    {
+      "name": "lstm_seed1919810",
+      "kind": "lstm",
+      "seed": 1919810,
+      "variant": "chart_structure",
+      "checkpoint": "lstm_seed1919810/best.pt",
+      "sha256": "008294b46682bac3ec7f09e1301bbfb0aed5463743f0b58886f27abbce60b09c",
+      "selected_epoch": 20
+    }
+  ],
+  "test_data_accessed": false
+}

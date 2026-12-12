@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-11T21:44:40.329847+00:00",
+  "source_sha256": "fa86636e0d8934619a07d69f95c7594a0bfba4850432e5c93f1c89d1bc2abfc6",
+  "selection_sha256": "4ec1de74f52f72717ae2adbe22f54aad3404702f3c58548170c94fa82d741dcb",
+  "conditions": [
+    "music_history",
+    "chart_structure"
+  ],
+  "runtime_evidence": {
+    "selected_device_auto": "cuda",
+    "cuda_available": true,
+    "cuda_bf16_supported": true,
+    "device_name": "NVIDIA GeForce RTX 5070 Ti",
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8"
+  },
+  "checkpoints": {
+    "music_history": {
+      "checkpoint_sha256": "6ed698983f7df45c74119ab14dbab370d2c658ea2849883085cc8de948b7b06a",
+      "config_sha256": "2aa100ad4bbed41d9d4070822053955c62c7f97ffbef6254f3c6396176cefeff",
+      "checkpoint_precision": "bfloat16"
+    },
+    "chart_structure": {
+      "checkpoint_sha256": "458d3b3c3bb2c394b26155ccb08d3fb04cf0937636c2dfbe8497ee132b17e698",
+      "config_sha256": "4696911bebd56f00b439ea82d5b64ce5eb6583ee6e6fef7f7bf8c845a120a2f4",
+      "checkpoint_precision": "bfloat16"
+    }
+  },
+  "policy": "The unchanged evaluator selects auto device and enables bfloat16 autocast when CUDA, BF16 support and checkpoint precision agree",
+  "scope": "Metadata-only repair of the missing outer precision field. All prediction metrics and their literal JSON bytes are retained",
+  "test_evaluated": false
+}

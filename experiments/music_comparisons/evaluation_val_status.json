@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "completed": [
+    {
+      "name": "chart_structure_seed20261211",
+      "kind": "neural",
+      "report": "chart_structure_seed20261211\\val.json"
+    },
+    {
+      "name": "music_history_seed20261211",
+      "kind": "neural",
+      "report": "music_history_seed20261211\\val.json"
+    },
+    {
+      "name": "chart_structure_seed114514",
+      "kind": "neural",
+      "report": "chart_structure_seed114514\\val.json"
+    },
+    {
+      "name": "music_history_seed114514",
+      "kind": "neural",
+      "report": "music_history_seed114514\\val.json"
+    },
+    {
+      "name": "chart_structure_seed1919810",
+      "kind": "neural",
+      "report": "chart_structure_seed1919810\\val.json"
+    },
+    {
+      "name": "music_history_seed1919810",
+      "kind": "neural",
+      "report": "music_history_seed1919810\\val.json"
+    },
+    {
+      "name": "unconditional",
+      "kind": "empirical",
+      "report": "empirical_verified\\unconditional_val.json"
+    },
+    {
+      "name": "chart_structure",
+      "kind": "empirical",
+      "report": "empirical_verified\\chart_structure_val.json"
+    },
+    {
+      "name": "historical_roles",
+      "kind": "empirical",
+      "report": "empirical_verified\\historical_roles_val.json"
+    },
+    {
+      "name": "chart_structure_calibrated",
+      "kind": "calibrated_empirical",
+      "report": "empirical_verified\\chart_structure_calibrated_val.json"
+    },
+    {
+      "name": "historical_roles",
+      "kind": "historical",
+      "report": "historical_roles_val.json"
+    }
+  ],
+  "updated_utc": "2026-12-11T19:04:32.022106+00:00"
+}
