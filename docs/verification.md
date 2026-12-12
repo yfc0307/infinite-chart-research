@@ -1,5 +1,7 @@
 # Package verification
 
+Source archive CRC checks, BeatmapID and official MD5 comparisons, and retained-chart byte and manifest-hash comparisons are documented in the [data collection record](data_collection.md). These are recorded integrity checks for the source corpus.
+
 ## Current seed-67 replacement experiment
 
 The reported training seeds are 67, 114514 and 1919810. Five new seed-67 models and ten retained models contribute equally within their matched conditions. All fifteen selected checkpoints passed identity and finite-tensor checks. Fresh-process validation reproduced all saved metrics for the five new models exactly.
@@ -11,6 +13,8 @@ The update passed 59 focused public tests. Independent numerical audits passed 7
 Two role-free evaluation reports required an outer precision field. Their raw reports remain available. A frozen runtime supplement supplies CUDA and bfloat16 evidence, and independent checks confirm every metric value and literal metric JSON byte remains unchanged. The earlier failed audit-reader check is preserved with the corrected audit.
 
 All four generation and probe processes exited normally. Independent generation checks verify 1,088 bars, 11,101 chart anchors, exact symbolic timing and the matched guided comparison. The validation probe uses the selected seed-67 music checkpoint.
+
+The saved [music generation report](../experiments/seed67_replication/generation/music.json) contains offline synthesis diagnostics for 768 isolated backbone voices, sampled as 64 voices from each of the twelve scenarios at 24 kHz. All sampled voices have finite sample values and a non-silent signal. Attack delay is measured as the first 1 ms RMS bin reaching 20% of the maximum RMS in the first 50 ms. The maximum recorded delay is 1 ms. These diagnostics concern isolated synthesis and do not measure audibility in a full mixture or browser and device latency.
 
 The [generator results](generator_replication_results.md), [music comparisons](comparison_results.md), [reproduction guide](seed67_reproduction.md) and [package audit](../experiments/seed67_replication/package_verification.json) document the current update. A fresh environment installation and the full earlier runtime suite were not repeated for this update.
 

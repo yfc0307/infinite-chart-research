@@ -8,7 +8,7 @@ The official osu! inventory was captured on 23 November 2026 at 09:16:42 UTC. El
 
 Both the official API star rating and the locally recalculated NoMod rating had to be strictly greater than 3 and strictly less than 4. Local recalculation used `rosu-pp-py==3.1.0`. The official beatmap `total_length` field had to be strictly greater than 60 and strictly less than 150 seconds. Every qualifying difficulty was retained. Selection did not choose only one chart or the highest-rated chart from each set.
 
-Official metadata supplied the eligibility fields and chart checksums. Bulk beatmap archives came from osudl.org, supplemented by recorded official downloads and replacements. Acceptance checked archive integrity, source identities, referenced audio availability and official `.osu` MD5 values. Retained chart files preserve the original extracted bytes.
+Official metadata supplied the eligibility fields and chart checksums. Bulk beatmap archives came from osudl.org, supplemented by recorded official downloads and replacements. Archive acceptance required CRC integrity, matching BeatmapIDs, available referenced audio and `.osu` MD5 values matching the official inventory. Retained chart files preserve the original extracted bytes.
 
 | Collection stage | Count |
 |---|---:|
@@ -41,6 +41,8 @@ SHA-256 hashes of audio bytes define recording identity. Song grouping links ide
 A read-only audit on 11 December 2026 compared the collection, TSFM preprocessing and Infinite-Chart indexes. All three contain the same 1,067 unique BeatmapIDs, with no additional TSFM chart exclusions or duplicate removals. Every retained chart passed a fresh original-versus-cleaned byte comparison, official MD5 comparison and SHA-256 comparison against the active manifests. All 794 recording identities and the fixed song partitions match.
 
 The audit reused the independently verified collection-time star ratings. It did not recalculate difficulty or rehash raw audio again. The sorted BeatmapID list, encoded as UTF-8 with one ascending ID and LF per line, has SHA-256 `0442240ce5c7b940fd1f29370e542d798d55abce811bca55d2edefb776a5e561`.
+
+The repository provides the [ranked-chart BeatmapIDs](../data/beatmap_ids.txt), [source chart manifest](../data/ranked_charts.jsonl) and [song assignments](../data/song_splits.json) for reproducing the cohort and its partitions.
 
 The [portable provenance report](../experiments/collection_provenance.json) records the checks, source-record hashes, overlapping exclusions and collection counts. The original evidence comprises `protocol.json`, `beatmapsets.json`, `human_preprocessing_audit.json` and `retained_source_verification.json`. The later combined collection report also covered generated charts and was marked incomplete while those outputs were unfinished. Its status does not indicate failure of the independently verified human-chart collection.
 

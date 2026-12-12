@@ -105,7 +105,7 @@
     "docs/arrangement_policy.md": "7f153ae6df786a85ac9a0b78a43dfc479c73413f31779d6385fdb674183c46d4",
     "docs/baseline_comparison_plan.md": "18e72eca84853a5637ae532c54c913dea017c91e2e2497f9f5f05bf90cca0aec",
     "docs/comparison_results.md": "35143a704bb30b25eff4286ea7197fa6145bdf16982436e10f68bfa496af14f6",
-    "docs/data_collection.md": "22c069188a2d73081f220375074fd1e24486aff204497ced3334a18f156df8d0",
+    "docs/data_collection.md": "67ef51f84f81eeae8ca5d44e984891f9ad81b4945222599a6e3abb3c5f48435d",
     "docs/generator_replication_results.md": "8f5562728984f3b6c3b5901a2089bcfdcbe15c4098fcaaef435f388f96eb5ff3",
     "docs/generator_seed_reproduction.md": "0c94faa18bf3a5b2d34ce1e1ea0b0386f5f7a71a2b212b99349d5df771c455c8",
     "docs/lstm_reproduction.md": "5ee9a254e8979b57242aa456b6c4d1fd7a84d36bc5bb8d7c1058caaa101f8d18",
@@ -115,19 +115,19 @@
     "docs/research.md": "d9b60afd6a7eb072eba6fba6eb88aebf4530049c6ad42c950ae68f688ec481ff",
     "docs/seed67_reproduction.md": "9e1bf0f9a6539bf43256d95527c31384a6cd0eaa8cd0d33825dd4766a277f324",
     "docs/source_preparation.md": "d046512992a91b61856588ad44e404aa729a2b847f990a332f72d2e072f8e27d",
-    "docs/verification.md": "50ba99be76d0a3fbaa4ced52e0db5861d6feb852bd8dd20806bb2d722a50384b"
+    "docs/verification.md": "0aed8590bba3ee4906ca5f6abc1312d6a6e7d2d64bb4b1e0169d3cf14b6b0678"
   },
-  "local_markdown_links_checked": 73,
+  "local_markdown_links_checked": 78,
   "pdfs": {
     "docs/paper_anonymous.pdf": {
-      "sha256": "df63a5bc24687019c0fc4c9cda78eb5f94ca208500102668f5547346a7333dd9",
-      "bytes": 149531,
+      "sha256": "34d9fee6890e108fe1e1a07e30bb213b23609b67146bbaf269a40fb417cc0431",
+      "bytes": 149959,
       "pages": 6,
       "rendered_layout_review_passed": true
     },
     "docs/paper.pdf": {
-      "sha256": "c1f3ad8e3e61501acfef6a038934adbb18688815341579dd217b126bb2282dd1",
-      "bytes": 142987,
+      "sha256": "97d63936484faaf0e5088294d35330d3722b733c7dcf9b2a3be9847359ce5b14",
+      "bytes": 143263,
       "pages": 6,
       "rendered_layout_review_passed": true
     }
@@ -142,5 +142,14 @@
   },
   "git_write_commands_issued_by_this_task": false,
   "full_prior_runtime_test_suite_rerun": false,
-  "raw_media_packaged": false
+  "raw_media_packaged": false,
+  "last_document_update_utc": "2026-12-12T06:40:29.427289+00:00",
+  "manuscript_revision": {
+    "scope": "Routine verification details moved to repository documentation. Relevant quantitative outcomes retained.",
+    "source_sha256": "1a493299da2c2ec510608029ba4993594653689ff03ef3fac81d7b4d6acf3e4d",
+    "experiments_rerun": false,
+    "quantitative_results_unchanged": true,
+    "tables_and_equations_unchanged": true,
+    "both_pdf_layouts_reviewed": true
+  }
 }
